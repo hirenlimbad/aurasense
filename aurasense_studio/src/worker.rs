@@ -11,6 +11,7 @@ pub struct WorkerManager {
     child: Arc<Mutex<Option<Child>>>,
     ready: Arc<Mutex<bool>>,
     progress: Arc<Mutex<(u8, String)>>,
+    weights_status: Arc<Mutex<Option<serde_json::Value>>>,
 }
 
 fn update_progress_state(progress: &Arc<Mutex<(u8, String)>>, pct: u8, stage: &str) {
@@ -68,6 +69,7 @@ impl WorkerManager {
                     15,
                     "Connecting to external ML worker...".to_string(),
                 ))),
+                weights_status: Arc::new(Mutex::new(None)),
             };
         }
 
@@ -132,6 +134,7 @@ impl WorkerManager {
             child: Arc::new(Mutex::new(child_opt)),
             ready: Arc::new(Mutex::new(false)),
             progress,
+            weights_status: Arc::new(Mutex::new(None)),
         };
 
         // Background health monitor so startup is non-blocking and status flips automatically when ready
@@ -144,10 +147,30 @@ impl WorkerManager {
             let mut ticks: u32 = 0;
             loop {
                 let health_url = format!("{}/api/health", mgr_clone.base_url);
-                let ok = match client.get(&health_url).send().await {
-                    Ok(resp) => resp.status().is_success(),
-                    Err(_) => false,
+                let (ok, weights_json, stage_override) = match client.get(&health_url).send().await {
+                    Ok(resp) if resp.status().is_success() => {
+                        match resp.json::<serde_json::Value>().await {
+                            Ok(val) => {
+                                let eng_ready = val
+                                    .get("engine_ready")
+                                    .and_then(|v| v.as_bool())
+                                    .unwrap_or(true);
+                                let stage = val
+                                    .get("engine_stage")
+                                    .and_then(|v| v.as_str())
+                                    .map(|s| s.to_string());
+                                (eng_ready, Some(val), stage)
+                            }
+                            Err(_) => (true, None, None),
+                        }
+                    }
+                    _ => (false, None, None),
                 };
+                if let Some(ref wv) = weights_json {
+                    if let Ok(mut wg) = mgr_clone.weights_status.lock() {
+                        *wg = Some(wv.clone());
+                    }
+                }
                 if let Ok(mut guard) = mgr_clone.ready.lock() {
                     *guard = ok;
                 }
@@ -158,20 +181,45 @@ impl WorkerManager {
                     }
                     tokio::time::sleep(Duration::from_secs(10)).await;
                 } else {
-                    ticks = ticks.wrapping_add(1);
-                    if ticks % 4 == 0 {
+                    let weights_missing = weights_json
+                        .as_ref()
+                        .and_then(|v| v.get("weights_ready"))
+                        .and_then(|v| v.as_bool())
+                        == Some(false);
+                    if weights_missing {
                         if let Ok(mut p) = mgr_clone.progress.lock() {
-                            if p.0 < 92 {
-                                p.0 += 1;
+                            if let Some(wpct) = weights_json
+                                .as_ref()
+                                .and_then(|v| v.get("weights_progress_pct"))
+                                .and_then(|v| v.as_u64())
+                            {
+                                p.0 = wpct.min(100) as u8;
+                            }
+                            if let Some(s) = stage_override {
+                                p.1 = s;
                             }
                         }
+                        tokio::time::sleep(Duration::from_millis(800)).await;
+                    } else {
+                        ticks = ticks.wrapping_add(1);
+                        if ticks % 4 == 0 {
+                            if let Ok(mut p) = mgr_clone.progress.lock() {
+                                if p.0 < 92 {
+                                    p.0 += 1;
+                                }
+                            }
+                        }
+                        tokio::time::sleep(Duration::from_millis(350)).await;
                     }
-                    tokio::time::sleep(Duration::from_millis(350)).await;
                 }
             }
         });
 
         mgr
+    }
+
+    pub fn weights_status(&self) -> Option<serde_json::Value> {
+        self.weights_status.lock().ok().and_then(|g| g.clone())
     }
 
     pub fn is_ready(&self) -> bool {

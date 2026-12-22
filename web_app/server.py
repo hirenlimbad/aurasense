@@ -9,6 +9,7 @@ import sys
 import os
 import json
 import logging
+import threading
 from pathlib import Path
 from typing import Dict, Any, List
 
@@ -19,6 +20,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+import download_weights
 from v3_stage1.physics.escape_ode import normalize_temp_profile
 from v3_stage3.models.odour_thresholds import get_odor_detection_threshold
 
@@ -27,6 +29,113 @@ logger = logging.getLogger("AuraSenseServer")
 
 # Lazy-loaded or pre-loaded engine reference
 _ENGINE = None
+_ENGINE_LOADING = False
+_ENGINE_LOCK = threading.Lock()
+_WEIGHTS_LOCK = threading.Lock()
+_WEIGHTS_STATE: Dict[str, Any] = {
+    "downloading": False,
+    "error": None,
+    "message": "",
+    "repo_id": download_weights.DEFAULT_REPO_ID,
+}
+
+
+def get_weights_status() -> Dict[str, Any]:
+    missing = download_weights.missing_files(PROJECT_ROOT)
+    total = len(download_weights.REQUIRED_FILES)
+    done = total - len(missing)
+    with _WEIGHTS_LOCK:
+        downloading = bool(_WEIGHTS_STATE["downloading"])
+        error = _WEIGHTS_STATE["error"]
+        message = _WEIGHTS_STATE["message"]
+        repo_id = _WEIGHTS_STATE["repo_id"]
+    ready = len(missing) == 0
+    progress_pct = int(round((done / total) * 100)) if total else 100
+    if not message:
+        if ready:
+            message = "All model weights are installed."
+        elif downloading:
+            message = f"Downloading model weights from {repo_id}..."
+        else:
+            message = f"Model weights required ({len(missing)}/{total} missing, ~737 MB)."
+    return {
+        "weights_ready": ready,
+        "weights_downloading": downloading,
+        "weights_missing_count": len(missing),
+        "weights_total_count": total,
+        "weights_progress_pct": progress_pct,
+        "weights_error": error,
+        "weights_message": message,
+        "weights_repo_id": repo_id,
+        "missing": missing,
+    }
+
+
+def _start_engine_load_bg() -> None:
+    global _ENGINE_LOADING
+    with _ENGINE_LOCK:
+        if _ENGINE is not None or _ENGINE_LOADING:
+            return
+        _ENGINE_LOADING = True
+
+    def _loader() -> None:
+        global _ENGINE_LOADING
+        try:
+            get_engine()
+        except Exception as exc:
+            logger.exception("Failed to initialize ML engine: %s", exc)
+        finally:
+            with _ENGINE_LOCK:
+                _ENGINE_LOADING = False
+
+    threading.Thread(target=_loader, daemon=True, name="aurasense-engine-loader").start()
+
+
+def _start_weights_download_bg(repo_id: str | None = None) -> Dict[str, Any]:
+    status = get_weights_status()
+    if status["weights_ready"]:
+        _start_engine_load_bg()
+        return status
+    with _WEIGHTS_LOCK:
+        if _WEIGHTS_STATE["downloading"]:
+            return get_weights_status()
+        target_repo = (repo_id or download_weights.DEFAULT_REPO_ID).strip() or download_weights.DEFAULT_REPO_ID
+        _WEIGHTS_STATE["downloading"] = True
+        _WEIGHTS_STATE["error"] = None
+        _WEIGHTS_STATE["repo_id"] = target_repo
+        _WEIGHTS_STATE["message"] = f"Connecting to Hugging Face ({target_repo})..."
+
+    def _downloader() -> None:
+        try:
+            from huggingface_hub import snapshot_download
+            missing = download_weights.missing_files(PROJECT_ROOT)
+            with _WEIGHTS_LOCK:
+                _WEIGHTS_STATE["message"] = f"Downloading {len(missing)} file(s) from {target_repo}..."
+            logger.info("Downloading %d AuraSense file(s) from %s...", len(missing), target_repo)
+            snapshot_download(
+                repo_id=target_repo,
+                local_dir=str(PROJECT_ROOT),
+                allow_patterns=missing,
+            )
+            still_missing = download_weights.missing_files(PROJECT_ROOT)
+            if still_missing:
+                raise RuntimeError(f"Still missing {len(still_missing)} file(s) after download.")
+            with _WEIGHTS_LOCK:
+                _WEIGHTS_STATE["downloading"] = False
+                _WEIGHTS_STATE["error"] = None
+                _WEIGHTS_STATE["message"] = "Weights downloaded. Initializing ML engine..."
+            logger.info("All AuraSense weights downloaded successfully. Starting ML engine...")
+            _start_engine_load_bg()
+        except Exception as exc:
+            err_msg = str(exc)
+            logger.error("Weight download failed: %s", err_msg)
+            with _WEIGHTS_LOCK:
+                _WEIGHTS_STATE["downloading"] = False
+                _WEIGHTS_STATE["error"] = err_msg
+                _WEIGHTS_STATE["message"] = f"Download failed: {err_msg}"
+
+    threading.Thread(target=_downloader, daemon=True, name="aurasense-weight-downloader").start()
+    return get_weights_status()
 
 def get_engine():
     global _ENGINE
@@ -103,13 +212,45 @@ def get_engine():
 # -------------------------------------------------------------
 async def handle_health(request: web.Request) -> web.Response:
     """Health check endpoint."""
+    ws = get_weights_status()
+    engine_ready = _ENGINE is not None
+    if engine_ready:
+        engine_stage = "Engine Ready"
+    elif ws["weights_downloading"]:
+        engine_stage = ws["weights_message"]
+    elif not ws["weights_ready"]:
+        engine_stage = ws["weights_message"]
+    else:
+        engine_stage = "Loading olfactory models..."
     return web.json_response({
         "status": "online",
         "system": "AuraSense Decoupled Olfactory Intelligence Platform",
         "version": "3.0",
+        "engine_ready": engine_ready,
+        "engine_stage": engine_stage,
         "stages": ["Stage 1 (Physics)", "Stage 2 (Sensory Manifold)", "Stage 3 (Conformal Semantics)"],
-        "dataset": "Rockefeller / DREAM Olfaction Challenge (Keller et al., Science 2017)"
+        "dataset": "Rockefeller / DREAM Olfaction Challenge (Keller et al., Science 2017)",
+        **ws,
     })
+
+
+async def handle_weights_status(request: web.Request) -> web.Response:
+    """Returns pretrained weight installation and download progress status."""
+    return web.json_response(get_weights_status())
+
+
+async def handle_weights_download(request: web.Request) -> web.Response:
+    """Starts downloading missing pretrained weights from Hugging Face in the background."""
+    repo_id = None
+    try:
+        if request.can_read_body:
+            body = await request.json()
+            if isinstance(body, dict):
+                repo_id = body.get("repo_id")
+    except Exception:
+        repo_id = None
+    status = _start_weights_download_bg(repo_id=repo_id)
+    return web.json_response(status)
 
 
 async def handle_observers(request: web.Request) -> web.Response:
@@ -722,7 +863,13 @@ def create_app() -> web.Application:
             response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
 
     async def _prewarm_engine(app: web.Application) -> None:
-        get_engine()
+        if get_weights_status()["weights_ready"]:
+            _start_engine_load_bg()
+        else:
+            logger.info(
+                "Pretrained weights missing — starting UI in explore mode. "
+                "Download via the UI button or POST /api/weights/download."
+            )
 
     app = web.Application()
     app.on_startup.append(_prewarm_engine)
@@ -730,6 +877,8 @@ def create_app() -> web.Application:
     
     # API Routes
     app.router.add_get("/api/health", handle_health)
+    app.router.add_get("/api/weights/status", handle_weights_status)
+    app.router.add_post("/api/weights/download", handle_weights_download)
     app.router.add_get("/api/observers", handle_observers)
     app.router.add_post("/api/validate-smiles", handle_validate_smiles)
     app.router.add_post("/api/trajectory", handle_trajectory)

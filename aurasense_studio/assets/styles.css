@@ -200,6 +200,19 @@ body {
   opacity: 0.85;
 }
 
+.engine-loader-actions {
+  margin-top: 8px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.engine-download-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 7px 12px;
+  font-size: 0.78rem;
+}
+
 @keyframes engineSpin {
   to { transform: rotate(360deg); }
 }

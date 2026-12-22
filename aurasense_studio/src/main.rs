@@ -109,6 +109,8 @@ async fn init_server(
 
     let app = Router::new()
         .route("/api/health", get(handle_health))
+        .route("/api/weights/status", get(handle_weights_status))
+        .route("/api/weights/download", post(handle_weights_download))
         .route("/api/observers", get(handle_observers))
         .route("/api/validate-smiles", post(handle_validate_smiles))
         .route("/api/trajectory", post(handle_trajectory))
@@ -311,13 +313,42 @@ fn serve_embedded(rel_path: &str) -> Response {
 async fn handle_health(State(state): State<AppState>) -> impl IntoResponse {
     let worker_ok = state.worker.is_ready();
     let (engine_progress, engine_stage) = state.worker.startup_progress();
-    Json(json!({
+    let mut payload = json!({
         "status": "online",
         "system": "AuraSense Olfactory Studio",
         "engine_ready": worker_ok,
         "engine_progress": engine_progress,
         "engine_stage": engine_stage,
-    }))
+    });
+    if let (Some(dst), Some(ws)) = (payload.as_object_mut(), state.worker.weights_status()) {
+        for key in [
+            "weights_ready",
+            "weights_downloading",
+            "weights_missing_count",
+            "weights_total_count",
+            "weights_progress_pct",
+            "weights_error",
+            "weights_message",
+            "weights_repo_id",
+        ] {
+            if let Some(val) = ws.get(key) {
+                dst.insert(key.to_string(), val.clone());
+            }
+        }
+    }
+    Json(payload)
+}
+
+async fn handle_weights_status(State(state): State<AppState>) -> impl IntoResponse {
+    proxy_get(&state, "/api/weights/status").await
+}
+
+async fn handle_weights_download(
+    State(state): State<AppState>,
+    body: Option<Json<Value>>,
+) -> impl IntoResponse {
+    let payload = body.map(|b| b.0).unwrap_or_else(|| json!({}));
+    proxy_post(&state, "/api/weights/download", payload).await
 }
 
 async fn handle_observers(State(state): State<AppState>) -> impl IntoResponse {

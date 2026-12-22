@@ -25,16 +25,17 @@ aurasense/
     └── scent-3-lpg.png
 ```
 
-> **Model weights:** Pretrained checkpoints (`*.pt`, `*.joblib`, **~737 MB total**) are hosted on Hugging Face at **[hirenlimbad/aura_sense](https://huggingface.co/hirenlimbad/aura_sense)** and intentionally excluded from Git. Both Studio launch scripts automatically download missing weights on first run, or you can fetch them manually with `python download_weights.py`.
+> **Model weights:** Pretrained checkpoints (`*.pt`, `*.joblib`, **~737 MB total**) are hosted on Hugging Face at **[hirenlimbad/aura_sense](https://huggingface.co/hirenlimbad/aura_sense)** and intentionally excluded from Git. You can launch AuraSense Studio right away in **Explore Mode** and click **Download Weights (~737 MB)** inside the app UI, or fetch them ahead of time with `python download_weights.py`.
 
-## Quickstart: Install & Download Weights
+## Quickstart: Install & Launch
 
 ```bash
 git clone https://github.com/hirenlimbad/aurasense.git
 cd aurasense
 pip install -r requirements.txt
 
-# Download pretrained weights & calibration artifacts from Hugging Face (~737 MB)
+# Optional: pre-download weights from Hugging Face (~737 MB)
+# (or skip this and click "Download Weights" directly inside the app UI)
 python download_weights.py
 ```
 
@@ -42,7 +43,7 @@ python download_weights.py
 
 ## Running AuraSense Studio & Web UI
 
-Both launch scripts check for missing weights and download them automatically from Hugging Face (set `AURASENSE_SKIP_DOWNLOAD=1` to skip):
+Both launch immediately even before weights are downloaded — browse the dashboard, materials library, and saved formulations freely, then click **Download Weights** when you're ready to run live predictions:
 
 - **AuraSense Studio (Desktop):** `cd aurasense_studio && cargo build --release && ./launch_studio.sh`
 - **Web App:** `bash web_app/run_server.sh`

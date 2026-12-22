@@ -1366,16 +1366,48 @@ function updateEngineProgressUI(wasReady) {
   const stageEl = document.getElementById("engineLoaderStage");
   const titleEl = document.getElementById("engineLoaderTitle");
   const hintEl = document.getElementById("engineLoaderHint");
+  const actionRow = document.getElementById("weightsActionRow");
+  const dlBtn = document.getElementById("downloadWeightsBtn");
 
   const pct = Math.max(0, Math.min(100, Number(state.engineProgress || 0)));
+  const weightsMissing = state.weightsReady === false;
+  const weightsDownloading = Boolean(state.weightsDownloading);
 
   if (dot) dot.classList.toggle("online", state.engineReady);
-  if (txt) txt.textContent = state.engineReady ? "Engine Ready" : `Loading ${pct}%`;
+  if (txt) {
+    if (state.engineReady) {
+      txt.textContent = "Engine Ready";
+    } else if (weightsDownloading) {
+      txt.textContent = `Downloading ${pct}%`;
+    } else if (weightsMissing) {
+      txt.textContent = "Weights Needed";
+    } else {
+      txt.textContent = `Loading ${pct}%`;
+    }
+  }
 
   if (topFill) topFill.style.width = `${pct}%`;
   if (fillEl) fillEl.style.width = `${pct}%`;
   if (pctEl) pctEl.textContent = `${pct}%`;
   if (stageEl) stageEl.textContent = state.engineStage;
+
+  if (actionRow && dlBtn) {
+    if (weightsMissing && !state.engineReady) {
+      actionRow.style.display = "flex";
+      dlBtn.disabled = weightsDownloading;
+      dlBtn.textContent = weightsDownloading
+        ? "Downloading from Hugging Face..."
+        : state.weightsError
+          ? "Retry Download (~737 MB)"
+          : "Download Weights (~737 MB)";
+      if (!dlBtn.dataset.bound) {
+        dlBtn.dataset.bound = "1";
+        dlBtn.addEventListener("click", triggerWeightsDownload);
+      }
+    } else {
+      actionRow.style.display = "none";
+    }
+  }
 
   if (!state.engineReady) {
     if (state._engineReadyToastTimer) {
@@ -1387,8 +1419,18 @@ function updateEngineProgressUI(wasReady) {
       toast.classList.add("visible");
       toast.classList.remove("ready");
     }
-    if (titleEl) titleEl.textContent = "Initializing ML Engine";
-    if (hintEl) hintEl.textContent = "Cached graphs ready • Live inference unlocks at 100%";
+    if (weightsDownloading) {
+      if (titleEl) titleEl.textContent = "Downloading Model Weights";
+      if (hintEl) hintEl.textContent = "Explore the app while weights download from Hugging Face";
+    } else if (weightsMissing) {
+      if (titleEl) titleEl.textContent = "Explore Mode — Weights Optional";
+      if (hintEl) hintEl.textContent = state.weightsError
+        ? "Download failed • Check connection or HF access and retry"
+        : "Browse the workspace now • Download weights to run live predictions";
+    } else {
+      if (titleEl) titleEl.textContent = "Initializing ML Engine";
+      if (hintEl) hintEl.textContent = "Cached graphs ready • Live inference unlocks at 100%";
+    }
   } else if (!wasReady && state.engineReady) {
     if (topFill) topFill.style.width = "100%";
     if (fillEl) fillEl.style.width = "100%";
@@ -1415,6 +1457,35 @@ function updateEngineProgressUI(wasReady) {
   syncInferenceControlsLock();
 }
 
+async function triggerWeightsDownload() {
+  const dlBtn = document.getElementById("downloadWeightsBtn");
+  if (dlBtn) {
+    dlBtn.disabled = true;
+    dlBtn.textContent = "Starting download...";
+  }
+  state.weightsDownloading = true;
+  state.weightsError = null;
+  state.engineStage = "Connecting to Hugging Face...";
+  updateEngineProgressUI(false);
+  try {
+    const resp = await fetch("/api/weights/download", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({}),
+    });
+    const data = await resp.json();
+    state.weightsReady = data.weights_ready;
+    state.weightsDownloading = Boolean(data.weights_downloading);
+    state.weightsError = data.weights_error || null;
+    if (data.weights_message) state.engineStage = data.weights_message;
+  } catch (err) {
+    state.weightsDownloading = false;
+    state.weightsError = String(err || "Network error");
+    state.engineStage = "Failed to start download";
+  }
+  updateEngineProgressUI(false);
+}
+
 async function pollEngineHealth() {
   const wasReady = state.engineReady;
 
@@ -1422,8 +1493,15 @@ async function pollEngineHealth() {
     const resp = await fetch("/api/health");
     const data = await resp.json();
     state.engineReady = Boolean(data.engine_ready);
+    if (typeof data.weights_ready === "boolean") {
+      state.weightsReady = data.weights_ready;
+    }
+    state.weightsDownloading = Boolean(data.weights_downloading);
+    state.weightsError = data.weights_error || null;
     if (typeof data.engine_progress === "number" && Number.isFinite(data.engine_progress)) {
       state.engineProgress = Math.max(0, Math.min(100, Math.round(data.engine_progress)));
+    } else if (typeof data.weights_progress_pct === "number" && state.weightsReady === false) {
+      state.engineProgress = Math.max(0, Math.min(100, Math.round(data.weights_progress_pct)));
     } else {
       state.engineProgress = state.engineReady ? 100 : state.engineProgress;
     }
@@ -1447,7 +1525,8 @@ async function pollEngineHealth() {
     }
   }
 
-  setTimeout(pollEngineHealth, state.engineReady ? 10000 : 350);
+  const nextMs = state.engineReady ? 10000 : (state.weightsReady === false && !state.weightsDownloading ? 2000 : 350);
+  setTimeout(pollEngineHealth, nextMs);
 }
 
 // ---------------- Lab Material Library ----------------
