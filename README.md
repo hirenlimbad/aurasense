@@ -25,9 +25,29 @@ aurasense/
     └── scent-3-lpg.png
 ```
 
-> **Note on model weights & raw datasets:** Pretrained checkpoints (`*.pt`, `*.joblib`), raw CSV/SDF datasets, and Rust `target/` artifacts are intentionally excluded from Git (see `.gitignore`). Place trained weights in their matching `v3_stage*/` directories (or train sequentially below).
+> **Model weights:** Pretrained checkpoints (`*.pt`, `*.joblib`, **~737 MB total**) are hosted on Hugging Face at **[hirenlimbad/aura_sense](https://huggingface.co/hirenlimbad/aura_sense)** and intentionally excluded from Git. Both Studio launch scripts automatically download missing weights on first run, or you can fetch them manually with `python download_weights.py`.
 
-## Quickstart: Sequential Training & Benchmarks
+## Quickstart: Install & Download Weights
+
+```bash
+git clone https://github.com/hirenlimbad/aurasense.git
+cd aurasense
+pip install -r requirements.txt
+
+# Download pretrained weights & calibration artifacts from Hugging Face (~737 MB)
+python download_weights.py
+```
+
+*(Alternatively, using the Hugging Face CLI: `hf download hirenlimbad/aura_sense --local-dir . --exclude README.md`.)*
+
+## Running AuraSense Studio & Web UI
+
+Both launch scripts check for missing weights and download them automatically from Hugging Face (set `AURASENSE_SKIP_DOWNLOAD=1` to skip):
+
+- **AuraSense Studio (Desktop):** `cd aurasense_studio && cargo build --release && ./launch_studio.sh`
+- **Web App:** `bash web_app/run_server.sh`
+
+## Training from Scratch & Benchmarks
 
 ```bash
 # 1. Stage 1B thermodynamic ensembles (5-fold Bemis-Murcko scaffold CV)
@@ -57,11 +77,6 @@ python benchmarks/run_public_benchmarks.py
 python olfactory_data_extracted/eval_olfactorian_benchmark.py
 python olfactory_data_extracted/audit_odt_and_volatility.py
 ```
-
-## Running the UI
-
-- **Web App:** `bash web_app/run_server.sh`
-- **AuraSense Studio (Desktop):** `cd aurasense_studio && cargo build --release && ./launch_studio.sh`
 
 ## Screenshots
 

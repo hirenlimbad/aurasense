@@ -14,7 +14,8 @@ rdkit>=2023.9
 tblite>=0.3
 pyrfume>=0.15
 
-# Visualization & web API
+# Visualization, web API & weight download
 matplotlib>=3.7
 fastapi>=0.100
 uvicorn>=0.23
+huggingface_hub>=0.23
