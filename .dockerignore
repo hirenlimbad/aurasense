@@ -1,0 +1,11 @@
+.git
+aurasense_studio/target
+assets
+docs
+evaporation_papers
+full_benchmarking
+olfactory_data_extracted
+*.pyc
+__pycache__
+.pytest_cache
+.DS_Store
