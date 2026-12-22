@@ -1,0 +1,19 @@
+{
+  "stevens_base": 0.4158,
+  "stevens_steric": 0.3486,
+  "s_half_base": 1200.0,
+  "mask_base": 0.2118,
+  "mask_cos": 0.7756,
+  "mask_floor": 0.2917,
+  "w_mix": 0.0503,
+  "metrics": {
+    "snitz_baseline_r": 0.6915,
+    "snitz_fitted_r": 0.6828,
+    "snitz_fitted_rho": 0.547,
+    "ravia_baseline_r": 0.5223,
+    "ravia_fitted_r": 0.5921,
+    "ravia_fitted_rho": 0.4185,
+    "cv5_snitz_mean_r": 0.6062,
+    "cv5_ravia_mean_r": 0.5137
+  }
+}

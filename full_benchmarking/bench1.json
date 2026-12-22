@@ -1,0 +1,1657 @@
+[
+  {
+    "id": "suite1_case_01",
+    "title": "Bright Bergamot Binary Accord",
+    "olfactory_family": "Citrus",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 55
+      },
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 45
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Citrus Top Note"],
+        "precise": ["zesty orange peel", "sparkling terpene brightness"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 2.5],
+        "broad": ["Citrus Top Note", "Green / Herbal Note"],
+        "precise": ["petitgrain leaf", "lavender-tinged bergamot rind"]
+      },
+      "base": {
+        "time_window_hours": [2.5, 4.0],
+        "broad": ["Floral Heart Note"],
+        "precise": ["faint sweet ester trace", "soft herbaceous whisper"]
+      }
+    },
+    "evolution_summary": "At 22.0°C on a blotter, Limonene flashes off rapidly with a brisk orange-peel punch, giving way within an hour to the calmer, herbal-floral bergamot character of Linalyl Acetate before evaporating cleanly."
+  },
+  {
+    "id": "suite1_case_02",
+    "title": "Dewy Rose Binary Accord",
+    "olfactory_family": "Floral",
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Phenethyl Alcohol",
+        "smiles": "OCCc1ccccc1",
+        "quantity_pct": 60
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCCC(=CCO)C)C",
+        "quantity_pct": 40
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Rose / Rosy Note"],
+        "precise": ["dewy rose water", "freshly crushed rose petals"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 3.5],
+        "broad": ["Rose / Rosy Note", "Floral Heart Note"],
+        "precise": ["warm red rose", "geranium leaf nuance"]
+      },
+      "base": {
+        "time_window_hours": [3.5, 7.0],
+        "broad": ["Rose / Rosy Note"],
+        "precise": ["sweet honeyed rose petal", "warm waxy floral trace"]
+      }
+    },
+    "evolution_summary": "Warmed by skin at 32.0°C, Phenethyl Alcohol projects an immediate watery rose petal top, while Geraniol anchors the heart and early drydown with a warmer, slightly lemony-geranium rose tenacity."
+  },
+  {
+    "id": "suite1_case_03",
+    "title": "Velvet Vanilla Coumarin Duo",
+    "olfactory_family": "Gourmand",
+    "temp_celsius": 37.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Vanillin",
+        "smiles": "COc1cc(C=O)ccc1O",
+        "quantity_pct": 65
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=c1ccc2ccccc2o1",
+        "quantity_pct": 35
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Gourmand / Sweet Note", "Tonka / Coumarin Note"],
+        "precise": ["warm vanilla sugar", "almond-like tonka bean"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 5.0],
+        "broad": ["Gourmand / Sweet Note", "Tonka / Coumarin Note"],
+        "precise": ["creamy custard", "sweet dried new-mown hay"]
+      },
+      "base": {
+        "time_window_hours": [5.0, 18.0],
+        "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"],
+        "precise": ["powdered vanilla bean", "warm balsamic skin scent"]
+      }
+    },
+    "evolution_summary": "Elevated skin warmth at 37.0°C accelerates the sublimation of both crystalline solids, blooming immediately into a rich almond-hay and vanilla cloud that clings to the skin for hours as a powdery balsamic veil."
+  },
+  {
+    "id": "suite1_case_04",
+    "title": "Cold-Air Cedar Ambergris Duo",
+    "olfactory_family": "Woody",
+    "temp_celsius": 15.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C)(C(C3)CC2)O",
+        "quantity_pct": 55
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(C)CCCC2(C)C1CCC3(C)OCc23",
+        "quantity_pct": 45
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 2.0],
+        "broad": ["Woody Base Note"],
+        "precise": ["muted pencil shavings", "cool dry driftwood"]
+      },
+      "heart": {
+        "time_window_hours": [2.0, 12.0],
+        "broad": ["Woody Base Note", "Balsamic / Amber Note"],
+        "precise": ["crisp Virginia cedarwood", "mineral ambergris"]
+      },
+      "base": {
+        "time_window_hours": [12.0, 48.0],
+        "broad": ["Balsamic / Amber Note", "Musky / Animalic Note"],
+        "precise": ["saline warm ambergris", "velvety woody skin musk"]
+      }
+    },
+    "evolution_summary": "At a chilly 15.0°C, both low-vapor-pressure sesquiterpenoid derivatives remain quiet initially, taking over two hours to unfold into a crisp mineral-cedar heart that persists on the blotter for days."
+  },
+  {
+    "id": "suite1_case_05",
+    "title": "Roasted Coffee Pyrazine Accord",
+    "olfactory_family": "Nutty/Roasted",
+    "temp_celsius": 42.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "2-Ethyl-3,5-dimethylpyrazine",
+        "smiles": "CCc1ncc(C)nc1C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Furfuryl Mercaptan",
+        "smiles": "SCc1ccco1",
+        "quantity_pct": 5
+      },
+      {
+        "name": "Sotolon",
+        "smiles": "CCC1(C)OC(=O)C(=C1C)O",
+        "quantity_pct": 65
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.25],
+        "broad": ["Nutty / Pyrazine Note", "Leather / Smoky Note"],
+        "precise": ["freshly roasted espresso bean", "toasted hazelnut crust"]
+      },
+      "heart": {
+        "time_window_hours": [0.25, 2.0],
+        "broad": ["Nutty / Pyrazine Note", "Gourmand / Sweet Note"],
+        "precise": ["roasted cocoa nib", "caramelized fenugreek syrup"]
+      },
+      "base": {
+        "time_window_hours": [2.0, 10.0],
+        "broad": ["Gourmand / Sweet Note", "Spicy Warm Note"],
+        "precise": ["burnt maple sugar", "savory lovage root"]
+      }
+    },
+    "evolution_summary": "Heated to 42.0°C, volatile Furfuryl Mercaptan and pyrazine explode immediately with intense roasted coffee and hazelnut aromas before settling into the persistent maple-caramel drydown of Sotolon."
+  },
+  {
+    "id": "suite1_case_06",
+    "title": "Classic Barbershop Fougère Trio",
+    "olfactory_family": "Fougère",
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=c1ccc2ccccc2o1",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Methyl Beta-Orcinolcarboxylate",
+        "smiles": "COC(=O)c1c(C)cc(O)c(C)c1O",
+        "quantity_pct": 25
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Green / Herbal Note", "Floral Heart Note"],
+        "precise": ["aromatic lavender spike", "fresh coriander seed"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 4.0],
+        "broad": ["Tonka / Coumarin Note", "Green / Herbal Note"],
+        "precise": ["warm barbershop talc", "sweet mown hay"]
+      },
+      "base": {
+        "time_window_hours": [4.0, 14.0],
+        "broad": ["Earthy / Patchouli Note", "Tonka / Coumarin Note"],
+        "precise": ["damp oakmoss lichen", "phenolic forest underbrush"]
+      }
+    },
+    "evolution_summary": "On 32.0°C skin, brisk lavender-like Linalool opens brightly before merging with sweet Coumarin and grounding into the classic dark, mossy phenolic base of oakmoss ester."
+  },
+  {
+    "id": "suite1_case_07",
+    "title": "Autumnal Bergamot-Patchouli Chypre",
+    "olfactory_family": "Chypre",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Patchoulol",
+        "smiles": "CC1CCC2(C)C3CCC(C)C2(C3)C1(C)O",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Cinnamyl Cinnamate",
+        "smiles": "O=C(OCC=Cc1ccccc1)C=Cc2ccccc2",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Methyl Beta-Orcinolcarboxylate",
+        "smiles": "COC(=O)c1c(C)cc(O)c(C)c1O",
+        "quantity_pct": 15
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.0],
+        "broad": ["Citrus Top Note", "Green / Herbal Note"],
+        "precise": ["crisp bergamot zest", "aromatic clary nuance"]
+      },
+      "heart": {
+        "time_window_hours": [1.0, 6.0],
+        "broad": ["Earthy / Patchouli Note", "Balsamic / Amber Note"],
+        "precise": ["camphoraceous patchouli leaf", "warm resinous cistus"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 24.0],
+        "broad": ["Earthy / Patchouli Note", "Balsamic / Amber Note"],
+        "precise": ["dark mossy bark", "sweet balsamic styrax"]
+      }
+    },
+    "evolution_summary": "This room-temperature blotter trial showcases classic Chypre architecture: a fresh bergamot ester opening that bridges across resinous cinnamate into a deep, earthy patchouli and oakmoss drydown."
+  },
+  {
+    "id": "suite1_case_08",
+    "title": "Sparkling Aldehydic Floral Bouquet",
+    "olfactory_family": "Aldehydic",
+    "temp_celsius": 15.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Decanal",
+        "smiles": "CCCCCCCCCC=O",
+        "quantity_pct": 10
+      },
+      {
+        "name": "2-Methylundecanal",
+        "smiles": "CCCCCCCCCC(C)C=O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Citronellol",
+        "smiles": "CC(CCC=C(C)C)CCO",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Alpha-Ionone",
+        "smiles": "CC(=O)C=CC1C(=CCCC1(C)C)C",
+        "quantity_pct": 35
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.5],
+        "broad": ["Aldehydic / Sparkling Note", "Citrus Top Note"],
+        "precise": ["waxy orange rind", "effervescent cold champagne"]
+      },
+      "heart": {
+        "time_window_hours": [1.5, 8.0],
+        "broad": ["Aldehydic / Sparkling Note", "Rose / Rosy Note", "Floral Heart Note"],
+        "precise": ["soapy metallic incense", "clean rose petal", "powdery sweet violet"]
+      },
+      "base": {
+        "time_window_hours": [8.0, 24.0],
+        "broad": ["Floral Heart Note", "Woody Base Note"],
+        "precise": ["candied violet root", "soft woody ionone trail"]
+      }
+    },
+    "evolution_summary": "In cool 15.0°C air, the aliphatic aldehydes retain their crisp, soapy, and waxy orange-peel sparkle well into the heart before yielding to a clean rose and powdery violet base."
+  },
+  {
+    "id": "suite1_case_09",
+    "title": "Coastal Breeze Ozonic Marine",
+    "olfactory_family": "Marine/Aquatic",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Calone",
+        "smiles": "Cc1ccc2OCC(=O)CCc2c1",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Dihydromyrcenol",
+        "smiles": "CC(CCCC(C)(C)O)C=C",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Helional",
+        "smiles": "CC(Cc1ccc2OCOc2c1)C=O",
+        "quantity_pct": 30
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.0],
+        "broad": ["Citrus Top Note", "Marine / Aquatic Note"],
+        "precise": ["metallic lime zest", "fresh ocean spray"]
+      },
+      "heart": {
+        "time_window_hours": [1.0, 6.0],
+        "broad": ["Marine / Aquatic Note", "Floral Heart Note"],
+        "precise": ["saline watermelon rind", "watery cyclamen blossom"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 18.0],
+        "broad": ["Marine / Aquatic Note", "Green / Herbal Note"],
+        "precise": ["wet pebble shoreline", "clean ozonic laundry"]
+      }
+    },
+    "evolution_summary": "Dihydromyrcenol provides a sharp, invigorating lime-lavender burst at 22.0°C, quickly giving way to the unmistakable sea-breeze and melon-rind synergy of Calone and watery Helional."
+  },
+  {
+    "id": "suite1_case_10",
+    "title": "Crushed Tomato Leaf & Cut Grass",
+    "olfactory_family": "Green/Herbal",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CCC=CCCO",
+        "quantity_pct": 30
+      },
+      {
+        "name": "2-Isobutyl-3-methoxypyrazine",
+        "smiles": "COc1nccnc1CC(C)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Styrallyl Acetate",
+        "smiles": "CC(OC(=O)C)c1ccccc1",
+        "quantity_pct": 25
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Green / Herbal Note"],
+        "precise": ["freshly mown lawn", "crushed green bell pepper"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 3.0],
+        "broad": ["Green / Herbal Note", "Floral Heart Note"],
+        "precise": ["tart rhubarb stalk", "crisp gardenia leaf", "aromatic herbal sap"]
+      },
+      "base": {
+        "time_window_hours": [3.0, 8.0],
+        "broad": ["Green / Herbal Note"],
+        "precise": ["vegetal green bell pepper trace", "faint floral stem"]
+      }
+    },
+    "evolution_summary": "Highly volatile cis-3-Hexenol explodes off the blotter with an intense freshly cut grass note, revealing a realistic tart gardenia-rhubarb and earthy bell-pepper pyrazine heart."
+  },
+  {
+    "id": "suite1_case_11",
+    "title": "Zanzibar Clove & Cinnamon Bazaar",
+    "olfactory_family": "Spicy",
+    "temp_celsius": 37.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Eugenol",
+        "smiles": "COc1cc(CC=C)ccc1O",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Cinnamaldehyde",
+        "smiles": "O=CC=Cc1ccccc1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Beta-Caryophyllene",
+        "smiles": "CC1=CCCC(=C)C2CC(C)(C)C2CC1",
+        "quantity_pct": 30
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Spicy Warm Note"],
+        "precise": ["fiery cinnamon bark", "pungent clove bud"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 4.0],
+        "broad": ["Spicy Warm Note", "Woody Base Note"],
+        "precise": ["crushed black peppercorn", "warm spiced carnation"]
+      },
+      "base": {
+        "time_window_hours": [4.0, 12.0],
+        "broad": ["Spicy Warm Note", "Woody Base Note"],
+        "precise": ["sweet clove-vanilla eugenol", "dry spicy wood"]
+      }
+    },
+    "evolution_summary": "At 37.0°C skin temperature, Cinnamaldehyde and Beta-Caryophyllene project an immediate fiery cinnamon and peppery spice cloud, settling into a rich, warm clove-carnation drydown."
+  },
+  {
+    "id": "suite1_case_12",
+    "title": "Animalic Jasmine Civet Accord",
+    "olfactory_family": "Musky/Animalic",
+    "temp_celsius": 37.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Muscone",
+        "smiles": "CC1CCCCCCCCCCCCC(=O)C1",
+        "quantity_pct": 50
+      },
+      {
+        "name": "Civetone",
+        "smiles": "O=C1CCCCCCCC=CCCCCCCC1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Indole",
+        "smiles": "c1ccc2[nH]ccc2c1",
+        "quantity_pct": 10
+      },
+      {
+        "name": "p-Cresyl Acetate",
+        "smiles": "CC(=O)Oc1ccc(C)cc1",
+        "quantity_pct": 10
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Musky / Animalic Note", "Floral Heart Note"],
+        "precise": ["narcotic horse-stable narcissus", "mothball-tinged white jasmine"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 5.0],
+        "broad": ["Musky / Animalic Note", "Floral Heart Note"],
+        "precise": ["indolic night-blooming jasmine", "warm furry civet"]
+      },
+      "base": {
+        "time_window_hours": [5.0, 24.0],
+        "broad": ["Musky / Animalic Note"],
+        "precise": ["velvety natural deer musk", "sensual warm skin"]
+      }
+    },
+    "evolution_summary": "Warm skin at 37.0°C amplifies the sharp equine p-Cresyl Acetate and indolic opening before smoothing into an opulent, velvety macrocyclic musk base anchored by Muscone and Civetone."
+  },
+  {
+    "id": "suite1_case_13",
+    "title": "Smoky Birch Tar & Saddle Leather",
+    "olfactory_family": "Leather/Smoky",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Isobutyl Quinoline",
+        "smiles": "CC(C)Cc1ccc2ccccc2n1",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Guaiacol",
+        "smiles": "COc1ccccc1O",
+        "quantity_pct": 25
+      },
+      {
+        "name": "4-Methylphenol",
+        "smiles": "Cc1ccc(O)cc1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C)(C(C3)CC2)O",
+        "quantity_pct": 35
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.0],
+        "broad": ["Leather / Smoky Note", "Green / Herbal Note"],
+        "precise": ["charred birch campfire smoke", "acrid green hazelnut skin"]
+      },
+      "heart": {
+        "time_window_hours": [1.0, 6.0],
+        "broad": ["Leather / Smoky Note", "Musky / Animalic Note"],
+        "precise": ["tarry Russian boot leather", "phenolic horse saddle"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 24.0],
+        "broad": ["Leather / Smoky Note", "Woody Base Note"],
+        "precise": ["dry austere cedarwood", "earthy suede"]
+      }
+    },
+    "evolution_summary": "Phenolic Guaiacol and 4-Methylphenol deliver an immediate blast of birch tar smoke and horse saddle at 22.0°C, gradually drying down into the cool, austere leather-wood combo of Isobutyl Quinoline and Cedrol."
+  },
+  {
+    "id": "suite1_case_14",
+    "title": "Monsoon Forest Floor & Wet Soil",
+    "olfactory_family": "Earthy/Patchouli",
+    "temp_celsius": 15.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Geosmin",
+        "smiles": "CC1CCCC2(C)CCCCC12O",
+        "quantity_pct": 5
+      },
+      {
+        "name": "Patchoulol",
+        "smiles": "CC1CCC2(C)C3CCC(C)C2(C3)C1(C)O",
+        "quantity_pct": 50
+      },
+      {
+        "name": "1-Octen-3-ol",
+        "smiles": "CCCCCC(O)C=C",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Alpha-Humulene",
+        "smiles": "CC1=CCC(C)(C)C=CCC(=CCC1)C",
+        "quantity_pct": 30
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.5],
+        "broad": ["Earthy / Patchouli Note", "Green / Herbal Note"],
+        "precise": ["raw wild mushroom", "rain on dry pavement petrichor"]
+      },
+      "heart": {
+        "time_window_hours": [1.5, 8.0],
+        "broad": ["Earthy / Patchouli Note", "Woody Base Note"],
+        "precise": ["damp humus soil", "herbal hop-like woods"]
+      },
+      "base": {
+        "time_window_hours": [8.0, 36.0],
+        "broad": ["Earthy / Patchouli Note"],
+        "precise": ["aged cellar patchouli", "sweet dark earth"]
+      }
+    },
+    "evolution_summary": "Chilled at 15.0°C, 1-Octen-3-ol and Geosmin conjure a realistic cold mushroom and petrichor mist that slowly gives way to a deep, brooding patchouli and woody humulene foundation."
+  },
+  {
+    "id": "suite1_case_15",
+    "title": "Photo-Oxidized Citrus & Rancid Oil",
+    "olfactory_family": "Oxidized/Off-note",
+    "temp_celsius": 42.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Carvone",
+        "smiles": "CC1=CCC(CC1=O)C(=C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Hexanal",
+        "smiles": "CCCCCC=O",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Butyric Acid",
+        "smiles": "CCCC(=O)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Acetic Acid",
+        "smiles": "CC(=O)O",
+        "quantity_pct": 25
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.25],
+        "broad": ["Oxidized Byproduct", "Green / Herbal Note"],
+        "precise": ["vinegary sourness", "rancid oxidized grass", "pungent spoiled butter"]
+      },
+      "heart": {
+        "time_window_hours": [0.25, 1.5],
+        "broad": ["Oxidized Byproduct", "Green / Herbal Note"],
+        "precise": ["stale spearmint-caraway terpene", "fatty cardboard aldehyde"]
+      },
+      "base": {
+        "time_window_hours": [1.5, 4.0],
+        "broad": ["Oxidized Byproduct"],
+        "precise": ["lingering sour butyric trace", "flat oxidized peel"]
+      }
+    },
+    "evolution_summary": "At a hot 42.0°C, Acetic Acid, Butyric Acid, and Hexanal flash off aggressively with a sharp vinegary, rancid-fat, and stale green off-note, leaving behind flat, caraway-like oxidized Carvone."
+  },
+  {
+    "id": "suite1_case_16",
+    "title": "Resinous Labdanum-Benzoin Amber",
+    "olfactory_family": "Amber/Balsamic",
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Vanillin",
+        "smiles": "COc1cc(C=O)ccc1O",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Benzyl Benzoate",
+        "smiles": "O=C(OCc1ccccc1)c2ccccc2",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Cinnamic Acid",
+        "smiles": "O=C(O)C=Cc1ccccc1",
+        "quantity_pct": 30
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.0],
+        "broad": ["Balsamic / Amber Note", "Gourmand / Sweet Note"],
+        "precise": ["faint almond-balsam", "sweet vanilla top"]
+      },
+      "heart": {
+        "time_window_hours": [1.0, 6.0],
+        "broad": ["Balsamic / Amber Note", "Spicy Warm Note"],
+        "precise": ["warm benzoin tears", "honeyed storax spice"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 24.0],
+        "broad": ["Balsamic / Amber Note", "Gourmand / Sweet Note"],
+        "precise": ["rich golden amber resin", "creamy vanilla fixative"]
+      }
+    },
+    "evolution_summary": "Benzyl Benzoate slows down evaporation on 32.0°C skin, allowing Vanillin and Cinnamic Acid to meld into a seamless, long-lasting golden amber and warm benzoin resin accord."
+  },
+  {
+    "id": "suite1_case_17",
+    "title": "Crisp Orchard Pear & Peach Fizz",
+    "olfactory_family": "Fruity/Floral",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Hexyl Acetate",
+        "smiles": "CCCCCCOC(=O)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Gamma-Undecalactone",
+        "smiles": "CCCCCCCC1CCC(=O)O1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Allyl Heptanoate",
+        "smiles": "CCCCCCC(=O)OCC=C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Damascenone",
+        "smiles": "CC=CC(=O)C1=C(C)C=CCC1(C)C",
+        "quantity_pct": 15
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Fruity Fresh Note"],
+        "precise": ["juicy green conference pear", "sweet pineapple-banana ester"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 5.0],
+        "broad": ["Fruity Fresh Note", "Rose / Rosy Note"],
+        "precise": ["velvety peach skin", "stewed plum compote", "jammy rose ketone"]
+      },
+      "base": {
+        "time_window_hours": [5.0, 16.0],
+        "broad": ["Fruity Fresh Note", "Gourmand / Sweet Note"],
+        "precise": ["creamy coconut-peach lactone", "dried apricot"]
+      }
+    },
+    "evolution_summary": "At 22.0°C, crisp Hexyl Acetate and Allyl Heptanoate create a sparkling pear-pineapple opening before transitioning into a plush, jammy peach-rose heart driven by Gamma-Undecalactone and Damascenone."
+  },
+  {
+    "id": "suite1_case_18",
+    "title": "Toasted Hazelnut Praline & Caramel",
+    "olfactory_family": "Nutty/Roasted",
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Filbertone",
+        "smiles": "CC=CC(=O)C(C)CC",
+        "quantity_pct": 25
+      },
+      {
+        "name": "2,3,5-Trimethylpyrazine",
+        "smiles": "Cc1ncc(C)nc1C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Maltol",
+        "smiles": "Cc1occc(=O)c1O",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Ethyl Vanillin",
+        "smiles": "CCOc1cc(C=O)ccc1O",
+        "quantity_pct": 25
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Nutty / Pyrazine Note"],
+        "precise": ["roasted hazelnut kernel", "baked peanut crust"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 4.0],
+        "broad": ["Nutty / Pyrazine Note", "Gourmand / Sweet Note"],
+        "precise": ["warm gianduja praline", "spun cotton candy"]
+      },
+      "base": {
+        "time_window_hours": [4.0, 14.0],
+        "broad": ["Gourmand / Sweet Note"],
+        "precise": ["rich dark chocolate vanilla", "caramelized sugar"]
+      }
+    },
+    "evolution_summary": "On 32.0°C skin, Filbertone and Trimethylpyrazine deliver an authentic roasted hazelnut top note that melts seamlessly into a sweet spun-sugar and chocolate-vanilla praline base."
+  },
+  {
+    "id": "suite1_case_19",
+    "title": "Sanctuary Frankincense & Cedar",
+    "olfactory_family": "Woody",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Alpha-Pinene",
+        "smiles": "CC1=CCC2CC1C2(C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Incensole Acetate",
+        "smiles": "CC(=O)OC1(C(C)C)CCC=C(C)CCC=C(C)CC1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1CCC2(C)C(CCC(C)=C2C)C1(C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Alpha-Santalol",
+        "smiles": "CC(=CCCC1(C)C2CC3C1(C3)CC2)CO",
+        "quantity_pct": 15
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Green / Herbal Note", "Woody Base Note"],
+        "precise": ["resinous pine needle", "terpenic frankincense tear"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 6.0],
+        "broad": ["Woody Base Note", "Balsamic / Amber Note"],
+        "precise": ["transparent velvety cedar", "church olibanum resin"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 24.0],
+        "broad": ["Woody Base Note", "Balsamic / Amber Note"],
+        "precise": ["creamy Mysore sandalwood", "warm ambery wood"]
+      }
+    },
+    "evolution_summary": "Alpha-Pinene opens with a brisk resinous pine-olibanum flash at 22.0°C, giving way to the airy cedar-amber glow of Iso E Super and a meditative sandalwood-frankincense base."
+  },
+  {
+    "id": "suite1_case_20",
+    "title": "Sun-Drenched Neroli Petitgrain",
+    "olfactory_family": "Citrus",
+    "temp_celsius": 37.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Methyl Anthranilate",
+        "smiles": "COC(=O)c1ccccc1N",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Nerol",
+        "smiles": "CC(=CCCC(=CCO)C)C",
+        "quantity_pct": 20
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.4],
+        "broad": ["Citrus Top Note", "Green / Herbal Note"],
+        "precise": ["bitter orange peel", "freshly snapped citrus twig"]
+      },
+      "heart": {
+        "time_window_hours": [0.4, 3.0],
+        "broad": ["Floral Heart Note", "Rose / Rosy Note"],
+        "precise": ["honeyed orange blossom", "sweet rosy neroli"]
+      },
+      "base": {
+        "time_window_hours": [3.0, 8.0],
+        "broad": ["Floral Heart Note"],
+        "precise": ["grape-like anthranilate blossom", "warm sunlit floral skin"]
+      }
+    },
+    "evolution_summary": "Warm 37.0°C skin burns through the Limonene top within 25 minutes, rapidly blooming the lush, grape-like orange blossom character of Methyl Anthranilate and rosy Nerol."
+  },
+  {
+    "id": "suite1_case_21",
+    "title": "Solar Jasmine & Tuberose Bouquet",
+    "olfactory_family": "Floral",
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Benzyl Acetate",
+        "smiles": "CC(=O)OCc1ccccc1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCC1C(CC(=O)OC)CCC1=O",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Methyl Salicylate",
+        "smiles": "COC(=O)c1ccccc1O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Gamma-Nonalactone",
+        "smiles": "CCCCCC1CCC(=O)O1",
+        "quantity_pct": 20
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Floral Heart Note", "Fruity Fresh Note"],
+        "precise": ["fruity banana-jasmine petal", "minty wintergreen tuberose bud"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 5.0],
+        "broad": ["Floral Heart Note"],
+        "precise": ["radiant airy sambac jasmine", "heady solar tuberose"]
+      },
+      "base": {
+        "time_window_hours": [5.0, 14.0],
+        "broad": ["Floral Heart Note", "Gourmand / Sweet Note"],
+        "precise": ["creamy coconut suntan lotion", "soft transparent jasmine"]
+      }
+    },
+    "evolution_summary": "Benzyl Acetate and Methyl Salicylate deliver a heady, medicinal-fruity tuberose and jasmine opening on 32.0°C skin, carried by luminous Hedione into a creamy coconut-lactone drydown."
+  },
+  {
+    "id": "suite1_case_22",
+    "title": "Second-Skin White Musk Veil",
+    "olfactory_family": "Musky/Animalic",
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Exaltolide",
+        "smiles": "O=C1CCCCCCCCCCCCCCO1",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Ambrettolide",
+        "smiles": "O=C1CCCCCCCC=CCCCCCO1",
+        "quantity_pct": 25
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.0],
+        "broad": ["Musky / Animalic Note", "Fruity Fresh Note"],
+        "precise": ["clean ambrette seed", "subtle pear-like musk"]
+      },
+      "heart": {
+        "time_window_hours": [1.0, 8.0],
+        "broad": ["Musky / Animalic Note", "Floral Heart Note"],
+        "precise": ["steamed white linen", "angelica root powder"]
+      },
+      "base": {
+        "time_window_hours": [8.0, 24.0],
+        "broad": ["Musky / Animalic Note", "Gourmand / Sweet Note"],
+        "precise": ["sweet vanilla-tinged macrocyclic musk", "intimate warm skin"]
+      }
+    },
+    "evolution_summary": "Composed entirely of heavy macrocyclic lactones, this accord whispers softly at first on 32.0°C skin before warming into an expansive, clean ambrette and sweet powdery skin-musk aura."
+  },
+  {
+    "id": "suite1_case_23",
+    "title": "Mediterranean Rosemary & Mint Garden",
+    "olfactory_family": "Green/Herbal",
+    "temp_celsius": 15.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC1(C)C2CCC1(C)OC2",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Camphor",
+        "smiles": "CC1(C)C2CCC1(C)C(=O)C2",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Menthol",
+        "smiles": "CC1CCC(C(C)C)C(O)C1",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Thymol",
+        "smiles": "Cc1ccc(C(C)C)c(O)c1",
+        "quantity_pct": 20
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.5],
+        "broad": ["Green / Herbal Note"],
+        "precise": ["freezing eucalyptus leaf", "crushed rosemary sprig"]
+      },
+      "heart": {
+        "time_window_hours": [1.5, 6.0],
+        "broad": ["Green / Herbal Note", "Spicy Warm Note"],
+        "precise": ["cooling peppermint crystal", "camphoraceous sage", "aromatic wild thyme"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 16.0],
+        "broad": ["Green / Herbal Note", "Spicy Warm Note"],
+        "precise": ["dried medicinal thyme", "phenolic herbal crust"]
+      }
+    },
+    "evolution_summary": "In 15.0°C cold air, Eucalyptol and Camphor project an icy, sinus-clearing rosemary and eucalyptus breeze that slowly gives way to cooling Menthol and a persistent phenolic Thymol base."
+  },
+  {
+    "id": "suite1_case_24",
+    "title": "Aged Bourbon Barrel & Pipe Tobacco",
+    "olfactory_family": "Leather/Smoky",
+    "temp_celsius": 42.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Whiskey Lactone",
+        "smiles": "CCCCC1C(C)CC(=O)O1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Syringol",
+        "smiles": "COc1cccc(OC)c1O",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=c1ccc2ccccc2o1",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COc1cc(C=O)ccc1O",
+        "quantity_pct": 25
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Leather / Smoky Note", "Woody Base Note"],
+        "precise": ["charred oak barrel", "boozy coconut-oak lactone"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 4.0],
+        "broad": ["Leather / Smoky Note", "Tonka / Coumarin Note"],
+        "precise": ["cured Virginia pipe tobacco", "smoky hardwood ember"]
+      },
+      "base": {
+        "time_window_hours": [4.0, 16.0],
+        "broad": ["Gourmand / Sweet Note", "Tonka / Coumarin Note"],
+        "precise": ["vanilla-infused bourbon cask", "sweet tonka bean"]
+      }
+    },
+    "evolution_summary": "Heated to 42.0°C, Whiskey Lactone and smoky Syringol diffuse rapidly like warm bourbon in a charred oak cask, settling into a rich, sweet pipe-tobacco base of Coumarin and Vanillin."
+  },
+  {
+    "id": "suite1_case_25",
+    "title": "Degraded Rose & Stale Aldehyde",
+    "olfactory_family": "Oxidized/Off-note",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Phenylacetic Acid",
+        "smiles": "O=C(O)Cc1ccccc1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Nonanal",
+        "smiles": "CCCCCCCCC=O",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Isovaleric Acid",
+        "smiles": "CC(C)CC(=O)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Geranyl Formate",
+        "smiles": "CC(=CCCC(=CCOC=O)C)C",
+        "quantity_pct": 30
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Oxidized Byproduct", "Aldehydic / Sparkling Note"],
+        "precise": ["sweaty cheese off-note", "fatty tallow aldehyde", "sharp green rose leaf"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 4.0],
+        "broad": ["Oxidized Byproduct", "Rose / Rosy Note"],
+        "precise": ["stale waxy rose", "fermented sour honey"]
+      },
+      "base": {
+        "time_window_hours": [4.0, 18.0],
+        "broad": ["Oxidized Byproduct", "Musky / Animalic Note"],
+        "precise": ["urinary fermented beeswax", "heavy civet-like honey"]
+      }
+    },
+    "evolution_summary": "At 22.0°C, pungent Isovaleric Acid and fatty Nonanal simulate a spoiled top note before transitioning into the heavy, fermented, and animalic sour-honey drydown of Phenylacetic Acid."
+  },
+  {
+    "id": "suite1_case_26",
+    "title": "Imperial Eau de Cologne",
+    "olfactory_family": "Citrus",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Citral",
+        "smiles": "CC(=CCCC(=CC=O)C)C",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Nerol",
+        "smiles": "CC(=CCCC(=CCO)C)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 10
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Citrus Top Note"],
+        "precise": ["zesty Amalfi lemon", "juicy sweet orange", "crisp bergamot"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 3.5],
+        "broad": ["Citrus Top Note", "Green / Herbal Note", "Rose / Rosy Note"],
+        "precise": ["lemon verbena leaf", "aromatic petitgrain", "fresh neroli blossom"]
+      },
+      "base": {
+        "time_window_hours": [3.5, 10.0],
+        "broad": ["Musky / Animalic Note", "Floral Heart Note"],
+        "precise": ["clean white musk", "faint sweet citrus blossom"]
+      }
+    },
+    "evolution_summary": "At 22.0°C, Limonene and Citral create a classic sparkling lemon-bergamot opening that segues through herbal-floral Linalool and Nerol into a clean Ethylene Brassylate musk drydown."
+  },
+  {
+    "id": "suite1_case_27",
+    "title": "Grand Damask Rose & Violet",
+    "olfactory_family": "Floral",
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Citronellol",
+        "smiles": "CC(CCC=C(C)C)CCO",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCCC(=CCO)C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Phenethyl Alcohol",
+        "smiles": "OCCc1ccccc1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Beta-Ionone",
+        "smiles": "CC(=O)C=CC1=C(C)CCCC1(C)C",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Damascenone",
+        "smiles": "CC=CC(=O)C1=C(C)C=CCC1(C)C",
+        "quantity_pct": 5
+      },
+      {
+        "name": "Exaltolide",
+        "smiles": "O=C1CCCCCCCCCCCCCCO1",
+        "quantity_pct": 15
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Rose / Rosy Note", "Fruity Fresh Note"],
+        "precise": ["dewy Bulgarian rose water", "plum-like berry nuance"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 6.0],
+        "broad": ["Rose / Rosy Note", "Floral Heart Note"],
+        "precise": ["velvety crimson Damask rose", "powdery sweet violet", "jammy rose ketone"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 18.0],
+        "broad": ["Floral Heart Note", "Musky / Animalic Note", "Woody Base Note"],
+        "precise": ["cedar-tinged violet root", "warm cosmetic musk"]
+      }
+    },
+    "evolution_summary": "Warmed on 32.0°C skin, the rose alcohol trio and trace Damascenone bloom into a lush, jammy Damask rose heart, cushioned by powdery Beta-Ionone violet and a velvety Exaltolide base."
+  },
+  {
+    "id": "suite1_case_28",
+    "title": "Opulent Spiced Amber Oriental",
+    "olfactory_family": "Amber/Balsamic",
+    "temp_celsius": 37.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COc1cc(CC=C)ccc1O",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=c1ccc2ccccc2o1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COc1cc(C=O)ccc1O",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Patchoulol",
+        "smiles": "CC1CCC2(C)C3CCC(C)C2(C3)C1(C)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Benzyl Benzoate",
+        "smiles": "O=C(OCc1ccccc1)c2ccccc2",
+        "quantity_pct": 15
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Citrus Top Note", "Spicy Warm Note"],
+        "precise": ["warm bergamot flash", "aromatic clove bud"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 6.0],
+        "broad": ["Spicy Warm Note", "Tonka / Coumarin Note", "Earthy / Patchouli Note"],
+        "precise": ["spiced tonka bean", "earthy camphoraceous patchouli"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 24.0],
+        "broad": ["Balsamic / Amber Note", "Gourmand / Sweet Note"],
+        "precise": ["opulent vanilla resin", "dark amber balsamic trail"]
+      }
+    },
+    "evolution_summary": "At 37.0°C on warm skin, the Linalyl Acetate top flashes off rapidly, unveiling a sumptuous spicy-earthy heart of Eugenol and Patchoulol over an enduring Vanillin-Coumarin amber base."
+  },
+  {
+    "id": "suite1_case_29",
+    "title": "Modern Aromatic Marine Fougère",
+    "olfactory_family": "Fougère",
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Dihydromyrcenol",
+        "smiles": "CC(CCCC(C)(C)O)C=C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Calone",
+        "smiles": "Cc1ccc2OCC(=O)CCc2c1",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=c1ccc2ccccc2o1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(C)CCCC2(C)C1CCC3(C)OCc23",
+        "quantity_pct": 25
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.0],
+        "broad": ["Citrus Top Note", "Green / Herbal Note"],
+        "precise": ["metallic lime", "crisp lavender", "ozonic air"]
+      },
+      "heart": {
+        "time_window_hours": [1.0, 6.0],
+        "broad": ["Marine / Aquatic Note", "Tonka / Coumarin Note"],
+        "precise": ["saline ocean spray", "clean barbershop tonka"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 24.0],
+        "broad": ["Balsamic / Amber Note", "Woody Base Note"],
+        "precise": ["mineral driftwood", "warm ambergris"]
+      }
+    },
+    "evolution_summary": "Dihydromyrcenol and Linalool launch a crisp lime-lavender opening at 22.0°C, transitioning through an ozonic Calone sea-breeze heart into a modern Coumarin and mineral Ambroxan drydown."
+  },
+  {
+    "id": "suite1_case_30",
+    "title": "Fruity Rose Patchouli Chypre",
+    "olfactory_family": "Chypre",
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Gamma-Undecalactone",
+        "smiles": "CCCCCCCC1CCC(=O)O1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCCC(=CCO)C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCC1C(CC(=O)OC)CCC1=O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Patchoulol",
+        "smiles": "CC1CCC2(C)C3CCC(C)C2(C3)C1(C)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Methyl Beta-Orcinolcarboxylate",
+        "smiles": "COC(=O)c1c(C)cc(O)c(C)c1O",
+        "quantity_pct": 15
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Citrus Top Note", "Fruity Fresh Note"],
+        "precise": ["sparkling orange peel", "fuzzy ripe peach"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 5.0],
+        "broad": ["Rose / Rosy Note", "Floral Heart Note", "Fruity Fresh Note"],
+        "precise": ["radiant rose-jasmine bouquet", "nectarine skin"]
+      },
+      "base": {
+        "time_window_hours": [5.0, 20.0],
+        "broad": ["Earthy / Patchouli Note"],
+        "precise": ["dark mossy oakmoss", "earthy woodland patchouli"]
+      }
+    },
+    "evolution_summary": "On 32.0°C skin, bright Limonene and velvety peach lactone open into a luminous rose-jasmine heart before settling into the austere, earthy elegance of Patchoulol and oakmoss ester."
+  },
+  {
+    "id": "suite1_case_31",
+    "title": "Pâtisserie Espresso Caramel",
+    "olfactory_family": "Gourmand",
+    "temp_celsius": 37.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "2-Ethyl-3,5-dimethylpyrazine",
+        "smiles": "CCc1ncc(C)nc1C",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Filbertone",
+        "smiles": "CC=CC(=O)C(C)CC",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCc1occc(=O)c1O",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COc1cc(C=O)ccc1O",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Gamma-Nonalactone",
+        "smiles": "CCCCCC1CCC(=O)O1",
+        "quantity_pct": 25
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Nutty / Pyrazine Note"],
+        "precise": ["roasted espresso crema", "toasted hazelnut"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 5.0],
+        "broad": ["Gourmand / Sweet Note", "Nutty / Pyrazine Note"],
+        "precise": ["burnt sugar praline", "coconut cream pastry"]
+      },
+      "base": {
+        "time_window_hours": [5.0, 18.0],
+        "broad": ["Gourmand / Sweet Note"],
+        "precise": ["rich Madagascar vanilla", "melted caramel glaze"]
+      }
+    },
+    "evolution_summary": "Warm 37.0°C skin projects an immediate nutty espresso-hazelnut aroma from the pyrazine and Filbertone, melting quickly into a decadent coconut-caramel and vanilla pastry drydown."
+  },
+  {
+    "id": "suite1_case_32",
+    "title": "Sacred Sandalwood & Vetiver Temple",
+    "olfactory_family": "Woody",
+    "temp_celsius": 42.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Beta-Caryophyllene",
+        "smiles": "CC1=CCCC(=C)C2CC(C)(C)C2CC1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1CCC2(C)C(CCC(C)=C2C)C1(C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C)(C(C3)CC2)O",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Alpha-Santalol",
+        "smiles": "CC(=CCCC1(C)C2CC3C1(C3)CC2)CO",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Beta-Vetivone",
+        "smiles": "CC1CCC(C(=C)C)CC2=CC(=O)CC12C",
+        "quantity_pct": 20
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Spicy Warm Note", "Woody Base Note"],
+        "precise": ["dry cracked black pepper", "warm cedarwood shavings"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 6.0],
+        "broad": ["Woody Base Note", "Earthy / Patchouli Note"],
+        "precise": ["velvety amber-cedar", "earthy vetiver root"]
+      },
+      "base": {
+        "time_window_hours": [6.0, 24.0],
+        "broad": ["Woody Base Note"],
+        "precise": ["milky sacred sandalwood", "smoky dry vetiver"]
+      }
+    },
+    "evolution_summary": "Heated to 42.0°C on a diffuser blotter, these heavy sesquiterpenes unlock without delay, radiating a peppery cedar opening that settles into a rich, milky sandalwood and earthy vetiver base."
+  },
+  {
+    "id": "suite1_case_33",
+    "title": "Alpine Glacier Aldehydic Pine",
+    "olfactory_family": "Aldehydic",
+    "temp_celsius": 15.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Alpha-Pinene",
+        "smiles": "CC1=CCC2CC1C2(C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC1(C)C2CCC1(C)OC2",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Dodecanal",
+        "smiles": "CCCCCCCCCCCC=O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Bornyl Acetate",
+        "smiles": "CC(=O)OC1CC2CCC1(C)C2(C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C)(C(C3)CC2)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(C)CCCC2(C)C1CCC3(C)OCc23",
+        "quantity_pct": 10
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 1.5],
+        "broad": ["Green / Herbal Note", "Aldehydic / Sparkling Note"],
+        "precise": ["crisp mountain pine needle", "icy eucalyptus frost", "metallic snow"]
+      },
+      "heart": {
+        "time_window_hours": [1.5, 8.0],
+        "broad": ["Aldehydic / Sparkling Note", "Green / Herbal Note", "Woody Base Note"],
+        "precise": ["soapy lily-of-the-valley aldehyde", "balsamic silver fir"]
+      },
+      "base": {
+        "time_window_hours": [8.0, 24.0],
+        "broad": ["Woody Base Note", "Balsamic / Amber Note"],
+        "precise": ["cold dry cedarwood", "mineral crystalline ambergris"]
+      }
+    },
+    "evolution_summary": "In 15.0°C cold air, Alpha-Pinene, Eucalyptol, and Dodecanal evoke frozen pine needles and metallic snow, lingering for hours over a balsamic Bornyl Acetate fir and mineral cedar-ambergris base."
+  },
+  {
+    "id": "suite1_case_34",
+    "title": "Artisanal Chai Spice & Sandalwood",
+    "olfactory_family": "Spicy",
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC1(C)C2CCC1(C)OC2",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Terpinyl Acetate",
+        "smiles": "CC1=CCC(CC1)C(C)(C)OC(=O)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Cinnamaldehyde",
+        "smiles": "O=CC=Cc1ccccc1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COc1cc(CC=C)ccc1O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COc1cc(C=O)ccc1O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Alpha-Santalol",
+        "smiles": "CC(=CCCC1(C)C2CC3C1(C3)CC2)CO",
+        "quantity_pct": 20
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.75],
+        "broad": ["Green / Herbal Note", "Spicy Warm Note"],
+        "precise": ["crushed green cardamom pod", "camphoraceous spice"]
+      },
+      "heart": {
+        "time_window_hours": [0.75, 5.0],
+        "broad": ["Spicy Warm Note"],
+        "precise": ["warm Ceylon cinnamon stick", "aromatic clove bud"]
+      },
+      "base": {
+        "time_window_hours": [5.0, 16.0],
+        "broad": ["Woody Base Note", "Gourmand / Sweet Note"],
+        "precise": ["creamy sandalwood milk", "sweet vanilla chai"]
+      }
+    },
+    "evolution_summary": "Eucalyptol and Terpinyl Acetate replicate freshly crushed green cardamom on 32.0°C skin, leading into a fiery cinnamon-clove heart and a soothing, creamy vanilla-sandalwood drydown."
+  },
+  {
+    "id": "suite1_case_35",
+    "title": "Sunscreen & Salty Driftwood Beach",
+    "olfactory_family": "Marine/Aquatic",
+    "temp_celsius": 37.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Calone",
+        "smiles": "Cc1ccc2OCC(=O)CCc2c1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Benzyl Salicylate",
+        "smiles": "O=C(OCc1ccccc1)c2ccccc2O",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Gamma-Nonalactone",
+        "smiles": "CCCCCC1CCC(=O)O1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Helional",
+        "smiles": "CC(Cc1ccc2OCOc2c1)C=O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(C)CCCC2(C)C1CCC3(C)OCc23",
+        "quantity_pct": 25
+      }
+    ],
+    "expected_notes": {
+      "top": {
+        "time_window_hours": [0.0, 0.5],
+        "broad": ["Marine / Aquatic Note", "Floral Heart Note"],
+        "precise": ["salty ocean surf", "ozonic sea breeze"]
+      },
+      "heart": {
+        "time_window_hours": [0.5, 5.0],
+        "broad": ["Gourmand / Sweet Note", "Floral Heart Note", "Marine / Aquatic Note"],
+        "precise": ["creamy coconut monoi oil", "solar salicylate floral", "wet sea spray"]
+      },
+      "base": {
+        "time_window_hours": [5.0, 20.0],
+        "broad": ["Balsamic / Amber Note", "Woody Base Note"],
+        "precise": ["sun-bleached salty driftwood", "warm ambergris skin"]
+      }
+    },
+    "evolution_summary": "Warmed to 37.0°C on skin, ozonic Calone and Helional open like a sea breeze before blending with creamy coconut lactone, solar Benzyl Salicylate, and salty Ambroxan driftwood."
+  }
+]

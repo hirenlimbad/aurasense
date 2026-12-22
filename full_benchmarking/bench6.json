@@ -1,0 +1,672 @@
+{
+  "temps": [
+    15.0,
+    22.0,
+    32.0,
+    37.0,
+    45.0
+  ],
+  "single_molecule_monotonicity": [
+    {
+      "name": "Limonene",
+      "role": "top_odorant",
+      "flux_0h_by_temp": [
+        1.6370010562054675,
+        2.7932147926297826,
+        5.682059498861568,
+        7.928749128603659,
+        13.135603705018392
+      ],
+      "rem_4h_by_temp": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "flux_monotonic_increasing": true,
+      "evap_monotonic_non_increasing": true
+    },
+    {
+      "name": "Linalool",
+      "role": "heart_odorant",
+      "flux_0h_by_temp": [
+        0.13307604674986934,
+        0.23974808237215534,
+        0.5246686092837742,
+        0.7579489929782798,
+        1.324168353075438
+      ],
+      "rem_4h_by_temp": [
+        0.8603485563249081,
+        0.7527600645203931,
+        0.46586601479511175,
+        0.23726574376514298,
+        4.2004791099556895e-05
+      ],
+      "flux_monotonic_increasing": true,
+      "evap_monotonic_non_increasing": true
+    },
+    {
+      "name": "Vanillin",
+      "role": "base_odorant",
+      "flux_0h_by_temp": [
+        4.8065178543441514e-05,
+        9.980648280216778e-05,
+        0.0002646942350480698,
+        0.0004192923746491499,
+        0.0008466048045012747
+      ],
+      "rem_4h_by_temp": [
+        0.9887894198095115,
+        0.9886960123319117,
+        0.9883944415458686,
+        0.9881093042623655,
+        0.9873193340605032
+      ],
+      "flux_monotonic_increasing": true,
+      "evap_monotonic_non_increasing": true
+    },
+    {
+      "name": "Water",
+      "role": "volatile_non_odorant",
+      "flux_0h_by_temp": [
+        9.446719784763147,
+        14.374097087710357,
+        24.979210915184797,
+        32.29637968198428,
+        47.506846598244536
+      ],
+      "rem_4h_by_temp": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "flux_monotonic_increasing": true,
+      "evap_monotonic_non_increasing": true
+    },
+    {
+      "name": "Dipropylene Glycol",
+      "role": "carrier",
+      "flux_0h_by_temp": [
+        0.017431740299871035,
+        0.03309700341583522,
+        0.07775891990143892,
+        0.11620314823846435,
+        0.2138778175694437
+      ],
+      "rem_4h_by_temp": [
+        0.9818929303256896,
+        0.9663440291197394,
+        0.921556241198067,
+        0.882726494255006,
+        0.7835531098865204
+      ],
+      "flux_monotonic_increasing": true,
+      "evap_monotonic_non_increasing": true
+    }
+  ],
+  "antoine_validation": {
+    "mae_log10_vp": 0.03838447227292581,
+    "rows": [
+      {
+        "name": "Water",
+        "temp_c": 15.0,
+        "exp_log_vp_mmHg": 1.1049,
+        "pred_log_vp_mmHg": 1.1391,
+        "abs_err": 0.0342
+      },
+      {
+        "name": "Water",
+        "temp_c": 22.0,
+        "exp_log_vp_mmHg": 1.2958,
+        "pred_log_vp_mmHg": 1.3065,
+        "abs_err": 0.0106
+      },
+      {
+        "name": "Water",
+        "temp_c": 32.0,
+        "exp_log_vp_mmHg": 1.5511,
+        "pred_log_vp_mmHg": 1.5322,
+        "abs_err": 0.0189
+      },
+      {
+        "name": "Water",
+        "temp_c": 37.0,
+        "exp_log_vp_mmHg": 1.6717,
+        "pred_log_vp_mmHg": 1.6396,
+        "abs_err": 0.032
+      },
+      {
+        "name": "Water",
+        "temp_c": 45.0,
+        "exp_log_vp_mmHg": 1.8555,
+        "pred_log_vp_mmHg": 1.8045,
+        "abs_err": 0.0511
+      },
+      {
+        "name": "Ethanol",
+        "temp_c": 15.0,
+        "exp_log_vp_mmHg": 1.5067,
+        "pred_log_vp_mmHg": 1.562,
+        "abs_err": 0.0553
+      },
+      {
+        "name": "Ethanol",
+        "temp_c": 22.0,
+        "exp_log_vp_mmHg": 1.6925,
+        "pred_log_vp_mmHg": 1.7107,
+        "abs_err": 0.0182
+      },
+      {
+        "name": "Ethanol",
+        "temp_c": 32.0,
+        "exp_log_vp_mmHg": 1.9408,
+        "pred_log_vp_mmHg": 1.9114,
+        "abs_err": 0.0294
+      },
+      {
+        "name": "Ethanol",
+        "temp_c": 37.0,
+        "exp_log_vp_mmHg": 2.0579,
+        "pred_log_vp_mmHg": 2.0069,
+        "abs_err": 0.0511
+      },
+      {
+        "name": "Ethanol",
+        "temp_c": 45.0,
+        "exp_log_vp_mmHg": 2.2365,
+        "pred_log_vp_mmHg": 2.1534,
+        "abs_err": 0.0831
+      }
+    ]
+  },
+  "crossover_acceleration": [
+    {
+      "id": "suite3_case_01",
+      "title": "Zesty Orange Terpene to Sweet Vanilla Base Crossover",
+      "t_cross_by_temp": [
+        2.0,
+        1.5,
+        0.5,
+        0.5,
+        0.25
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_02",
+      "title": "Juicy Pineapple Ester to Warm Coumarin Hay Crossover",
+      "t_cross_by_temp": [
+        1.5,
+        0.75,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_03",
+      "title": "Crisp Cut Grass to Velvety Macrocyclic Musk Crossover",
+      "t_cross_by_temp": [
+        12.0,
+        6.0,
+        4.0,
+        3.0,
+        1.5
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_04",
+      "title": "Sparkling Bergamot Acetate to Dry Ambergris Ambroxan Crossover",
+      "t_cross_by_temp": [
+        36.0,
+        24.0,
+        12.0,
+        8.0,
+        6.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_05",
+      "title": "Metallic Citrus Aldehyde to Creamy Sandalwood Alcohol Crossover",
+      "t_cross_by_temp": [
+        12.0,
+        8.0,
+        6.0,
+        4.0,
+        3.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_06",
+      "title": "Eucalyptus Camphoraceous Top to Dark Earthy Patchouli Crossover",
+      "t_cross_by_temp": [
+        6.0,
+        4.0,
+        2.0,
+        1.5,
+        1.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_07",
+      "title": "Crisp Banana-Pear Ester to Smoked Birch Tar Phenol Crossover",
+      "t_cross_by_temp": [
+        1.0,
+        0.5,
+        0.25,
+        0.25,
+        0.1
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_08",
+      "title": "Resinous Pine Terpene to Cotton Candy Maltol Crossover",
+      "t_cross_by_temp": [
+        1.5,
+        0.75,
+        0.5,
+        0.5,
+        0.25
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_09",
+      "title": "Floral-Woody Linalool Top-Heart to Deep Rose Geraniol Heart Crossover",
+      "t_cross_by_temp": [
+        18.0,
+        12.0,
+        6.0,
+        4.0,
+        2.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_10",
+      "title": "Leafy Green Hexenol to Radiant Jasmine Hedione Crossover",
+      "t_cross_by_temp": [
+        12.0,
+        8.0,
+        4.0,
+        3.0,
+        2.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_11",
+      "title": "Zesty Lemon Citral to Warm Clove Eugenol Crossover",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": false,
+      "strict_acceleration_15_to_45": false
+    },
+    {
+      "id": "suite3_case_12",
+      "title": "Honeyed Rose Phenethyl Alcohol to Violet-Woody Beta-Ionone Crossover",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        36.0,
+        18.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_13",
+      "title": "Grape Blossom Methyl Anthranilate to Creamy Heliotropin Crossover",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": false,
+      "strict_acceleration_15_to_45": false
+    },
+    {
+      "id": "suite3_case_14",
+      "title": "Green Apple-Rose Damascone to Velvety Cashmeran Wood Crossover",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": false,
+      "strict_acceleration_15_to_45": false
+    },
+    {
+      "id": "suite3_case_15",
+      "title": "Soapy Aldehyde C12 MNA to Creamy Peach C14 Lactone Crossover",
+      "t_cross_by_temp": [
+        null,
+        36.0,
+        18.0,
+        12.0,
+        8.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_16",
+      "title": "Trace Roasted Popcorn Pyrazine to Smooth Cedar-Sandalwood Crossover",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": false,
+      "strict_acceleration_15_to_45": false
+    },
+    {
+      "id": "suite3_case_17",
+      "title": "Bulk Citronellol Rose to Potent Raspberry Ketone Base Crossover",
+      "t_cross_by_temp": [
+        null,
+        null,
+        36.0,
+        36.0,
+        18.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_18",
+      "title": "Trace Marine Calone Breeze to Heavy Benzoin-Vanilla Crossover",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": false,
+      "strict_acceleration_15_to_45": false
+    },
+    {
+      "id": "suite3_case_19",
+      "title": "High-Load Lavender Terpene to Potent Oakmoss Phenolic Crossover",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": false,
+      "strict_acceleration_15_to_45": false
+    },
+    {
+      "id": "suite3_case_20",
+      "title": "Trace Green Galbanum Ketone to Creamy Lactonic Sandalwood Crossover",
+      "t_cross_by_temp": [
+        null,
+        null,
+        6.0,
+        3.0,
+        2.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_21",
+      "title": "Cold-Delayed Sweet Orange to Cinnamon Spice Crossover at 15\u00b0C",
+      "t_cross_by_temp": [
+        1.5,
+        1.0,
+        0.5,
+        0.5,
+        0.25
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_22",
+      "title": "Cold-Delayed Green Pear Ester to Floral Jasmine Indole Crossover at 15\u00b0C",
+      "t_cross_by_temp": [
+        3.0,
+        2.0,
+        1.0,
+        0.75,
+        0.5
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_23",
+      "title": "Skin-Warmth Accelerated Lavender to Tonka Crossover at 32\u00b0C",
+      "t_cross_by_temp": [
+        8.0,
+        6.0,
+        4.0,
+        3.0,
+        1.5
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_24",
+      "title": "Skin-Warmth Accelerated Grapefruit to Vetiver-Woody Crossover at 32\u00b0C",
+      "t_cross_by_temp": [
+        4.0,
+        3.0,
+        1.5,
+        1.0,
+        0.5
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_25",
+      "title": "Thermal-Flash Rose Oxide to Dark Oud-Leather Crossover at 40\u00b0C",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": false,
+      "strict_acceleration_15_to_45": false
+    },
+    {
+      "id": "suite3_case_31",
+      "title": "EDP Citrus-Floral-Ambergris Accord in 80% Ethanol",
+      "t_cross_by_temp": [
+        12.0,
+        6.0,
+        3.0,
+        2.0,
+        null
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_32",
+      "title": "DPG-Diluted Green-Jasmine-Musk Accord",
+      "t_cross_by_temp": [
+        12.0,
+        6.0,
+        4.0,
+        3.0,
+        2.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_33",
+      "title": "IPM Skin-Applied Spicy Clove to Vanilla Accord at 32C",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        18.0,
+        12.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_34",
+      "title": "Triethyl Citrate Fruity-Rose-Cedar Pyramid",
+      "t_cross_by_temp": [
+        18.0,
+        18.0,
+        18.0,
+        18.0,
+        18.0
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": false
+    },
+    {
+      "id": "suite3_case_35",
+      "title": "5-Component Classic Fougere in 75% Ethanol",
+      "t_cross_by_temp": [
+        24.0,
+        18.0,
+        12.0,
+        12.0,
+        null
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_36",
+      "title": "Trace Popcorn Pyrazine vs Heavy Musk in 80% DPG",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": false,
+      "strict_acceleration_15_to_45": false
+    },
+    {
+      "id": "suite3_case_37",
+      "title": "Warm 37C Skin Ozonic-Citrus-Cedar EDP",
+      "t_cross_by_temp": [
+        0.25,
+        0.05,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_38",
+      "title": "Cold 15C Aldehydic-Gourmand Accord in TEC",
+      "t_cross_by_temp": [
+        12.0,
+        6.0,
+        3.0,
+        3.0,
+        1.5
+      ],
+      "accelerates_monotonic": true,
+      "strict_acceleration_15_to_45": true
+    },
+    {
+      "id": "suite3_case_39",
+      "title": "5-Component Bergamot-Rose-Clove-Patchouli Chypre in Ethanol",
+      "t_cross_by_temp": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "accelerates_monotonic": false,
+      "strict_acceleration_15_to_45": false
+    }
+  ],
+  "note_accuracy_by_temp_all_35": {
+    "15.0": {
+      "n": 35,
+      "top": 1.0,
+      "heart": 0.9428571428571428,
+      "base": 0.9142857142857143,
+      "all_3": 0.8857142857142857,
+      "at_least_1": 1.0
+    },
+    "22.0": {
+      "n": 35,
+      "top": 1.0,
+      "heart": 0.9428571428571428,
+      "base": 0.9142857142857143,
+      "all_3": 0.9142857142857143,
+      "at_least_1": 1.0
+    },
+    "32.0": {
+      "n": 35,
+      "top": 1.0,
+      "heart": 0.9428571428571428,
+      "base": 0.8857142857142857,
+      "all_3": 0.8857142857142857,
+      "at_least_1": 1.0
+    },
+    "37.0": {
+      "n": 35,
+      "top": 1.0,
+      "heart": 0.9428571428571428,
+      "base": 0.8857142857142857,
+      "all_3": 0.8857142857142857,
+      "at_least_1": 1.0
+    },
+    "45.0": {
+      "n": 35,
+      "top": 1.0,
+      "heart": 0.9428571428571428,
+      "base": 0.8857142857142857,
+      "all_3": 0.8571428571428571,
+      "at_least_1": 1.0
+    }
+  }
+}

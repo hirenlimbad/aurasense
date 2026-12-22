@@ -1,0 +1,32 @@
+{
+  "n_train": 236634,
+  "n_val": 28360,
+  "n_test": 32165,
+  "ensemble_mae_ev": NaN,
+  "ensemble_mae_kcal": NaN,
+  "closed_shell_mae_ev": 0.12519319355487823,
+  "retained_85_triage_mae_ev": NaN,
+  "silent_failure_pct": 0.0,
+  "false_alarm_pct": 0.0,
+  "pearson_r_uq": 0.0,
+  "spearman_rho_uq": 0.0,
+  "cov90_mondrian_pct": 0.0,
+  "cov90_zeroshot_mondrian_pct": 0.0,
+  "width90_mondrian_ev": NaN,
+  "conformer_stress_test": {
+    "n_tested": 0,
+    "xtb_conf_std_ev": 0.0,
+    "model_conf_std_ev": 0.0
+  },
+  "calibrated_uq_weights": {
+    "w_alea": 0.5,
+    "w_epi": 1.0,
+    "w_mahal": 0.15
+  },
+  "mondrian_quantiles_90": {
+    "global": NaN,
+    "zero_shot": NaN,
+    "degenerate_orbital": NaN,
+    "core_seen": NaN
+  }
+}

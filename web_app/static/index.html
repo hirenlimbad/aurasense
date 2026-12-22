@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraSense | Decoupled Olfactory Intelligence Studio</title>
+  <link rel="stylesheet" href="/static/css/style.css?v=3.13">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚗️</text></svg>">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo-area">
+      <div class="logo-badge">AS-3.0</div>
+      <div class="logo-titles">
+        <h1>AuraSense Studio</h1>
+        <p>Decoupled Olfactory Intelligence • Stages 1, 2, &amp; 3</p>
+      </div>
+    </div>
+
+    <div class="header-controls">
+      <button class="batch-eval-btn" id="openBatchModalBtn" title="Evaluate JSON Formula across all observers & timestamps">
+        <span>📋</span>
+        <span>JSON Batch Evaluator</span>
+      </button>
+
+      <div class="status-pill" id="statusPill">
+        <div class="status-dot" id="statusDot"></div>
+        <span id="statusText">Connected to Engine</span>
+      </div>
+
+      <button class="theme-toggle-btn" id="themeToggleBtn" title="Toggle Light / Dark Mode">
+        <span id="themeIcon">🌙</span>
+        <span id="themeLabel">Dark</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main 2-Column Layout -->
+  <main class="studio-two-col">
+
+    <!-- COLUMN 1: FORMULA COMPOSER -->
+    <div class="card" id="formulaComposerCard">
+      <div class="card-title-row">
+        <h2>⚗️ Formula Composer</h2>
+        <div class="composer-header-actions">
+          <button class="btn-predict-now" id="predictNowBtn" title="Run biophysical ODE & manifold prediction immediately">⚡ Predict</button>
+          <span class="badge predict-status-badge" id="predictStatusBadge" style="display: none;"></span>
+          <span class="badge" id="ingCountBadge">3 Ingredients</span>
+        </div>
+      </div>
+
+      <!-- Presets -->
+      <div class="preset-section">
+        <label for="presetSelect">Archetype Formula Preset</label>
+        <select id="presetSelect" class="preset-dropdown">
+          <option value="three_phase_pyramid">3-Phase Pyramid (Ethyl Butyrate + Geraniol + Coumarin)</option>
+          <option value="classic_chypre" selected>Chypre / Fougère (Limonene + Linalool + Coumarin)</option>
+          <option value="classic_cologne">Classic Eau de Cologne (Limonene + Citral + Linalool)</option>
+          <option value="amber_gourmand">Warm Amber Gourmand (Linalool + Coumarin + Vanillin)</option>
+          <option value="grojsman_accord">Grojsman Diffusive Accord (Iso E Super + Hedione + Geraniol)</option>
+          <option value="aquatic_marine">Aquatic Marine Cologne (Limonene + Calone + Ambroxan)</option>
+          <option value="woody_chypre">Woody Chypre (Limonene + Patchoulol + Iso E Super)</option>
+          <option value="citrus_rose_vanilla">Citrus Rose Vanilla (Limonene + Geraniol + Vanillin)</option>
+          <option value="spicy_oriental">Spicy Oriental (Benzaldehyde + Eugenol + Vanillin)</option>
+          <option value="fruity_gourmand">Fruity Gourmand (Isoamyl Acetate + Maltol + Coumarin)</option>
+        </select>
+      </div>
+
+      <!-- Substrate Selection -->
+      <div class="substrate-row">
+        <span style="font-size: 0.75rem; font-weight: 600; color: var(--muted-foreground); text-transform: uppercase;">Substrate</span>
+        <div class="substrate-chips" id="substrateChips">
+          <button class="chip active" data-substrate="blotter">Blotter (25°C)</button>
+          <button class="chip" data-substrate="skin">Skin (32°C)</button>
+          <button class="chip" data-substrate="glass">Glass</button>
+        </div>
+      </div>
+
+      <!-- Environment Temperature Schedule -->
+      <div class="temp-env-panel" id="tempEnvPanel">
+        <div class="temp-env-header">
+          <span class="temp-env-label">🌡️ Environment Temp</span>
+          <div class="temp-mode-chips" id="tempModeChips">
+            <button type="button" class="chip active" data-temp-mode="default">Default</button>
+            <button type="button" class="chip" data-temp-mode="constant">Constant</button>
+            <button type="button" class="chip" data-temp-mode="ramp">Interpolated</button>
+          </div>
+        </div>
+
+        <div id="tempConstantSection" class="temp-subpanel" style="display: none;">
+          <div class="temp-constant-row">
+            <input type="range" id="tempConstantSlider" min="-10" max="85" step="0.5" value="25">
+            <div class="temp-unit-input">
+              <input type="number" id="tempConstantInput" min="-10" max="85" step="0.5" value="25">
+              <span>°C</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="tempRampSection" class="temp-subpanel" style="display: none;">
+          <div class="temp-presets-row" id="tempPresetsRow">
+            <button type="button" class="temp-preset-pill" data-temp-preset="warm_10m_2h">10m→2h: 30→40°C</button>
+            <button type="button" class="temp-preset-pill" data-temp-preset="outdoor">Outdoor 22→38°C</button>
+            <button type="button" class="temp-preset-pill" data-temp-preset="cool">Cool 35→18°C</button>
+            <button type="button" class="temp-preset-pill" data-temp-preset="day_cycle">Day Cycle</button>
+          </div>
+
+          <div id="tempSimpleRampBox">
+            <div class="temp-ramp-grid">
+              <div class="temp-field">
+                <label for="tempStartTimeInput">Start Time (tₓ)</label>
+                <div class="temp-input-pair">
+                  <input type="number" id="tempStartTimeInput" min="0" step="any" value="10">
+                  <select id="tempStartTimeUnit">
+                    <option value="min" selected>min</option>
+                    <option value="hr">hr</option>
+                  </select>
+                </div>
+              </div>
+              <div class="temp-field">
+                <label for="tempEndTimeInput">End Time (tᵧ)</label>
+                <div class="temp-input-pair">
+                  <input type="number" id="tempEndTimeInput" min="0" step="any" value="2">
+                  <select id="tempEndTimeUnit">
+                    <option value="min">min</option>
+                    <option value="hr" selected>hr</option>
+                  </select>
+                </div>
+              </div>
+              <div class="temp-field">
+                <label for="tempStartValInput">Start Temp (°C)</label>
+                <div class="temp-unit-input">
+                  <input type="number" id="tempStartValInput" min="-10" max="85" step="0.5" value="30">
+                  <span>°C</span>
+                </div>
+              </div>
+              <div class="temp-field">
+                <label for="tempEndValInput">End Temp (°C)</label>
+                <div class="temp-unit-input">
+                  <input type="number" id="tempEndValInput" min="-10" max="85" step="0.5" value="40">
+                  <span>°C</span>
+                </div>
+              </div>
+            </div>
+            <div class="temp-before-row">
+              <label for="tempBeforeModeSelect">Before tₓ</label>
+              <select id="tempBeforeModeSelect">
+                <option value="hold_start" selected>Hold Start Temp</option>
+                <option value="baseline">Substrate Baseline</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="tempMultiKeyframeBox" style="display: none;">
+            <div class="temp-keyframes-list" id="tempKeyframesList"></div>
+            <button type="button" class="btn-temp-secondary" id="addTempKeyframeBtn">+ Add Point</button>
+          </div>
+
+          <div class="temp-mode-footer">
+            <button type="button" class="btn-temp-link" id="toggleMultiKeyframeBtn">+ Multi-Point Schedule</button>
+          </div>
+
+          <div class="temp-preview-wrap">
+            <svg id="tempPreviewSvg" viewBox="0 0 280 42" preserveAspectRatio="none"></svg>
+            <div class="temp-summary-caption" id="tempSummaryCaption"></div>
+          </div>
+        </div>
+
+        <div id="tempValidationError" class="temp-error-text" style="display: none;"></div>
+      </div>
+
+      <div class="composer-hint-row">
+        <span>↑↓ to reorder • 🔒 to lock %</span>
+      </div>
+
+      <!-- Ingredient Sliders -->
+      <div class="ingredients-list" id="ingredientsList">
+        <!-- Dynamically generated ingredient cards with sliders -->
+      </div>
+
+      <div id="composerErrorBanner" class="composer-error-banner" style="display: none;"></div>
+
+      <button class="btn-add-ing" id="openAddModalBtn">
+        <span>+</span> Add Molecule / Custom SMILES
+      </button>
+      <button class="btn-add-ing" id="openLoadFormulaModalBtn" style="margin-top: 0.45rem;">
+        <span>{ }</span> Load Custom Formula (JSON)
+      </button>
+    </div>
+
+    <!-- COLUMN 2: WIDE TEMPORAL & PERCEPTUAL CANVAS -->
+    <div class="center-column">
+
+      <!-- Calibration Mode & Lexicon Control Strip -->
+      <div class="card observer-bar-card" id="observerBarCard">
+        <div class="observer-bar-top">
+          <div class="observer-bar-select-wrap">
+            <label for="observerSelect">Calibration Mode &amp; Vocabulary Lexicon</label>
+            <select id="observerSelect" class="observer-dropdown">
+              <option value="multi_source" selected>Multi-Source Universal (TGSC + DREAM + ODT Ensemble)</option>
+              <option value="tgsc_substantivity">TGSC Substantivity &amp; Blotter Pyramid (Perfumer Lexicon)</option>
+              <option value="dream_consensus">Human Consensus Panel (DREAM N=49 Cohort)</option>
+              <option value="attar_natural">Traditional Attar / Natural Distillation Lexicon</option>
+            </select>
+          </div>
+          <div class="conformal-guarantee-badge">
+            <span>Split-Conformal</span>
+            <span class="active-pct">90% Coverage (α = 0.10)</span>
+          </div>
+        </div>
+        <div class="anosmia-alert-box" id="anosmiaAlert">
+          <!-- Dynamically populated with active calibration mode metadata -->
+        </div>
+      </div>
+
+      <!-- Scent Evolution Graph Card -->
+      <div class="card evolution-graph-card" id="evolutionGraphCard">
+        <div class="card-title-row">
+          <div class="evolution-title-wrap">
+            <h2>📈 Scent Evolution Graph — <span id="graphObserverName">Selected Observer</span></h2>
+            <div class="evolution-subtext">Hover any node for full conformal &amp; driver breakdown • Click any node to scrub • Dynamic thermodynamic evaporation intervals</div>
+          </div>
+          <div class="evolution-tab-controls" role="tablist">
+            <button type="button" class="evolution-tab-btn active" id="tabSensoryBtn" data-tab="sensory">
+              24-Hour Scent Journey
+            </button>
+            <button type="button" class="evolution-tab-btn" id="tabBiophysBtn" data-tab="biophys">
+              Vapor Occupancy &amp; Aging
+            </button>
+          </div>
+        </div>
+
+        <div class="evolution-chart-body">
+          <div class="evolution-filter-bar" id="evolutionFilterBar">
+            <button type="button" class="evolution-filter-pill" id="toggleAdvancedTelemetryBtn" title="Switch between the 24-Hour Single-Curve Scent Journey and Multi-Tag Conformal Telemetry">
+              🔬 Advanced: Multi-Tag Conformal Telemetry
+            </button>
+            <span class="evolution-filter-label telemetry-only-ctrl" style="display: none;">Highlight Paths:</span>
+            <button type="button" class="evolution-filter-pill telemetry-only-ctrl" id="filterConformalBtn" style="display: none;" title="Highlight only curve segments and nodes inside the 90% split-conformal acceptance set">
+              🎯 In Conformal Range (90% Set)
+            </button>
+            <button type="button" class="evolution-filter-pill telemetry-only-ctrl" id="filterExperiencedBtn" style="display: none;" title="Highlight only curve segments and nodes perceptible above human Odor Detection Threshold (OAV ≥ 1×)">
+              👃 Human-Experienced (OAV ≥ 1×)
+            </button>
+            <button type="button" class="evolution-filter-pill active telemetry-only-ctrl" id="curveLensBtn" style="display: none;" title="Toggle between per-timestep Relative Perceptual Dominance (Softmax) and Raw Intensity (%)">
+              ⚖️ Relative Dominance (Softmax)
+            </button>
+            <button type="button" class="evolution-filter-reset" id="filterResetBtn" style="display: none;" title="Show all paths normally">
+              Reset
+            </button>
+            <button type="button" class="raw-timeline-toggle-btn" id="rawTimelineToggleBtn" title="Show/hide unmerged per-timestamp raw scent predictions">
+              Raw Timeline
+            </button>
+          </div>
+          <div class="evolution-legend" id="evolutionLegend"></div>
+          <div class="evolution-svg-container" id="evolutionSvgContainer">
+            <svg id="evolutionSvg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid meet"></svg>
+            <div id="chartLoadingOverlay" class="chart-loading-overlay" aria-hidden="true">
+              <div class="chart-loading-pill">
+                <span class="chart-loading-spinner"></span>
+                <span id="chartLoadingText">Simulating fragrance trajectory...</span>
+              </div>
+            </div>
+            <div id="chartTooltip" class="chart-tooltip" style="display: none;"></div>
+          </div>
+          <div class="journey-summary-strip" id="journeySummaryStrip" style="display: none;">
+            <div class="journey-card" id="journeyTopCard">
+              <div class="journey-card-phase">Top Notes</div>
+              <div class="journey-card-scent">—</div>
+              <div class="journey-card-meta"></div>
+            </div>
+            <div class="journey-card" id="journeyHeartCard">
+              <div class="journey-card-phase">Heart Notes</div>
+              <div class="journey-card-scent">—</div>
+              <div class="journey-card-meta"></div>
+            </div>
+            <div class="journey-card" id="journeyBaseCard">
+              <div class="journey-card-phase">Base Notes</div>
+              <div class="journey-card-scent">—</div>
+              <div class="journey-card-meta"></div>
+            </div>
+            <div class="journey-card journey-card-inshort" id="journeyInShortCard">
+              <div class="journey-card-phase">✓ In Short</div>
+              <div class="journey-card-summary">Run a simulation to view the 24-hour scent journey summary.</div>
+            </div>
+          </div>
+          <div class="raw-timeline-panel" id="rawTimelinePanel" style="display: none;">
+            <div class="raw-timeline-header">
+              <span class="raw-timeline-title">Unmerged Per-Timestamp Predictions (Debug View)</span>
+              <span class="raw-timeline-sub">Raw pre-consolidation scent vs. grouped phase</span>
+            </div>
+            <div class="raw-timeline-table-wrap">
+              <table class="raw-timeline-table">
+                <thead>
+                  <tr>
+                    <th>Time</th>
+                    <th>Int%</th>
+                    <th>Raw Scent (Unmerged)</th>
+                    <th>Grouped Phase</th>
+                    <th>Top Audible Drivers (Occupancy%)</th>
+                    <th>Fine Notes</th>
+                  </tr>
+                </thead>
+                <tbody id="rawTimelineBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Timeline Card -->
+      <div class="timeline-card">
+        <div class="card-title-row">
+          <h2>⏱️ Physical Evaporation &amp; Autoxidation Scrubber</h2>
+          <span class="badge" id="rateBadge">Stage 1 ODEs</span>
+        </div>
+
+        <div class="timeline-controls">
+          <button class="play-btn" id="playBtn">
+            <span id="playIcon">▶</span>
+            <span id="playLabel">Play Drydown</span>
+          </button>
+          <div class="time-display" id="timeDisplay">t = 0.25 h</div>
+          <div class="scrubber-wrap">
+            <input type="range" id="timeSlider" class="time-slider" min="0" max="8" step="1" value="1">
+            <div class="time-ticks" id="scrubberTimeTicks">
+              <span>0h (Fresh)</span>
+              <span>Top</span>
+              <span>Heart</span>
+              <span>Base</span>
+              <span>24h (Drydown)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Headspace Occupancy & Telemetry Card -->
+      <div class="chart-card">
+        <div class="card-title-row">
+          <h2>💨 Olfactory Mucosa Vapor Occupancy &amp; Autoxidation</h2>
+          <span class="badge" id="phaseBadge">Top Note Phase</span>
+        </div>
+
+        <!-- Dynamic Headspace Bars -->
+        <div class="headspace-bars" id="headspaceBars">
+          <!-- Dynamically populated via JS -->
+        </div>
+
+        <!-- Biophysical Telemetry -->
+        <div class="telemetry-row">
+          <div class="telemetry-box">
+            <div class="telemetry-val" id="mucusConcVal">-1.73</div>
+            <div class="telemetry-lbl">log₁₀ C_mucus (M)</div>
+          </div>
+          <div class="telemetry-box">
+            <div class="telemetry-val" id="emissionVal">0.36 µg/s</div>
+            <div class="telemetry-lbl">Headspace Emission</div>
+          </div>
+          <div class="telemetry-box">
+            <div class="telemetry-val" id="autoxVal">0.00%</div>
+            <div class="telemetry-lbl">M_ox (Autoxidation)</div>
+          </div>
+          <div class="telemetry-box">
+            <div class="telemetry-val" id="dominantVal">Limonene</div>
+            <div class="telemetry-lbl">Dominant Vapor</div>
+          </div>
+          <div class="telemetry-box">
+            <div class="telemetry-val" id="tempVal">25.0 °C</div>
+            <div class="telemetry-lbl">Env Temp</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drydown Timeline Card -->
+      <div class="card timeline-table-card" id="timelineTableCard">
+        <div class="card-title-row">
+          <h2>📅 Drydown Timeline (<span id="timelineObserverName">Selected Observer</span>)</h2>
+          <span class="badge" id="timelineCountBadge">9 Snapshots</span>
+        </div>
+        <div class="timeline-table-wrap">
+          <table class="timeline-table" id="drydownTimelineTable">
+            <thead>
+              <tr>
+                <th style="width: 75px;">Time</th>
+                <th style="width: 150px;">Dominant Vapor</th>
+                <th>Active Tags (90% Set)</th>
+                <th style="width: 90px; text-align: right;">Max OAV</th>
+              </tr>
+            </thead>
+            <tbody id="drydownTimelineTbody">
+              <!-- Populated dynamically via JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Collapsed Drawer: All Evaluated Tags & 64-D Manifold Z(t) -->
+      <details class="card all-tags-drawer" id="allTagsDrawer">
+        <summary class="all-tags-summary">
+          <span>🔍 All Evaluated Tags &amp; 64-D Manifold Z(t) at current time</span>
+          <span class="badge" id="allTagsCountBadge">Stage 3 Semantics</span>
+        </summary>
+        <div class="all-tags-drawer-body">
+          <div class="conformal-filter-bar">
+            <div class="conformal-guarantee-badge">
+              <span>Split-Conformal</span>
+              <span class="active-pct">90% Coverage (α = 0.10)</span>
+            </div>
+            <label class="toggle-show-all-label" title="Toggle visibility of inactive and faded tags">
+              <input type="checkbox" id="showAllTagsToggle" checked>
+              <span>Show inactive / faded tags</span>
+            </label>
+          </div>
+
+          <div class="tags-container" id="tagsContainer">
+            <!-- Dynamically rendered tag cards -->
+          </div>
+
+          <details class="manifold-details" id="manifoldDetails">
+            <summary>Advanced: 64-D Biological Manifold Z(t) in S⁶³</summary>
+            <div class="manifold-canvas-wrap">
+              <canvas id="manifoldCanvas" width="680" height="44"></canvas>
+            </div>
+          </details>
+        </div>
+      </details>
+
+    </div>
+
+  </main>
+
+  <!-- Add Molecule / Custom SMILES Modal -->
+  <div class="modal-overlay" id="addMoleculeModal">
+    <div class="modal-content">
+      <h3>Add Molecule or Custom SMILES</h3>
+
+      <div class="add-mode-tabs">
+        <button type="button" class="add-mode-btn active" id="modePaletteBtn" data-mode="palette">Catalog Palette</button>
+        <button type="button" class="add-mode-btn" id="modeCustomBtn" data-mode="custom">Custom SMILES</button>
+      </div>
+
+      <div id="paletteInputSection" class="form-group">
+        <label for="molSelect">Pre-featurized Catalog Molecule</label>
+        <select id="molSelect">
+          <option value="Citral|CC(=C)CCC=C(C)C=O|top">Citral (Fresh Lemon Top) - C10H16O</option>
+          <option value="Geraniol|CC(=CCCC(=CCO)C)C|heart">Geraniol (Sweet Rose Heart) - C10H18O</option>
+          <option value="Vanillin|O=Cc1ccc(O)c(OC)c1|base">Vanillin (Sweet Balsamic Base) - C8H8O3</option>
+          <option value="Iso E Super|CC(=O)C1(C)CC(C)C2=C(CCC(C)(C)C2)C1|base">Iso E Super (Woody Amber Fixative) - C16H26O</option>
+          <option value="Hedione|COC(=O)CC1C(=O)CCCC1CCC|heart">Hedione (Radiant Diffusive Jasmine) - C13H22O3</option>
+          <option value="Eugenol|COc1cc(ccc1O)CC=C|heart">Eugenol (Warm Clove Spice) - C10H12O2</option>
+          <option value="Beta-Myrcene|CC(=C)CCC=C(C)C=C|top">Beta-Myrcene (Balsamic Terpene) - C10H16</option>
+        </select>
+      </div>
+
+      <div id="customSmilesSection" style="display: none;">
+        <div class="form-group">
+          <label for="customMolName">Molecule Name</label>
+          <input type="text" id="customMolName" placeholder="e.g. Ambroxan or Cis-3-Hexenol">
+        </div>
+        <div class="form-group">
+          <label for="customMolSmiles">SMILES String</label>
+          <input type="text" id="customMolSmiles" placeholder="e.g. CC1(C)CCCC2(C)C1CCC3(C)C2CCO3" style="font-family: ui-monospace, monospace;">
+        </div>
+        <div class="form-group">
+          <label for="customMolTier">Volatility Tier (Display Badge)</label>
+          <select id="customMolTier">
+            <option value="top">Top Note</option>
+            <option value="heart" selected>Heart Note</option>
+            <option value="base">Base Note</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="addModalError" class="composer-error-banner" style="display: none; margin-bottom: 0.75rem;"></div>
+
+      <div class="modal-actions">
+        <button class="btn-secondary" id="closeModalBtn">Cancel</button>
+        <button class="btn-primary" id="confirmAddMolBtn">Add to Formula</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load Custom Formula JSON Modal -->
+  <div class="modal-overlay" id="loadFormulaModal">
+    <div class="modal-content" style="max-width: 560px; width: 92%;">
+      <h3>Load Custom Formula (JSON)</h3>
+      <p class="modal-subtitle" style="margin-bottom: 0.85rem; color: var(--muted-foreground); font-size: 0.85rem;">
+        Paste a JSON array of ingredients (<code>name</code>, <code>smiles</code>, <code>quantity_pct</code>) or upload a <code>.json</code> file. Quantities are automatically normalized to 100%.
+      </p>
+
+      <div class="form-group">
+        <label for="loadFormulaFileInput">Upload .json File (Optional)</label>
+        <input type="file" id="loadFormulaFileInput" accept=".json,application/json" style="font-size: 0.85rem;">
+      </div>
+
+      <div class="form-group">
+        <label for="loadFormulaJsonInput">Formula JSON</label>
+        <textarea id="loadFormulaJsonInput" class="batch-json-textarea" rows="10" spellcheck="false" placeholder='[
+  {
+    "name": "Limonene",
+    "smiles": "CC1=CCC(CC1)C(=C)C",
+    "quantity_pct": 28
+  },
+  {
+    "name": "Geraniol",
+    "smiles": "CC(=CCCC(=CCCO)C)C",
+    "quantity_pct": 22
+  }
+]'></textarea>
+      </div>
+
+      <div id="loadFormulaError" class="composer-error-banner" style="display: none; margin-bottom: 0.75rem;"></div>
+
+      <div class="modal-actions">
+        <button class="btn-secondary" id="closeLoadFormulaModalBtn">Cancel</button>
+        <button class="btn-primary" id="confirmLoadFormulaBtn">Load Formula</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Batch Evaluation Modal -->
+  <div class="modal-overlay" id="batchEvalModal">
+    <div class="modal-content batch-modal-content">
+      <div class="modal-header-row">
+        <div>
+          <h3>🔬 JSON Formula Batch Evaluator</h3>
+          <p class="modal-subtitle">Evaluate custom molecular formulas (SMILES + Quantity %) across all 9 predefined observers &amp; drydown timestamps</p>
+        </div>
+        <button class="modal-close-icon" id="closeBatchModalBtn" title="Close Modal">&times;</button>
+      </div>
+
+      <!-- JSON Input Section -->
+      <div class="batch-input-grid">
+        <div class="editor-label-row">
+          <label for="batchJsonInput">Formula JSON (SMILES + Quantity %)</label>
+          <div class="sample-btn-group">
+            <span class="sample-label">Load Sample:</span>
+            <button class="btn-sample" data-sample="chypre">Chypre</button>
+            <button class="btn-sample" data-sample="cologne">Cologne</button>
+            <button class="btn-sample" data-sample="amber">Amber</button>
+            <button class="btn-sample btn-sample-suite" data-sample="suite5" style="border-color: var(--primary); color: var(--primary); font-weight: 600;">🧪 5-Test Suite</button>
+          </div>
+        </div>
+        <textarea id="batchJsonInput" class="batch-json-textarea" spellcheck="false" placeholder="Paste your formula in JSON format..."></textarea>
+        
+        <!-- Observer Selector Section -->
+        <div class="batch-observers-section">
+          <div class="observers-header-row">
+            <span class="obs-title">👤 Select Observers to Evaluate (<span id="selectedObsCount">9</span> selected)</span>
+            <div class="observer-filter-buttons">
+              <button type="button" class="btn-obs-filter active" data-filter="all">All (9)</button>
+              <button type="button" class="btn-obs-filter" data-filter="perfumers">Perfumers</button>
+              <button type="button" class="btn-obs-filter" data-filter="dream">DREAM Cohort</button>
+              <button type="button" class="btn-obs-filter" data-filter="anosmic">Anosmic</button>
+              <button type="button" class="btn-obs-filter" data-filter="clear">Clear</button>
+            </div>
+          </div>
+          <div class="batch-observer-list" id="batchObserverList">
+            <!-- Dynamically populated checkbox cards -->
+          </div>
+        </div>
+
+        <div class="batch-options-row">
+          <div class="opt-group">
+            <label for="batchSubstrateSelect">Substrate:</label>
+            <select id="batchSubstrateSelect" class="batch-select">
+              <option value="blotter" selected>Blotter (25°C)</option>
+              <option value="skin">Skin (32°C)</option>
+              <option value="glass">Glass Slide</option>
+            </select>
+          </div>
+          <label class="batch-temp-toggle" title="Apply the active Studio Environment Temp schedule unless overridden in JSON">
+            <input type="checkbox" id="batchApplyStudioTemp">
+            <span>Use Studio Temp Profile</span>
+          </label>
+          <button class="btn-primary btn-run-batch" id="runBatchEvalBtn">
+            <span>⚡</span> Run Model Evaluation
+          </button>
+        </div>
+      </div>
+
+      <!-- Results Section -->
+      <div class="batch-results-wrap" id="batchResultsWrap" style="display: none;">
+        <!-- Multi-Test Suite Navigator (Appears when evaluating multiple tests) -->
+        <div class="batch-suite-nav" id="batchSuiteNav" style="display: none;">
+          <div class="suite-nav-title">
+            <span>🔬 Test Suite Navigator:</span>
+            <span class="suite-count-badge" id="suiteCountBadge">5 Tests</span>
+          </div>
+          <div class="suite-pills" id="suitePillsWrap"></div>
+        </div>
+
+        <div class="batch-results-tabs">
+          <button class="batch-tab active" data-tab="matrix">📊 Perceptual Observer Matrix</button>
+          <button class="batch-tab" data-tab="biophysics">⏱️ Biophysics Telemetry</button>
+          <button class="batch-tab" data-tab="raw-json">📄 Raw JSON Output</button>
+          <div style="flex: 1;"></div>
+          <button class="btn-secondary btn-apply-studio" id="applyToStudioBtn" title="Load this JSON formula into Studio Sliders">✨ Apply to Studio</button>
+          <button class="btn-secondary" id="copyBatchJsonBtn">📋 Copy JSON</button>
+          <button class="btn-secondary" id="downloadBatchJsonBtn">💾 Download .json</button>
+        </div>
+
+        <div class="batch-tab-content active" id="tabMatrixContent">
+          <div class="matrix-table-wrap" id="matrixTableWrap"></div>
+        </div>
+
+        <div class="batch-tab-content" id="tabBiophysicsContent">
+          <div class="matrix-table-wrap" id="biophysicsTableWrap"></div>
+        </div>
+
+        <div class="batch-tab-content" id="tabRawJsonContent">
+          <pre class="raw-json-viewer" id="rawJsonViewer"></pre>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="/static/js/app.js?v=3.35"></script>
+</body>
+</html>

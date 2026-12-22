@@ -1,0 +1,1826 @@
+[
+  {
+    "id": "p01",
+    "split": "dev",
+    "title": "Crystal Amber Gris (BR540)",
+    "formula": [
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCC1=C(C(=O)C=CO1)O",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "fruity",
+        "herbal"
+      ],
+      "heart": [
+        "gourmand",
+        "woody",
+        "fruity"
+      ],
+      "base": [
+        "woody",
+        "amber",
+        "balsamic",
+        "gourmand"
+      ]
+    }
+  },
+  {
+    "id": "p02",
+    "split": "held_out",
+    "title": "Blue Horizon Fougere",
+    "formula": [
+      {
+        "name": "L-Menthol",
+        "smiles": "CC1CCC(C(C1)O)C(C)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Helional",
+        "smiles": "CC(CC1=CC2=C(C=C1)OCO2)C=O",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 47
+      }
+    ],
+    "expected": {
+      "top": [
+        "green",
+        "herbal",
+        "marine"
+      ],
+      "heart": [
+        "marine",
+        "spicy"
+      ],
+      "base": [
+        "musky",
+        "marine",
+        "gourmand"
+      ]
+    }
+  },
+  {
+    "id": "p03",
+    "split": "dev",
+    "title": "Velvet Tobacco Spice",
+    "formula": [
+      {
+        "name": "Benzyl Acetate",
+        "smiles": "CC(=O)OCC1=CC=CC=C1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Cinnamaldehyde",
+        "smiles": "O=C/C=C/C1=CC=CC=C1",
+        "quantity_pct": 12
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 13
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 30
+      }
+    ],
+    "expected": {
+      "top": [
+        "floral",
+        "fruity",
+        "spicy"
+      ],
+      "heart": [
+        "spicy",
+        "gourmand"
+      ],
+      "base": [
+        "tonka",
+        "gourmand",
+        "vanilla",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p04",
+    "split": "held_out",
+    "title": "Monolithic Rose Amber (Grojsman)",
+    "formula": [
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCC/C(=C/CO)/C)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 42
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 48
+      }
+    ],
+    "expected": {
+      "top": [
+        "floral",
+        "rose"
+      ],
+      "heart": [
+        "floral",
+        "woody"
+      ],
+      "base": [
+        "woody",
+        "floral",
+        "amber",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p05",
+    "split": "dev",
+    "title": "Imperial Citrus Rose",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "2-Phenylethanol",
+        "smiles": "OCCC1=CC=CC=C1",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 20
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus"
+      ],
+      "heart": [
+        "floral",
+        "rose"
+      ],
+      "base": [
+        "vanilla",
+        "gourmand",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p06",
+    "split": "held_out",
+    "title": "Royal Barbershop Fougere",
+    "formula": [
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC12CCC(CC1)C(C)(C)O2",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCC/C(=C/CO)/C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 35
+      }
+    ],
+    "expected": {
+      "top": [
+        "green",
+        "herbal"
+      ],
+      "heart": [
+        "floral",
+        "rose",
+        "citrus"
+      ],
+      "base": [
+        "tonka",
+        "gourmand"
+      ]
+    }
+  },
+  {
+    "id": "p07",
+    "split": "dev",
+    "title": "Amalfi Neroli Splash",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Citral",
+        "smiles": "CC(=CCC/C(=C/C=O)/C)C",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 28
+      },
+      {
+        "name": "Methyl Anthranilate",
+        "smiles": "COC(=O)C1=CC=CC=C1N",
+        "quantity_pct": 12
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus"
+      ],
+      "heart": [
+        "floral",
+        "citrus"
+      ],
+      "base": [
+        "floral"
+      ]
+    }
+  },
+  {
+    "id": "p08",
+    "split": "held_out",
+    "title": "Crushed Garden Stem",
+    "formula": [
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "2-Phenylethanol",
+        "smiles": "OCCC1=CC=CC=C1",
+        "quantity_pct": 50
+      },
+      {
+        "name": "Benzophenone",
+        "smiles": "O=C(C1=CC=CC=C1)C2=CC=CC=C2",
+        "quantity_pct": 30
+      }
+    ],
+    "expected": {
+      "top": [
+        "green",
+        "fruity"
+      ],
+      "heart": [
+        "floral",
+        "rose"
+      ],
+      "base": [
+        "floral",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p09",
+    "split": "dev",
+    "title": "Nectar Peach Chypre",
+    "formula": [
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "gamma-Undecalactone",
+        "smiles": "CCCCCCCC1CCC(=O)O1",
+        "quantity_pct": 12
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 13
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 45
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "fruity",
+        "gourmand"
+      ],
+      "heart": [
+        "fruity",
+        "gourmand",
+        "spicy"
+      ],
+      "base": [
+        "woody",
+        "spicy"
+      ]
+    }
+  },
+  {
+    "id": "p10",
+    "split": "held_out",
+    "title": "Sparkling Aldehydic Bouquet",
+    "formula": [
+      {
+        "name": "Octanal",
+        "smiles": "CCCCCCCC=O",
+        "quantity_pct": 5
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCC/C(=C/CO)/C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "beta-Ionone",
+        "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 20
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "aldehydic"
+      ],
+      "heart": [
+        "floral",
+        "rose"
+      ],
+      "base": [
+        "vanilla",
+        "gourmand"
+      ]
+    }
+  },
+  {
+    "id": "p11",
+    "split": "dev",
+    "title": "Burnt Sugar Carousel",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCC1=C(C(=O)C=CO1)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "fruity",
+        "gourmand"
+      ],
+      "heart": [
+        "gourmand"
+      ],
+      "base": [
+        "gourmand",
+        "vanilla"
+      ]
+    }
+  },
+  {
+    "id": "p12",
+    "split": "held_out",
+    "title": "Santal Blush Skin",
+    "formula": [
+      {
+        "name": "beta-Ionone",
+        "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+        "quantity_pct": 18
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 22
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 20
+      }
+    ],
+    "expected": {
+      "top": [
+        "woody",
+        "floral"
+      ],
+      "heart": [
+        "woody"
+      ],
+      "base": [
+        "woody",
+        "musky",
+        "amber",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p13",
+    "split": "dev",
+    "title": "Sunlit Jasmine Sambac",
+    "formula": [
+      {
+        "name": "Benzyl Acetate",
+        "smiles": "CC(=O)OCC1=CC=CC=C1",
+        "quantity_pct": 28
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 36
+      },
+      {
+        "name": "Indole",
+        "smiles": "C1=CC=C2C(=C1)C=CN2",
+        "quantity_pct": 1
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 15
+      }
+    ],
+    "expected": {
+      "top": [
+        "floral"
+      ],
+      "heart": [
+        "floral"
+      ],
+      "base": [
+        "floral",
+        "gourmand",
+        "vanilla"
+      ]
+    }
+  },
+  {
+    "id": "p14",
+    "split": "held_out",
+    "title": "Ephemeral Dew Splash",
+    "formula": [
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 40
+      },
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC12CCC(CC1)C(C)(C)O2",
+        "quantity_pct": 25
+      }
+    ],
+    "expected": {
+      "top": [
+        "green",
+        "herbal",
+        "fruity"
+      ],
+      "heart": [
+        "faded"
+      ],
+      "base": [
+        "faded"
+      ]
+    }
+  },
+  {
+    "id": "p15",
+    "split": "dev",
+    "title": "Mediterranean Citrus Musk",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Galaxolide",
+        "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+        "quantity_pct": 35
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "fruity"
+      ],
+      "heart": [
+        "citrus",
+        "fruity",
+        "musky"
+      ],
+      "base": [
+        "musky"
+      ]
+    }
+  },
+  {
+    "id": "p16",
+    "split": "held_out",
+    "title": "Bergamot Musk Veil",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus"
+      ],
+      "heart": [
+        "floral",
+        "citrus"
+      ],
+      "base": [
+        "musky",
+        "gourmand"
+      ]
+    }
+  },
+  {
+    "id": "p17",
+    "split": "dev",
+    "title": "Pine Forest Cedar",
+    "formula": [
+      {
+        "name": "alpha-Pinene",
+        "smiles": "CC1=CCC2CC1C2(C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC12CCC(CC1)C(C)(C)O2",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 50
+      }
+    ],
+    "expected": {
+      "top": [
+        "green",
+        "herbal",
+        "woody"
+      ],
+      "heart": [
+        "woody"
+      ],
+      "base": [
+        "woody"
+      ]
+    }
+  },
+  {
+    "id": "p18",
+    "split": "held_out",
+    "title": "Alpine Herb & Amber",
+    "formula": [
+      {
+        "name": "alpha-Pinene",
+        "smiles": "CC1=CCC2CC1C2(C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 45
+      }
+    ],
+    "expected": {
+      "top": [
+        "green",
+        "herbal",
+        "citrus"
+      ],
+      "heart": [
+        "floral",
+        "woody"
+      ],
+      "base": [
+        "woody",
+        "amber",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p19",
+    "split": "dev",
+    "title": "Almond Tonka Cream",
+    "formula": [
+      {
+        "name": "Benzaldehyde",
+        "smiles": "O=Cc1ccccc1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 35
+      }
+    ],
+    "expected": {
+      "top": [
+        "fruity",
+        "gourmand",
+        "tonka"
+      ],
+      "heart": [
+        "tonka",
+        "gourmand"
+      ],
+      "base": [
+        "tonka",
+        "gourmand",
+        "vanilla"
+      ]
+    }
+  },
+  {
+    "id": "p20",
+    "split": "held_out",
+    "title": "Cherry Blossom Vanilla",
+    "formula": [
+      {
+        "name": "Benzaldehyde",
+        "smiles": "O=Cc1ccccc1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "2-Phenylethanol",
+        "smiles": "OCCC1=CC=CC=C1",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 45
+      }
+    ],
+    "expected": {
+      "top": [
+        "floral",
+        "fruity",
+        "gourmand"
+      ],
+      "heart": [
+        "floral",
+        "rose"
+      ],
+      "base": [
+        "vanilla",
+        "gourmand"
+      ]
+    }
+  },
+  {
+    "id": "p21",
+    "split": "dev",
+    "title": "Pear & White Musk",
+    "formula": [
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Galaxolide",
+        "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "fruity"
+      ],
+      "heart": [
+        "floral",
+        "musky"
+      ],
+      "base": [
+        "musky"
+      ]
+    }
+  },
+  {
+    "id": "p22",
+    "split": "held_out",
+    "title": "Pineapple Ambergris",
+    "formula": [
+      {
+        "name": "Ethyl Butyrate",
+        "smiles": "CCCC(=O)OCC",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 45
+      }
+    ],
+    "expected": {
+      "top": [
+        "fruity"
+      ],
+      "heart": [
+        "fruity",
+        "woody"
+      ],
+      "base": [
+        "woody",
+        "amber",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p23",
+    "split": "dev",
+    "title": "Spiced Rose Oud-Style",
+    "formula": [
+      {
+        "name": "Citronellol",
+        "smiles": "CC(CCC=C(C)C)CCO",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCC/C(=C/CO)/C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "floral",
+        "rose"
+      ],
+      "heart": [
+        "floral",
+        "rose",
+        "spicy"
+      ],
+      "base": [
+        "woody",
+        "floral",
+        "spicy"
+      ]
+    }
+  },
+  {
+    "id": "p24",
+    "split": "held_out",
+    "title": "Damask Rose Musk",
+    "formula": [
+      {
+        "name": "Citronellol",
+        "smiles": "CC(CCC=C(C)C)CCO",
+        "quantity_pct": 35
+      },
+      {
+        "name": "2-Phenylethanol",
+        "smiles": "OCCC1=CC=CC=C1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Galaxolide",
+        "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+        "quantity_pct": 35
+      }
+    ],
+    "expected": {
+      "top": [
+        "floral",
+        "rose"
+      ],
+      "heart": [
+        "floral",
+        "rose"
+      ],
+      "base": [
+        "musky",
+        "floral"
+      ]
+    }
+  },
+  {
+    "id": "p25",
+    "split": "dev",
+    "title": "Lemon Verbena Tea",
+    "formula": [
+      {
+        "name": "Citral",
+        "smiles": "CC(=CCC/C(=C/C=O)/C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 30
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus"
+      ],
+      "heart": [
+        "floral",
+        "citrus"
+      ],
+      "base": [
+        "woody",
+        "floral"
+      ]
+    }
+  },
+  {
+    "id": "p26",
+    "split": "held_out",
+    "title": "Zesty Ginger-Cedar",
+    "formula": [
+      {
+        "name": "Citral",
+        "smiles": "CC(=CCC/C(=C/C=O)/C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 55
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus"
+      ],
+      "heart": [
+        "spicy",
+        "citrus",
+        "woody"
+      ],
+      "base": [
+        "woody",
+        "spicy"
+      ]
+    }
+  },
+  {
+    "id": "p27",
+    "split": "dev",
+    "title": "Aquatic Violet Leaf",
+    "formula": [
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Helional",
+        "smiles": "CC(CC1=CC2=C(C=C1)OCO2)C=O",
+        "quantity_pct": 40
+      },
+      {
+        "name": "beta-Ionone",
+        "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 25
+      }
+    ],
+    "expected": {
+      "top": [
+        "green",
+        "marine"
+      ],
+      "heart": [
+        "marine",
+        "floral"
+      ],
+      "base": [
+        "marine",
+        "woody",
+        "amber"
+      ]
+    }
+  },
+  {
+    "id": "p28",
+    "split": "held_out",
+    "title": "Coastal Driftwood",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Helional",
+        "smiles": "CC(CC1=CC2=C(C=C1)OCO2)C=O",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "marine"
+      ],
+      "heart": [
+        "marine",
+        "woody"
+      ],
+      "base": [
+        "marine",
+        "woody"
+      ]
+    }
+  },
+  {
+    "id": "p29",
+    "split": "dev",
+    "title": "Solar Tuberose Peach",
+    "formula": [
+      {
+        "name": "gamma-Undecalactone",
+        "smiles": "CCCCCCCC1CCC(=O)O1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Methyl Anthranilate",
+        "smiles": "COC(=O)C1=CC=CC=C1N",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Benzyl Salicylate",
+        "smiles": "O=C(OCc1ccccc1)c2ccccc2O",
+        "quantity_pct": 50
+      }
+    ],
+    "expected": {
+      "top": [
+        "gourmand",
+        "fruity",
+        "floral"
+      ],
+      "heart": [
+        "floral",
+        "gourmand"
+      ],
+      "base": [
+        "floral",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p30",
+    "split": "held_out",
+    "title": "Ylang-Vanilla Silk",
+    "formula": [
+      {
+        "name": "Benzyl Acetate",
+        "smiles": "CC(=O)OCC1=CC=CC=C1",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Benzyl Salicylate",
+        "smiles": "O=C(OCc1ccccc1)c2ccccc2O",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 30
+      }
+    ],
+    "expected": {
+      "top": [
+        "floral",
+        "fruity"
+      ],
+      "heart": [
+        "floral",
+        "balsamic"
+      ],
+      "base": [
+        "vanilla",
+        "gourmand",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p31",
+    "split": "dev",
+    "title": "Cinnamon Apple Pie",
+    "formula": [
+      {
+        "name": "Ethyl Butyrate",
+        "smiles": "CCCC(=O)OCC",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Cinnamaldehyde",
+        "smiles": "O=C/C=C/C1=CC=CC=C1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCC1=C(C(=O)C=CO1)O",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 30
+      }
+    ],
+    "expected": {
+      "top": [
+        "fruity",
+        "spicy"
+      ],
+      "heart": [
+        "spicy",
+        "gourmand"
+      ],
+      "base": [
+        "gourmand",
+        "vanilla"
+      ]
+    }
+  },
+  {
+    "id": "p32",
+    "split": "held_out",
+    "title": "Spiced Tonka Amber",
+    "formula": [
+      {
+        "name": "Cinnamaldehyde",
+        "smiles": "O=C/C=C/C1=CC=CC=C1",
+        "quantity_pct": 18
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 42
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "spicy"
+      ],
+      "heart": [
+        "spicy",
+        "tonka"
+      ],
+      "base": [
+        "tonka",
+        "woody",
+        "amber"
+      ]
+    }
+  },
+  {
+    "id": "p33",
+    "split": "dev",
+    "title": "Pure Citrus Flash",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 60
+      },
+      {
+        "name": "Citral",
+        "smiles": "CC(=CCC/C(=C/C=O)/C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Ethyl Butyrate",
+        "smiles": "CCCC(=O)OCC",
+        "quantity_pct": 20
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "fruity"
+      ],
+      "heart": [
+        "faded",
+        "citrus"
+      ],
+      "base": [
+        "faded"
+      ]
+    }
+  },
+  {
+    "id": "p34",
+    "split": "held_out",
+    "title": "Orchard Mist (Short-Lived)",
+    "formula": [
+      {
+        "name": "Ethyl Butyrate",
+        "smiles": "CCCC(=O)OCC",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Benzaldehyde",
+        "smiles": "O=Cc1ccccc1",
+        "quantity_pct": 20
+      }
+    ],
+    "expected": {
+      "top": [
+        "fruity"
+      ],
+      "heart": [
+        "faded"
+      ],
+      "base": [
+        "faded"
+      ]
+    }
+  },
+  {
+    "id": "p35",
+    "split": "dev",
+    "title": "Green Mint Cologne",
+    "formula": [
+      {
+        "name": "L-Menthol",
+        "smiles": "CC1CCC(C(C1)O)C(C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 30
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "green",
+        "herbal"
+      ],
+      "heart": [
+        "floral",
+        "green"
+      ],
+      "base": [
+        "faded",
+        "floral"
+      ]
+    }
+  },
+  {
+    "id": "p36",
+    "split": "held_out",
+    "title": "Eucalyptus Cedar Tonic",
+    "formula": [
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC12CCC(CC1)C(C)(C)O2",
+        "quantity_pct": 40
+      },
+      {
+        "name": "alpha-Pinene",
+        "smiles": "CC1=CCC2CC1C2(C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 35
+      }
+    ],
+    "expected": {
+      "top": [
+        "green",
+        "herbal"
+      ],
+      "heart": [
+        "woody",
+        "green"
+      ],
+      "base": [
+        "woody"
+      ]
+    }
+  },
+  {
+    "id": "p37",
+    "split": "dev",
+    "title": "Iris Musk Powder",
+    "formula": [
+      {
+        "name": "beta-Ionone",
+        "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "2-Phenylethanol",
+        "smiles": "OCCC1=CC=CC=C1",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Galaxolide",
+        "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "floral",
+        "woody"
+      ],
+      "heart": [
+        "floral",
+        "woody"
+      ],
+      "base": [
+        "musky",
+        "woody"
+      ]
+    }
+  },
+  {
+    "id": "p38",
+    "split": "held_out",
+    "title": "Cashmere Musk Trio",
+    "formula": [
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 35
+      }
+    ],
+    "expected": {
+      "top": [
+        "woody",
+        "amber"
+      ],
+      "heart": [
+        "woody",
+        "amber"
+      ],
+      "base": [
+        "woody",
+        "musky",
+        "amber"
+      ]
+    }
+  },
+  {
+    "id": "p39",
+    "split": "dev",
+    "title": "Soapy Aldehyde Musk",
+    "formula": [
+      {
+        "name": "Octanal",
+        "smiles": "CCCCCCCC=O",
+        "quantity_pct": 10
+      },
+      {
+        "name": "2-Phenylethanol",
+        "smiles": "OCCC1=CC=CC=C1",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Galaxolide",
+        "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+        "quantity_pct": 50
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "aldehydic"
+      ],
+      "heart": [
+        "floral",
+        "rose"
+      ],
+      "base": [
+        "musky",
+        "floral"
+      ]
+    }
+  },
+  {
+    "id": "p40",
+    "split": "held_out",
+    "title": "Champagne Rose Amber",
+    "formula": [
+      {
+        "name": "Octanal",
+        "smiles": "CCCCCCCC=O",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCC/C(=C/CO)/C)C",
+        "quantity_pct": 42
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 50
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "aldehydic"
+      ],
+      "heart": [
+        "floral",
+        "rose"
+      ],
+      "base": [
+        "woody",
+        "amber",
+        "balsamic"
+      ]
+    }
+  },
+  {
+    "id": "p41",
+    "split": "dev",
+    "title": "Caramel Cedar",
+    "formula": [
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCC1=C(C(=O)C=CO1)O",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 70
+      }
+    ],
+    "expected": {
+      "top": [
+        "gourmand",
+        "woody"
+      ],
+      "heart": [
+        "gourmand",
+        "woody"
+      ],
+      "base": [
+        "gourmand",
+        "woody"
+      ]
+    }
+  },
+  {
+    "id": "p42",
+    "split": "held_out",
+    "title": "Vanilla Musk Skin",
+    "formula": [
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Galaxolide",
+        "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+        "quantity_pct": 55
+      }
+    ],
+    "expected": {
+      "top": [
+        "gourmand",
+        "vanilla",
+        "musky"
+      ],
+      "heart": [
+        "gourmand",
+        "vanilla",
+        "musky"
+      ],
+      "base": [
+        "gourmand",
+        "vanilla",
+        "musky"
+      ]
+    }
+  },
+  {
+    "id": "p43",
+    "split": "dev",
+    "title": "Peach Vanilla Cream",
+    "formula": [
+      {
+        "name": "gamma-Undecalactone",
+        "smiles": "CCCCCCCC1CCC(=O)O1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "gourmand",
+        "fruity",
+        "floral"
+      ],
+      "heart": [
+        "gourmand",
+        "floral"
+      ],
+      "base": [
+        "vanilla",
+        "gourmand"
+      ]
+    }
+  },
+  {
+    "id": "p44",
+    "split": "held_out",
+    "title": "Clove Honeyed Amber",
+    "formula": [
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Benzyl Salicylate",
+        "smiles": "O=C(OCc1ccccc1)c2ccccc2O",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "spicy"
+      ],
+      "heart": [
+        "spicy",
+        "tonka"
+      ],
+      "base": [
+        "tonka",
+        "balsamic",
+        "spicy"
+      ]
+    }
+  },
+  {
+    "id": "p45",
+    "split": "dev",
+    "title": "Orange Blossom Musk",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Methyl Anthranilate",
+        "smiles": "COC(=O)C1=CC=CC=C1N",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 45
+      }
+    ],
+    "expected": {
+      "top": [
+        "citrus",
+        "floral"
+      ],
+      "heart": [
+        "floral"
+      ],
+      "base": [
+        "musky",
+        "floral",
+        "gourmand"
+      ]
+    }
+  },
+  {
+    "id": "p46",
+    "split": "held_out",
+    "title": "Green Tea & Hedione",
+    "formula": [
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 12
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 33
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 55
+      }
+    ],
+    "expected": {
+      "top": [
+        "green",
+        "floral"
+      ],
+      "heart": [
+        "floral"
+      ],
+      "base": [
+        "floral"
+      ]
+    }
+  },
+  {
+    "id": "p47",
+    "split": "dev",
+    "title": "Lavender Tonka Classic",
+    "formula": [
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 35
+      }
+    ],
+    "expected": {
+      "top": [
+        "fruity",
+        "citrus",
+        "floral"
+      ],
+      "heart": [
+        "floral"
+      ],
+      "base": [
+        "tonka",
+        "gourmand"
+      ]
+    }
+  },
+  {
+    "id": "p48",
+    "split": "held_out",
+    "title": "Rosewood Balsam",
+    "formula": [
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCC/C(=C/CO)/C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Benzophenone",
+        "smiles": "O=C(C1=CC=CC=C1)C2=CC=CC=C2",
+        "quantity_pct": 40
+      }
+    ],
+    "expected": {
+      "top": [
+        "floral",
+        "rose"
+      ],
+      "heart": [
+        "floral",
+        "rose"
+      ],
+      "base": [
+        "floral",
+        "balsamic"
+      ]
+    }
+  }
+]

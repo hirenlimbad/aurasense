@@ -1,0 +1,4151 @@
+[
+  {
+    "name": "Galaxolide (HHCB)",
+    "cas": "1222-05-5",
+    "category": "polycyclic_musk",
+    "cid": 91497,
+    "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+    "iupac": "4,6,6,7,8,8-hexamethyl-1,3,4,7-tetrahydrocyclopenta[g]isochromene",
+    "mw": "258.4",
+    "vp_raw": [
+      {
+        "value": "0.00054 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "5.45X10-4 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "57-58 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "MP: -10 to 0 \u00b0C (mixture of isomers)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "BP: 128 \u00b0C at 0.8 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Tonalide (AHTN)",
+    "cas": "1506-02-1",
+    "category": "polycyclic_musk",
+    "cid": 89440,
+    "smiles": "CC1CC(C2=C(C1(C)C)C=C(C(=C2)C(=O)C)C)(C)C",
+    "iupac": "1-(3,5,5,6,8,8-hexamethyl-6,7-dihydronaphthalen-2-yl)ethanone",
+    "mw": "258.4",
+    "vp_raw": [
+      {
+        "value": "0.000512 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "5.12X10-4 mm Hg, temp not specified",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "54.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "The boiling temperature at atmospheric pressure is 326 +/- 4 \u00b0C.",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Celestolide (ADBI)",
+    "cas": "13171-00-1",
+    "category": "polycyclic_musk",
+    "cid": 61585,
+    "smiles": "CC(=O)C1=C2CCC(C2=CC(=C1)C(C)(C)C)(C)C",
+    "iupac": "1-(6-tert-butyl-1,1-dimethyl-2,3-dihydroinden-4-yl)ethanone",
+    "mw": "244.37",
+    "vp_raw": [
+      {
+        "value": "VP: 0.05 Pa at 21 \u00b0C (3.75X10-3 mm Hg)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "1.50X10-4 mm Hg (0.020 Pa)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "78.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "77.2 - 77.9 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "BP: 304.5 \u00b0C at 101.325 kPa",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Phantolide (AHMI)",
+    "cas": "15323-35-0",
+    "category": "polycyclic_musk",
+    "cid": 47167,
+    "smiles": "CC1C(C2=C(C1(C)C)C=C(C(=C2)C)C(=O)C)(C)C",
+    "iupac": "1-(1,1,2,3,3,6-hexamethyl-2H-inden-5-yl)ethanone",
+    "mw": "244.37",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Traseolide (ATII)",
+    "cas": "68140-48-7",
+    "category": "polycyclic_musk",
+    "cid": 91696,
+    "smiles": "CC1C(C2=C(C1(C)C)C=C(C(=C2)C(=O)C)C)C(C)C",
+    "iupac": "1-(1,1,2,6-tetramethyl-3-propan-2-yl-2,3-dihydroinden-5-yl)ethanone",
+    "mw": "258.4",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Cashmeran (DPMI)",
+    "cas": "33704-61-9",
+    "category": "polycyclic_musk",
+    "cid": 92292,
+    "smiles": "CC1C(C2=C(C1(C)C)C(=O)CCC2)(C)C",
+    "iupac": "1,1,2,3,3-pentamethyl-2,5,6,7-tetrahydroinden-4-one",
+    "mw": "206.32",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Versalide (AETT)",
+    "cas": "88-29-9",
+    "category": "polycyclic_musk",
+    "cid": 6930,
+    "smiles": "CCC1=CC2=C(C=C1C(=O)C)C(CCC2(C)C)(C)C",
+    "iupac": "1-(3-ethyl-5,5,8,8-tetramethyl-6,7-dihydronaphthalen-2-yl)ethanone",
+    "mw": "258.4",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Vulcanolide",
+    "cas": "105391-11-5",
+    "category": "polycyclic_musk",
+    "cid": null,
+    "smiles": null,
+    "iupac": null,
+    "mw": null,
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": "HTTP Error 404: PUGREST.NotFound"
+  },
+  {
+    "name": "HHCB-lactone (Galaxolidone)",
+    "cas": "507442-99-1",
+    "category": "polycyclic_musk",
+    "cid": null,
+    "smiles": null,
+    "iupac": null,
+    "mw": null,
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": "HTTP Error 404: PUGREST.NotFound"
+  },
+  {
+    "name": "Muscone",
+    "cas": "541-91-3",
+    "category": "macrocyclic_musk",
+    "cid": 10947,
+    "smiles": "CC1CCCCCCCCCCCCC(=O)C1",
+    "iupac": "3-methylcyclopentadecan-1-one",
+    "mw": "238.41",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "8.60 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "329 \u00b0C; 130 \u00b0C @ 0.5 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Colorless liquids with boiling points that increase regularly with increasing molecular weight. Virtually all members of the series exhibit characteristic odor depending on the ring size. /Cycloaliphatic ketones/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "320.00 to 329.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Exaltolide (Pentadecanolide)",
+    "cas": "106-02-5",
+    "category": "macrocyclic_musk",
+    "cid": 235414,
+    "smiles": "C1CCCCCCCOC(=O)CCCCCC1",
+    "iupac": "oxacyclohexadecan-2-one",
+    "mw": "240.38",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "52 - 53 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "137.00 \u00b0C. @ 2.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Exaltone (Cyclopentadecanone)",
+    "cas": "502-72-7",
+    "category": "macrocyclic_musk",
+    "cid": 10409,
+    "smiles": "C1CCCCCCCC(=O)CCCCCC1",
+    "iupac": "cyclopentadecanone",
+    "mw": "224.38",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Ethylene Brassylate",
+    "cas": "105-95-3",
+    "category": "macrocyclic_musk",
+    "cid": 61014,
+    "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+    "iupac": "1,4-dioxacycloheptadecane-5,17-dione",
+    "mw": "270.36",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "0 - 7 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "138.00 to 142.00 \u00b0C. @ 1.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "138-142 \u00b0C (1 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Ambrettolide",
+    "cas": "28645-51-4",
+    "category": "macrocyclic_musk",
+    "cid": 5355293,
+    "smiles": "C1CCCC=CCCCCCCOC(=O)CCC1",
+    "iupac": "(10Z)-1-oxacycloheptadec-10-en-2-one",
+    "mw": "252.39",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [
+      {
+        "value": "185.00 to 190.00 \u00b0C. @ 16.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "1.5-1.6 \u00b0C (0.1 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Civetone",
+    "cas": "542-46-1",
+    "category": "macrocyclic_musk",
+    "cid": 5315941,
+    "smiles": "C1CCCC=CCCCCCCCC(=O)CCC1",
+    "iupac": "(9Z)-cycloheptadec-9-en-1-one",
+    "mw": "250.4",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Habanolide (Globalide)",
+    "cas": "34902-57-3",
+    "category": "macrocyclic_musk",
+    "cid": null,
+    "smiles": null,
+    "iupac": null,
+    "mw": null,
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": "HTTP Error 404: PUGREST.NotFound"
+  },
+  {
+    "name": "Muscenone",
+    "cas": "82356-51-2",
+    "category": "macrocyclic_musk",
+    "cid": 57353762,
+    "smiles": "CC1=CCCCCCCCCCCCCC1=O",
+    "iupac": "2-methylcyclopentadec-2-en-1-one",
+    "mw": "236.39",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Velvione",
+    "cas": "37609-25-9",
+    "category": "macrocyclic_musk",
+    "cid": 162268,
+    "smiles": "C1CCCCCC(=O)CCCC=CCCCC1",
+    "iupac": "cyclohexadec-5-en-1-one",
+    "mw": "236.39",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Cosmone",
+    "cas": "259854-70-1",
+    "category": "macrocyclic_musk",
+    "cid": 66823518,
+    "smiles": "CC1CC=CCCCCCCCCC(=O)C1",
+    "iupac": "(5E)-3-methylcyclotetradec-5-en-1-one",
+    "mw": "222.37",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Aurelione (7-Cyclohexadecen-1-one)",
+    "cas": "3100-36-5",
+    "category": "macrocyclic_musk",
+    "cid": 534634,
+    "smiles": "C1CCCC=CCCCCCCC(=O)CCC1",
+    "iupac": "cyclohexadec-8-en-1-one",
+    "mw": "236.39",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Hexadecanolide",
+    "cas": "109-29-5",
+    "category": "macrocyclic_musk",
+    "cid": 7984,
+    "smiles": "C1CCCCCCCC(=O)OCCCCCCC1",
+    "iupac": "oxacycloheptadecan-2-one",
+    "mw": "254.41",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "12-Oxahexadecanolide (Cervolide)",
+    "cas": "6707-60-4",
+    "category": "macrocyclic_musk",
+    "cid": 23173,
+    "smiles": "C1CCCCCOCCCCOC(=O)CCCC1",
+    "iupac": "1,6-dioxacycloheptadecan-7-one",
+    "mw": "256.38",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Musk T (Ethylene dodecanedioate)",
+    "cas": "54982-83-1",
+    "category": "macrocyclic_musk",
+    "cid": 41270,
+    "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCC1",
+    "iupac": "1,4-dioxacyclohexadecane-5,16-dione",
+    "mw": "256.34",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Musk Ketone",
+    "cas": "81-14-1",
+    "category": "nitro_musk",
+    "cid": 6669,
+    "smiles": "CC1=C(C(=C(C(=C1[N+](=O)[O-])C(C)(C)C)[N+](=O)[O-])C)C(=O)C",
+    "iupac": "1-(4-tert-butyl-2,6-dimethyl-3,5-dinitrophenyl)ethanone",
+    "mw": "294.30",
+    "vp_raw": [
+      {
+        "value": "3.00X10-7 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "274.1 to 277.7 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "135.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "135.5 - 136 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Musk Xylene",
+    "cas": "81-15-2",
+    "category": "nitro_musk",
+    "cid": 62329,
+    "smiles": "CC1=C(C(=C(C(=C1[N+](=O)[O-])C(C)(C)C)[N+](=O)[O-])C)[N+](=O)[O-]",
+    "iupac": "1-tert-butyl-3,5-dimethyl-2,4,6-trinitrobenzene",
+    "mw": "297.26",
+    "vp_raw": [
+      {
+        "value": "2.25X10-7 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "111.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Musk Ambrette",
+    "cas": "83-66-9",
+    "category": "nitro_musk",
+    "cid": 6753,
+    "smiles": "CC1=C(C=C(C(=C1[N+](=O)[O-])OC)C(C)(C)C)[N+](=O)[O-]",
+    "iupac": "1-tert-butyl-2-methoxy-4-methyl-3,5-dinitrobenzene",
+    "mw": "268.27",
+    "vp_raw": [
+      {
+        "value": "0.0000131 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "183 to 187 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "85 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "275 \u00b0F at 16 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "185 \u00b0C at 16 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Musk Moskene",
+    "cas": "116-66-5",
+    "category": "nitro_musk",
+    "cid": 67005,
+    "smiles": "CC1=C(C=C2C(=C1[N+](=O)[O-])C(CC2(C)C)(C)C)[N+](=O)[O-]",
+    "iupac": "1,1,3,3,5-pentamethyl-4,6-dinitro-2H-indene",
+    "mw": "278.30",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Musk Tibetene",
+    "cas": "145-39-1",
+    "category": "nitro_musk",
+    "cid": 67350,
+    "smiles": "CC1=C(C(=C(C(=C1C)[N+](=O)[O-])C(C)(C)C)[N+](=O)[O-])C",
+    "iupac": "1-tert-butyl-3,4,5-trimethyl-2,6-dinitrobenzene",
+    "mw": "266.29",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Helvetolide",
+    "cas": "141773-73-1",
+    "category": "alicyclic_musk",
+    "cid": 16063567,
+    "smiles": "CCC(=O)OCC(C)(C)OC(C)C1CCCC(C1)(C)C",
+    "iupac": "[2-[1-(3,3-dimethylcyclohexyl)ethoxy]-2-methylpropyl] propanoate",
+    "mw": "284.4",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Romandolide",
+    "cas": "236391-76-7",
+    "category": "alicyclic_musk",
+    "cid": 21933618,
+    "smiles": "CCC(=O)OCC(=O)OC(C)C1CCCC(C1)(C)C",
+    "iupac": "[2-[1-(3,3-dimethylcyclohexyl)ethoxy]-2-oxoethyl] propanoate",
+    "mw": "270.36",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Serenolide",
+    "cas": "2500-83-6",
+    "category": "alicyclic_musk",
+    "cid": 98478,
+    "smiles": "CC(=O)OC1CC2CC1C3C2CC=C3",
+    "iupac": "8-tricyclo[5.2.1.02,6]dec-4-enyl acetate",
+    "mw": "192.25",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Vanillin",
+    "cas": "121-33-5",
+    "category": "crystalline_fragrance",
+    "cid": 1183,
+    "smiles": "COC1=C(C=CC(=C1)C=O)O",
+    "iupac": "4-hydroxy-3-methoxybenzaldehyde",
+    "mw": "152.15",
+    "vp_raw": [
+      {
+        "value": "1 mmHg at 225 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.000118 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "1.18X10-4 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 25 \u00b0C: (negligible)",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "178 to 181 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "81-83 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "81.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "81-83 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "545 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "285 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "285.00 to 286.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "285 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "285 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Ethyl Vanillin",
+    "cas": "121-32-4",
+    "category": "crystalline_fragrance",
+    "cid": 8467,
+    "smiles": "CCOC1=C(C=CC(=C1)C=O)O",
+    "iupac": "3-ethoxy-4-hydroxybenzaldehyde",
+    "mw": "166.17",
+    "vp_raw": [
+      {
+        "value": "0.0000104 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "1.04X10-5 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "171 to 172 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "76.7 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "76 - 78 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "285 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "285.00 to 294.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "285 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Coumarin",
+    "cas": "91-64-5",
+    "category": "crystalline_fragrance",
+    "cid": 323,
+    "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+    "iupac": "chromen-2-one",
+    "mw": "146.14",
+    "vp_raw": [
+      {
+        "value": "0.01 mmHg at 117 \u00b0F ; 1 mmHg at 223 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.00098 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "VP: 1 mm Hg @ 106.0 \u00b0C; 40 mm Hg @ 189 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "9.8X10-4 mm Hg @ 25 \u00b0C, extrapolated",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, kPa at 106 \u00b0C: 0.13",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "154 to 158 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "71 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "71 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "68-70 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "568 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "301.71 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "297.00 to 301.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "297-299 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Dihydrocoumarin",
+    "cas": "119-84-6",
+    "category": "crystalline_fragrance",
+    "cid": 660,
+    "smiles": "C1CC(=O)OC2=CC=CC=C21",
+    "iupac": "3,4-dihydrochromen-2-one",
+    "mw": "148.16",
+    "vp_raw": [
+      {
+        "value": "13.4 mmHg at 77 \u00b0F ; 19.5 mmHg at 108 \u00b0F; 27.4 mmHg at 145 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "13.4 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "77 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "25 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "522 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "272 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "271.00 to 272.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "272 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "6-Methylcoumarin",
+    "cas": "92-48-8",
+    "category": "crystalline_fragrance",
+    "cid": 7092,
+    "smiles": "CC1=CC2=C(C=C1)OC(=O)C=C2",
+    "iupac": "6-methylchromen-2-one",
+    "mw": "160.17",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "167 to 169 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "76.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Exists as alpha and beta forms, melting point(alpha): 90 \u00b0C, melting point (beta): 82 \u00b0C; both forms are soluble in alcohol; combustible",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "76.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "577 \u00b0F at 725 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "304 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Ethyl Maltol",
+    "cas": "4940-11-8",
+    "category": "crystalline_fragrance",
+    "cid": 21059,
+    "smiles": "CCC1=C(C(=O)C=CO1)O",
+    "iupac": "2-ethyl-3-hydroxypyran-4-one",
+    "mw": "140.14",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "90 - 91 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "289.00 to 290.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Maltol",
+    "cas": "118-71-8",
+    "category": "crystalline_fragrance",
+    "cid": 8369,
+    "smiles": "CC1=C(C(=O)C=CO1)O",
+    "iupac": "3-hydroxy-2-methylpyran-4-one",
+    "mw": "126.11",
+    "vp_raw": [
+      {
+        "value": "0.000507 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "3.26X10-4 mm Hg at 25 \u00b0C (extrapolated from reduced pressure boiling point)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "324 to 327 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "161.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "161 - 162 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "199 \u00b0F at 760 mmHg (Sublimes) (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "Sublimes at 93 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Piperonal (Heliotropin)",
+    "cas": "120-57-0",
+    "category": "crystalline_fragrance",
+    "cid": 8438,
+    "smiles": "C1OC2=C(O1)C=C(C=C2)C=O",
+    "iupac": "1,3-benzodioxole-5-carbaldehyde",
+    "mw": "150.13",
+    "vp_raw": [
+      {
+        "value": "1 mmHg at 189 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.01 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "1X10-2 mm Hg at 25 \u00b0C (extrapolated)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "99 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "37 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "MP: 35.5-37 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "37 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "505 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "263 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "BP: 88 \u00b0C at 0.5 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "263.00 to 265.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "263 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Raspberry Ketone",
+    "cas": "5471-51-2",
+    "category": "crystalline_fragrance",
+    "cid": 21648,
+    "smiles": "CC(=O)CCC1=CC=C(C=C1)O",
+    "iupac": "4-(4-hydroxyphenyl)butan-2-one",
+    "mw": "164.20",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "82.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "82.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "Decomposes",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "200.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "decomposes",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Furaneol (Strawberry Furanone)",
+    "cas": "3658-77-3",
+    "category": "crystalline_fragrance",
+    "cid": 19309,
+    "smiles": "CC1C(=O)C(=C(O1)C)O",
+    "iupac": "4-hydroxy-2,5-dimethylfuran-3-one",
+    "mw": "128.13",
+    "vp_raw": [
+      {
+        "value": "0.008 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "77-79 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "77 - 78 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "216 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Sotolon",
+    "cas": "28664-35-9",
+    "category": "crystalline_fragrance",
+    "cid": 62835,
+    "smiles": "CC1C(=C(C(=O)O1)O)C",
+    "iupac": "4-hydroxy-2,3-dimethyl-2H-furan-5-one",
+    "mw": "128.13",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "25.00 to 29.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "93.00 to 95.00 \u00b0C. @ 2.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "81 \u00b0C (6 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Maple Furanone (Cyclotene)",
+    "cas": "80-71-7",
+    "category": "crystalline_fragrance",
+    "cid": 6660,
+    "smiles": "CC1=C(C(=O)CC1)O",
+    "iupac": "2-hydroxy-3-methylcyclopent-2-en-1-one",
+    "mw": "112.13",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "4-Methoxyacetophenone",
+    "cas": "100-06-1",
+    "category": "crystalline_fragrance",
+    "cid": 7476,
+    "smiles": "CC(=O)C1=CC=C(C=C1)OC",
+    "iupac": "1-(4-methoxyphenyl)ethanone",
+    "mw": "150.17",
+    "vp_raw": [
+      {
+        "value": "0.00644 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "6.44X10-3 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "38.2 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "38 - 39 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "254 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "152.00 to 154.00 \u00b0C. @ 26.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "153 \u00b0C (26 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "4-Methylacetophenone",
+    "cas": "122-00-9",
+    "category": "crystalline_fragrance",
+    "cid": 8500,
+    "smiles": "CC1=CC=C(C=C1)C(=O)C",
+    "iupac": "1-(4-methylphenyl)ethanone",
+    "mw": "134.17",
+    "vp_raw": [
+      {
+        "value": "0.22 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "28 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "222.00 to 226.00 \u00b0C. @ 756.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "226 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Benzophenone",
+    "cas": "119-61-9",
+    "category": "crystalline_fragrance",
+    "cid": 3102,
+    "smiles": "C1=CC=C(C=C1)C(=O)C2=CC=CC=C2",
+    "iupac": "diphenylmethanone",
+    "mw": "182.22",
+    "vp_raw": [
+      {
+        "value": "0.00193 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "1 [mm Hg] @108.2 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "alpha-118.6 \u00b0F; beta-79 \u00b0F; gamma-117 \u00b0F. (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "47.8 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "48.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Melting point: 47 \u00b0C (gamma-Benzophenone)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "26 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "48.5 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "119 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "49 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "582.6 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "305.4 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "305.9 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "305.00 to 307.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "305 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "305 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      },
+      {
+        "value": "583 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "305.4 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Diphenyl Ether",
+    "cas": "101-84-8",
+    "category": "crystalline_fragrance",
+    "cid": 7583,
+    "smiles": "C1=CC=C(C=C1)OC2=CC=CC=C2",
+    "iupac": "phenoxybenzene",
+    "mw": "170.21",
+    "vp_raw": [
+      {
+        "value": "0.02 mmHg at 77 \u00b0F (NIOSH, 2024)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.02 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "Vapor pressure = 0.0213 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "0.0225 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 25 \u00b0C: 2.7",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "0.02 mmHg at 77 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "(77 \u00b0F): 0.02 mmHg",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "80.3 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "26.865 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "37 - 39 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "28 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "82 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "82 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "496.27 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "258 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "258.00 to 259.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "257 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "259 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      },
+      {
+        "value": "498 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "259 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      },
+      {
+        "value": "498 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Beta-Naphthyl Methyl Ether (Yara Yara)",
+    "cas": "93-04-9",
+    "category": "crystalline_fragrance",
+    "cid": 7119,
+    "smiles": "COC1=CC2=CC=CC=C2C=C1",
+    "iupac": "2-methoxynaphthalene",
+    "mw": "158.20",
+    "vp_raw": [
+      {
+        "value": "0.00823 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "72 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "274.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Beta-Naphthyl Ethyl Ether (Nerolin)",
+    "cas": "93-18-5",
+    "category": "crystalline_fragrance",
+    "cid": 7129,
+    "smiles": "CCOC1=CC2=CC=CC=C2C=C1",
+    "iupac": "2-ethoxynaphthalene",
+    "mw": "172.22",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "37.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "282.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Methyl 2-Naphthyl Ketone",
+    "cas": "93-08-3",
+    "category": "crystalline_fragrance",
+    "cid": 7122,
+    "smiles": "CC(=O)C1=CC2=CC=CC=C2C=C1",
+    "iupac": "1-naphthalen-2-ylethanone",
+    "mw": "170.21",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "56 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "300.00 to 301.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "300 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Thymol",
+    "cas": "89-83-8",
+    "category": "crystalline_fragrance",
+    "cid": 6989,
+    "smiles": "CC1=CC(=C(C=C1)C(C)C)O",
+    "iupac": "5-methyl-2-propan-2-ylphenol",
+    "mw": "150.22",
+    "vp_raw": [
+      {
+        "value": "0.0022 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "VP: 1 mm Hg at 64 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "VP: 12.7 Pa at 40 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "0.016 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "1 [mm Hg] @64 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "51.5 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "49.6 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "51.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "232.5 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "233 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "231.00 to 232.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "232-233 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      },
+      {
+        "value": "233 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "2,6-Dimethoxyphenol (Syringol)",
+    "cas": "91-10-1",
+    "category": "crystalline_fragrance",
+    "cid": 7041,
+    "smiles": "COC1=C(C(=CC=C1)OC)O",
+    "iupac": "2,6-dimethoxyphenol",
+    "mw": "154.16",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "55 - 56 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "260.00 to 261.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "261-262 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Guaiacol",
+    "cas": "90-05-1",
+    "category": "crystalline_fragrance",
+    "cid": 460,
+    "smiles": "COC1=CC=CC=C1O",
+    "iupac": "2-methoxyphenol",
+    "mw": "124.14",
+    "vp_raw": [
+      {
+        "value": "5 mmHg at 174 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.1 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "0.103 mm Hg 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "SOLIDIFIES at 82.4 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "32 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "28 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "399 to 403 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "205 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "203-206 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "4-Ethylphenol",
+    "cas": "123-07-9",
+    "category": "crystalline_fragrance",
+    "cid": 31242,
+    "smiles": "CCC1=CC=C(C=C1)O",
+    "iupac": "4-ethylphenol",
+    "mw": "122.16",
+    "vp_raw": [
+      {
+        "value": "0.03 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "0.0372 mm Hg at 25 \u00b0C.",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "46 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "44.00 to 46.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "217.9 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "218.00 to 219.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "218-219 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "p-Cresol",
+    "cas": "106-44-5",
+    "category": "crystalline_fragrance",
+    "cid": 2879,
+    "smiles": "CC1=CC=C(C=C1)O",
+    "iupac": "4-methylphenol",
+    "mw": "108.14",
+    "vp_raw": [
+      {
+        "value": "0.04 mmHg at 68 \u00b0F ; 0.11 mmHg at 77 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.11 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "0.11 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 25 \u00b0C: 15",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "(77 \u00b0F): 0.11 mmHg",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "94.6 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "35.5 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "34.77 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "35.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "35 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "95 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "395.2 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "201.9 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "201.9 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "201.80 to 202.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "202 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "201-202 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      },
+      {
+        "value": "396 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Ambroxan",
+    "cas": "6790-58-5",
+    "category": "crystalline_amber_wood",
+    "cid": 10857465,
+    "smiles": "CC1(CCCC2(C1CCC3(C2CCO3)C)C)C",
+    "iupac": "(3aR,5aS,9aS,9bR)-3a,6,6,9a-tetramethyl-2,4,5,5a,7,8,9,9b-octahydro-1H-benzo[e][1]benzofuran",
+    "mw": "236.39",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Cedrol",
+    "cas": "77-53-2",
+    "category": "crystalline_amber_wood",
+    "cid": 65575,
+    "smiles": "CC1CCC2C13CCC(C(C3)C2(C)C)(C)O",
+    "iupac": "(1S,2R,5S,7R,8R)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undecan-8-ol",
+    "mw": "222.37",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "86 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "286 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Patchoulol",
+    "cas": "5986-55-0",
+    "category": "crystalline_amber_wood",
+    "cid": 10955174,
+    "smiles": "CC1CCC2(C(C3CCC2(C1C3)C)(C)C)O",
+    "iupac": "(1R,3R,6S,7S,8S)-2,2,6,8-tetramethyltricyclo[5.3.1.03,8]undecan-3-ol",
+    "mw": "222.37",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "L-Menthol",
+    "cas": "2216-51-5",
+    "category": "crystalline_terpenoid",
+    "cid": 16666,
+    "smiles": "CC1CCC(C(C1)O)C(C)C",
+    "iupac": "(1R,2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",
+    "mw": "156.26",
+    "vp_raw": [
+      {
+        "value": "1 mmHg at 133 \u00b0F approximately (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.06 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "100 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "43 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "41-43 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "43 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "421 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "212 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "212 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "212 \u00b0C ((-)-isomer 216.5)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "DL-Menthol",
+    "cas": "89-78-1",
+    "category": "crystalline_terpenoid",
+    "cid": 1254,
+    "smiles": "CC1CCC(C(C1)O)C(C)C",
+    "iupac": "5-methyl-2-propan-2-ylcyclohexan-1-ol",
+    "mw": "156.26",
+    "vp_raw": [
+      {
+        "value": "1 mmHg at 133 \u00b0F approximately (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.06 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "VP: 0.0637 mm Hg at 25 \u00b0C /l-Menthol/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "100 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "-8 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "MP: 43 \u00b0C /L-Menthol 2216-51-5/; MP 38 \u00b0C /DL-Menthol 89-78-1/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "421 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "214.6 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "BP: 216.5 /menthol/; BP: 218.6 /isomenthol/; BP: 211.7 /neomenthol/; BP: 214.6 /isoneomenthol/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "214.00 to 216.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "212 \u00b0C ((-)-isomer 216.5)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Camphor",
+    "cas": "76-22-2",
+    "category": "crystalline_terpenoid",
+    "cid": 2537,
+    "smiles": "CC1(C2CCC1(C(=O)C2)C)C",
+    "iupac": "1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",
+    "mw": "152.23",
+    "vp_raw": [
+      {
+        "value": "0.2 mmHg (NIOSH, 2024)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.65 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "Vapor pressure = 27 Pa at 20 \u00b0C (= 0.20 mm Hg)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "0.65 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 20 \u00b0C: 27",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "0.2 mmHg",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "0.2 mmHg",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "345 \u00b0F (NIOSH, 2024)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "180 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "174-179 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "180 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "345 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "345 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "399 \u00b0F at 760 mmHg (NIOSH, 2024)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "204 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "209 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Sublimes at boiling point",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "204 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "399 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "399 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Borneol",
+    "cas": "507-70-0",
+    "category": "crystalline_terpenoid",
+    "cid": 64685,
+    "smiles": "CC1(C2CCC1(C(C2)O)C)C",
+    "iupac": "1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
+    "mw": "154.25",
+    "vp_raw": [
+      {
+        "value": "0.03 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "5.02X10-2 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "202 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Hexanogal plates from petroleum ether; melting point: 204 \u00b0C; boiling   point: 210 \u00b0C at 779 mm Hg /L-Borneol/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "212 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Isoborneol",
+    "cas": "124-76-5",
+    "category": "crystalline_terpenoid",
+    "cid": 6321405,
+    "smiles": "CC1(C2CCC1(C(C2)O)C)C",
+    "iupac": "(1R,2R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
+    "mw": "154.25",
+    "vp_raw": [
+      {
+        "value": "0.03 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "216 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Crystals from petroleum ether. sublimes on heating, MP: 212 \u00b0C (in a sealed tube). Practically insoluble in water. Readily soluble in alcohol, ether, chloroform /dl-Isoborneol/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Crystals from petroleum ether. MP: 214 \u00b0C. Approx optical rotation: +34.3 deg in alcohol solution /d-Isoborneol/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Crystals from petroleum ether. MP: 214 \u00b0C; Approx optical rotation -34.3 deg in alcohol solution /l-Isoborneol/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "212 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "Sublimes",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "alpha-Terpineol",
+    "cas": "98-55-5",
+    "category": "crystalline_terpenoid",
+    "cid": 17100,
+    "smiles": "CC1=CCC(CC1)C(C)(C)O",
+    "iupac": "2-(4-methylcyclohex-3-en-1-yl)propan-2-ol",
+    "mw": "154.25",
+    "vp_raw": [
+      {
+        "value": "0.04 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "0.03 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "VP: 5 mm Hg at 80 to 81 mm Hg /L-alpha-Terpineol/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "0.0423 mm Hg at 24 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "35-40 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Viscous at room temperature; mp: 40-41 \u00b0C /d-isomer/; congealing point: +2 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "218-221 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "217 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Sclareol",
+    "cas": "515-03-7",
+    "category": "crystalline_amber_wood",
+    "cid": 163263,
+    "smiles": "CC1(CCCC2(C1CCC(C2CCC(C)(C=C)O)(C)O)C)C",
+    "iupac": "(1R,2R,4aS,8aS)-1-[(3R)-3-hydroxy-3-methylpent-4-enyl]-2,5,5,8a-tetramethyl-3,4,4a,6,7,8-hexahydro-1H-naphthalen-2-ol",
+    "mw": "308.5",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Sclareolide",
+    "cas": "564-20-5",
+    "category": "crystalline_amber_wood",
+    "cid": 929262,
+    "smiles": "CC1(CCCC2(C1CCC3(C2CC(=O)O3)C)C)C",
+    "iupac": "(3aR,5aS,9aS,9bR)-3a,6,6,9a-tetramethyl-1,4,5,5a,7,8,9,9b-octahydrobenzo[e][1]benzofuran-2-one",
+    "mw": "250.38",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Ambrinol",
+    "cas": "41199-19-3",
+    "category": "crystalline_amber_wood",
+    "cid": 162452,
+    "smiles": "CC1(CCC=C2C1CCC(C2)(C)O)C",
+    "iupac": "2,5,5-trimethyl-1,3,4,4a,6,7-hexahydronaphthalen-2-ol",
+    "mw": "194.31",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Guaiol",
+    "cas": "489-86-1",
+    "category": "crystalline_amber_wood",
+    "cid": 227829,
+    "smiles": "CC1CCC(CC2=C1CCC2C)C(C)(C)O",
+    "iupac": "2-[(3S,5R,8S)-3,8-dimethyl-1,2,3,4,5,6,7,8-octahydroazulen-5-yl]propan-2-ol",
+    "mw": "222.37",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Bulnesol",
+    "cas": "22451-73-6",
+    "category": "crystalline_amber_wood",
+    "cid": 90785,
+    "smiles": "CC1CCC2=C(CCC(CC12)C(C)(C)O)C",
+    "iupac": "2-(3,8-dimethyl-1,2,3,3a,4,5,6,7-octahydroazulen-5-yl)propan-2-ol",
+    "mw": "222.37",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "69 - 70 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "136.00 to 138.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "alpha-Bisabolol",
+    "cas": "515-69-5",
+    "category": "crystalline_amber_wood",
+    "cid": 1549992,
+    "smiles": "CC1=CCC(CC1)C(C)(CCC=C(C)C)O",
+    "iupac": "(2R)-6-methyl-2-[(1R)-4-methylcyclohex-3-en-1-yl]hept-5-en-2-ol",
+    "mw": "222.37",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Caryophyllene Oxide",
+    "cas": "1139-30-6",
+    "category": "crystalline_amber_wood",
+    "cid": 1742210,
+    "smiles": "CC1(CC2C1CCC3(C(O3)CCC2=C)C)C",
+    "iupac": "(1R,4R,6R,10S)-4,12,12-trimethyl-9-methylidene-5-oxatricyclo[8.2.0.04,6]dodecane",
+    "mw": "220.35",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Nootkatone",
+    "cas": "4674-50-4",
+    "category": "crystalline_terpenoid",
+    "cid": 1268142,
+    "smiles": "CC1CC(=O)C=C2C1(CC(CC2)C(=C)C)C",
+    "iupac": "(4R,4aS,6R)-4,4a-dimethyl-6-prop-1-en-2-yl-3,4,5,6,7,8-hexahydronaphthalen-2-one",
+    "mw": "218.33",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "36-37 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Melting point: 45-46 \u00b0C ((+)(-)-Form)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "BP: 125 \u00b0C at 0.5 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "73-103 \u00b0C (0.8 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Verbenone",
+    "cas": "80-57-9",
+    "category": "crystalline_terpenoid",
+    "cid": 92874,
+    "smiles": "CC1=CC(=O)C2CC1C2(C)C",
+    "iupac": "(1S,5S)-4,6,6-trimethylbicyclo[3.1.1]hept-3-en-2-one",
+    "mw": "150.22",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [
+      {
+        "value": "89-90 \u00b0C (12 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Indole",
+    "cas": "120-72-9",
+    "category": "crystalline_indolic",
+    "cid": 798,
+    "smiles": "C1=CC=C2C(=C1)C=CN2",
+    "iupac": "1H-indole",
+    "mw": "117.15",
+    "vp_raw": [
+      {
+        "value": "0.01 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "0.0122 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "52.5 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "52 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Heat of Formation= 1.5660X10+8 J/kmol; Heat of Fusion at the Melting Point= 9.0000X10+6 J/kmol",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "52.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "254 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "253 \u00b0C @ 762 mm Hg; 128-133 \u00b0C @ 28 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "253.00 to 254.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Skatole",
+    "cas": "83-34-1",
+    "category": "crystalline_indolic",
+    "cid": 6736,
+    "smiles": "CC1=CNC2=CC=CC=C12",
+    "iupac": "3-methyl-1H-indole",
+    "mw": "131.17",
+    "vp_raw": [
+      {
+        "value": "0.0055 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "0.0055 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "95 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "97.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "265-266 \u00b0C @ 755 MM HG",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "265.00 to 266.00 \u00b0C. @ 755.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Methyl Anthranilate",
+    "cas": "134-20-3",
+    "category": "crystalline_floral",
+    "cid": 8635,
+    "smiles": "COC(=O)C1=CC=CC=C1N",
+    "iupac": "methyl 2-aminobenzoate",
+    "mw": "151.16",
+    "vp_raw": [
+      {
+        "value": "0.02 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "2.71X10-2 mm Hg at 25 \u00b0C /Extrapolated/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "75 to 77 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "24.4 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "24 - 25 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "493 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "256 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "238.00 to 241.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "256 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Methyl N-Methylanthranilate",
+    "cas": "85-91-6",
+    "category": "crystalline_floral",
+    "cid": 6826,
+    "smiles": "CNC1=CC=CC=C1C(=O)OC",
+    "iupac": "methyl 2-(methylamino)benzoate",
+    "mw": "165.19",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "18.5-19.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "19 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "256 \u00b0C @ 760 MM HG",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "255.00 to 256.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "256 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Aurantiol (Hydroxycitronellal-MA Schiff base)",
+    "cas": "89-43-0",
+    "category": "crystalline_floral",
+    "cid": 98118,
+    "smiles": "CC(CCCC(C)(C)O)CC=NC1=CC=CC=C1C(=O)OC",
+    "iupac": "methyl 2-[(7-hydroxy-3,7-dimethyloctylidene)amino]benzoate",
+    "mw": "305.4",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Methyl Cinnamate",
+    "cas": "103-26-4",
+    "category": "crystalline_cinnamate",
+    "cid": 637520,
+    "smiles": "COC(=O)C=CC1=CC=CC=C1",
+    "iupac": "methyl (E)-3-phenylprop-2-enoate",
+    "mw": "162.18",
+    "vp_raw": [
+      {
+        "value": "0.04 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [],
+    "bp_raw": [
+      {
+        "value": "262-263 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Cinnamyl Alcohol",
+    "cas": "104-54-1",
+    "category": "crystalline_cinnamate",
+    "cid": 5315892,
+    "smiles": "C1=CC=C(C=C1)C=CCO",
+    "iupac": "(E)-3-phenylprop-2-en-1-ol",
+    "mw": "134.17",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "33 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "33 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "250.0 \u00b0C @ 760 MM HG",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "247.00 to 250.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "258 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Cinnamic Acid",
+    "cas": "140-10-3",
+    "category": "crystalline_cinnamate",
+    "cid": 444539,
+    "smiles": "C1=CC=C(C=C1)C=CC(=O)O",
+    "iupac": "(E)-3-phenylprop-2-enoic acid",
+    "mw": "148.16",
+    "vp_raw": [],
+    "mp_raw": [
+      {
+        "value": "133 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "298.00 to 300.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "300 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Benzyl Cinnamate",
+    "cas": "103-41-3",
+    "category": "crystalline_cinnamate",
+    "cid": 5273469,
+    "smiles": "C1=CC=C(C=C1)COC(=O)C=CC2=CC=CC=C2",
+    "iupac": "benzyl (E)-3-phenylprop-2-enoate",
+    "mw": "238.28",
+    "vp_raw": [
+      {
+        "value": "1 mm Hg @ 173.8 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "39 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "MELTING POINT: 35-36 \u00b0C /TRANS/; 30 \u00b0C /CIS/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "228-230 \u00b0C @ 22 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "350 \u00b0C; 195 \u00b0C (5 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Cinnamyl Cinnamate",
+    "cas": "122-69-0",
+    "category": "crystalline_cinnamate",
+    "cid": 1550890,
+    "smiles": "C1=CC=C(C=C1)C=CCOC(=O)C=CC2=CC=CC=C2",
+    "iupac": "[(E)-3-phenylprop-2-enyl] (E)-3-phenylprop-2-enoate",
+    "mw": "264.3",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [
+      {
+        "value": "370 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Phenyl Salicylate",
+    "cas": "118-55-8",
+    "category": "crystalline_salicylate",
+    "cid": 8361,
+    "smiles": "C1=CC=C(C=C1)OC(=O)C2=CC=CC=C2O",
+    "iupac": "phenyl 2-hydroxybenzoate",
+    "mw": "214.22",
+    "vp_raw": [
+      {
+        "value": "0.00000817 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "41-43",
+        "source": "DrugBank"
+      },
+      {
+        "value": "43 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "172-173",
+        "source": "DrugBank"
+      },
+      {
+        "value": "172.00 to 173.00 \u00b0C. @ 12.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "172-173 \u00b0C (12 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Benzyl Salicylate",
+    "cas": "118-58-1",
+    "category": "crystalline_salicylate",
+    "cid": 8363,
+    "smiles": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2O",
+    "iupac": "benzyl 2-hydroxybenzoate",
+    "mw": "228.24",
+    "vp_raw": [
+      {
+        "value": "7.8X10-5 mm Hg at 25 \u00b0C /OECD Guideline 104 (Vapour Pressure Curve)/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "75 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "24 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "23.4 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "406 \u00b0F at 26 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "320 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "BP: 211 \u00b0C at 2.67 kPa",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "208.00 \u00b0C. @ 26.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "300 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "cis-3-Hexenyl Salicylate",
+    "cas": "65405-77-8",
+    "category": "crystalline_salicylate",
+    "cid": 6021887,
+    "smiles": "CCC=CCCOC(=O)C1=CC=CC=C1O",
+    "iupac": "[(E)-hex-3-enyl] 2-hydroxybenzoate",
+    "mw": "220.26",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [
+      {
+        "value": "271  \u00b0CC",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Benzyl Benzoate",
+    "cas": "120-51-4",
+    "category": "crystalline_benzoate",
+    "cid": 2345,
+    "smiles": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2",
+    "iupac": "benzyl benzoate",
+    "mw": "212.24",
+    "vp_raw": [
+      {
+        "value": "0.000224 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "0.000224 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "0.00022 [mm Hg] @25 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "21 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "19 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "21 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "21 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "323.5 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "321.3 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "BP: 323-324 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "323.00 to 324.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "324 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "323-324 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      },
+      {
+        "value": "324 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Benzoic Acid",
+    "cas": "65-85-0",
+    "category": "crystalline_acid",
+    "cid": 243,
+    "smiles": "C1=CC=C(C=C1)C(=O)O",
+    "iupac": "benzoic acid",
+    "mw": "122.12",
+    "vp_raw": [
+      {
+        "value": "1 mmHg at 205 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.00083 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "7.0X10-4 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 25 \u00b0C: 0.1",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "252.3 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "122.4 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "121,5 - 123,5 \u00b0C",
+        "source": "EU Food Improvement Agents"
+      },
+      {
+        "value": "122.35 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "122.4 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "122 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "122 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "480 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "249.2 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "249.2 \u00b0C at 760 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "249 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "249 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      },
+      {
+        "value": "249 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Phenylacetic Acid",
+    "cas": "103-82-2",
+    "category": "crystalline_acid",
+    "cid": 999,
+    "smiles": "C1=CC=C(C=C1)CC(=O)O",
+    "iupac": "2-phenylacetic acid",
+    "mw": "136.15",
+    "vp_raw": [
+      {
+        "value": "0.0038 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "3.8X10-3 mm Hg at 25 \u00b0C (extrapolated)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure at 20 \u00b0C: negligible",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "76.7 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "76.7 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "76.5 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "265.5 deg at 760 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Liquid, BP: 215 \u00b0C /Phenylacetic acid methyl ester/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "265.5 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "265 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Anisic Acid (p-Methoxybenzoic acid)",
+    "cas": "100-09-4",
+    "category": "crystalline_acid",
+    "cid": 7478,
+    "smiles": "COC1=CC=C(C=C1)C(=O)O",
+    "iupac": "4-methoxybenzoic acid",
+    "mw": "152.15",
+    "vp_raw": [
+      {
+        "value": "0.0015 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "185 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "185 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "276.5 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "275-280 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Salicylic Acid",
+    "cas": "69-72-7",
+    "category": "crystalline_acid",
+    "cid": 338,
+    "smiles": "C1=CC=C(C(=C1)C(=O)O)O",
+    "iupac": "2-hydroxybenzoic acid",
+    "mw": "138.12",
+    "vp_raw": [
+      {
+        "value": "0.000082 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "8.2X10-5 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 25 \u00b0C: 0.02",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "315 \u00b0F (USCG, 1999)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "158 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "Melting point equals 315 \u00b0F",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "159 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "158 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "159 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "211 \u00b0C at 2.00E+01 mm Hg",
+        "source": "DrugBank"
+      },
+      {
+        "value": "211 \u00b0C at 20 torr",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "211.00 \u00b0C. @ 20.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "256 \u00b0C (sublimes)",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "211 \u00b0C (20 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Dimethyl Hydroquinone",
+    "cas": "150-78-7",
+    "category": "crystalline_fragrance",
+    "cid": 9016,
+    "smiles": "COC1=CC=C(C=C1)OC",
+    "iupac": "1,4-dimethoxybenzene",
+    "mw": "138.16",
+    "vp_raw": [
+      {
+        "value": "0.08 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "Vapor pressure, kPa at 20 \u00b0C:",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "133 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "58-60 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "55 - 56 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "58-60 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "414.7 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "212.6 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "210.00 to 213.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "212 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Anethole",
+    "cas": "104-46-1",
+    "category": "crystalline_fragrance",
+    "cid": 637563,
+    "smiles": "CC=CC1=CC=C(C=C1)OC",
+    "iupac": "1-methoxy-4-[(E)-prop-1-enyl]benzene",
+    "mw": "148.20",
+    "vp_raw": [
+      {
+        "value": "0.05 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "5.45 Pa @ 294 deg K",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "70.4 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "21.3 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Liquid Molar Volume = 0.1507 cu m/kmol; Heat of Fusion @ Melting Point = 1.60E+7 J/kmol",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "454.1 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "234 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Isoeugenol",
+    "cas": "97-54-1",
+    "category": "crystalline_fragrance",
+    "cid": 853433,
+    "smiles": "CC=CC1=CC(=C(C=C1)O)OC",
+    "iupac": "2-methoxy-4-[(E)-prop-1-enyl]phenol",
+    "mw": "164.20",
+    "vp_raw": [
+      {
+        "value": "0.02 mmHg at 77 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.02 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "0.0135 mm Hg at 25 /extrapolated/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "14 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "-10 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "-10 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "511 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "266 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "125.00 to 126.00 \u00b0C. @ 14.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "266 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Methyl Isoeugenol",
+    "cas": "93-16-3",
+    "category": "crystalline_fragrance",
+    "cid": 637776,
+    "smiles": "CC=CC1=CC(=C(C=C1)OC)OC",
+    "iupac": "1,2-dimethoxy-4-[(E)-prop-1-enyl]benzene",
+    "mw": "178.23",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [
+      {
+        "value": "262-264 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Calone (Watermelon Ketone)",
+    "cas": "28940-11-6",
+    "category": "crystalline_marine",
+    "cid": 120101,
+    "smiles": "CC1=CC2=C(C=C1)OCC(=O)CO2",
+    "iupac": "7-methyl-1,5-benzodioxepin-3-one",
+    "mw": "178.18",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Oakmoss (Evernyl / Methyl Beta-Orcinol Carboxylate)",
+    "cas": "4707-47-5",
+    "category": "crystalline_moss",
+    "cid": 78435,
+    "smiles": "CC1=CC(=C(C(=C1C(=O)OC)O)C)O",
+    "iupac": "methyl 2,4-dihydroxy-3,6-dimethylbenzoate",
+    "mw": "196.20",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Ethyl Everninate",
+    "cas": "6110-36-7",
+    "category": "crystalline_moss",
+    "cid": 80201,
+    "smiles": "CCOC(=O)C1=C(C=C(C=C1C)OC)O",
+    "iupac": "ethyl 2-hydroxy-4-methoxy-6-methylbenzoate",
+    "mw": "210.23",
+    "vp_raw": [],
+    "mp_raw": [],
+    "bp_raw": [],
+    "error": null
+  },
+  {
+    "name": "Methylparaben",
+    "cas": "99-76-3",
+    "category": "crystalline_paraben",
+    "cid": 7456,
+    "smiles": "COC(=O)C1=CC=C(C=C1)O",
+    "iupac": "methyl 4-hydroxybenzoate",
+    "mw": "152.15",
+    "vp_raw": [
+      {
+        "value": "0.000237 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "ofp-hydroxybenzoic acid derived from the sample is 213 \u00b0C to 217 \u00b0C after drying for two hours at 80 \u00b0C",
+        "source": "EU Food Improvement Agents"
+      },
+      {
+        "value": "125.2 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "131 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "270.5 \u00b0C (decomposes)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "275.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Ethylparaben",
+    "cas": "120-47-8",
+    "category": "crystalline_paraben",
+    "cid": 8434,
+    "smiles": "CCOC(=O)C1=CC=C(C=C1)O",
+    "iupac": "ethyl 4-hydroxybenzoate",
+    "mw": "166.17",
+    "vp_raw": [
+      {
+        "value": "0.0000929 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "ofp-hydroxybenzoic acid isolated by acidification and not recrystallised: 213 \u00b0C to 217 \u00b0C, after vacuum drying in a sulphuric acid desiccator",
+        "source": "EU Food Improvement Agents"
+      },
+      {
+        "value": "117 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "116 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "297-298 \u00b0C (decomposition)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "298.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Propylparaben",
+    "cas": "94-13-3",
+    "category": "crystalline_paraben",
+    "cid": 7175,
+    "smiles": "CCCOC(=O)C1=CC=C(C=C1)O",
+    "iupac": "propyl 4-hydroxybenzoate",
+    "mw": "180.20",
+    "vp_raw": [
+      {
+        "value": "0.000555 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "203 to 208 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "96.1 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "96 - 97 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "271 \u00b0F at 1 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "294.00 to 295.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Butylparaben",
+    "cas": "94-26-8",
+    "category": "crystalline_paraben",
+    "cid": 7184,
+    "smiles": "CCCCOC(=O)C1=CC=C(C=C1)O",
+    "iupac": "butyl 4-hydroxybenzoate",
+    "mw": "194.23",
+    "vp_raw": [
+      {
+        "value": "0.000186 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "154 to 156 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "68.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "68 - 69 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "156.00 to 157.00 \u00b0C. @ 3.50 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "156-157 \u00b0C (3.5 mm Hg)",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "2-Aminophenol",
+    "cas": "95-55-6",
+    "category": "crystalline_cosmetic",
+    "cid": 5801,
+    "smiles": "C1=CC=C(C(=C1)N)O",
+    "iupac": "2-aminophenol",
+    "mw": "109.13",
+    "vp_raw": [
+      {
+        "value": "0.0005 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "negligible",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "342 to 343 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "174 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "170-174 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "MP: 172-173 \u00b0C; sublimes on further heating",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "174 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "Sublimes at 307 \u00b0F at 11 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "Sublimes at 153 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "243 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "4-Aminophenol",
+    "cas": "123-30-8",
+    "category": "crystalline_cosmetic",
+    "cid": 403,
+    "smiles": "C1=CC(=CC=C1N)O",
+    "iupac": "4-aminophenol",
+    "mw": "109.13",
+    "vp_raw": [
+      {
+        "value": "0.00004 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "4.0X10-5 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "367 to 369 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "367-369 \u00b0F",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "187.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "187.50 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "543 \u00b0F at 760 mmHg (Decomposes) (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "284 \u00b0C at 760 mm Hg, decomposes; 167 \u00b0C at 8.0 mm Hg; 150 \u00b0C at 3.0 mm Hg; 130.2 \u00b0C at 0.3 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "BP: Can be sublimed at 0.3 mm Hg and 110 \u00b0C without decomposition ... forms salts with acids and bases ... Deteriorates under the influence of air and light ... Commercial product usually pink ... MP of commercial product 186 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "187.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Resorcinol",
+    "cas": "108-46-3",
+    "category": "crystalline_cosmetic",
+    "cid": 5054,
+    "smiles": "C1=CC(=CC(=C1)O)O",
+    "iupac": "benzene-1,3-diol",
+    "mw": "110.11",
+    "vp_raw": [
+      {
+        "value": "1 mmHg at 227.1 \u00b0F ; 0.0002 mmHg at 77 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.000489 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "Vapor pressure = 1 mm Hg at 108.4 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "4.89X10-4 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 20 \u00b0C: 0.065",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "0.0002 mmHg at 77 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "(77 \u00b0F): 0.0002 mmHg",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "228 to 232 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "109.8 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Heat of fusion at mp: 21.0 kJ/mol; Heat of vaporization (kJ/mol): 78.2 at 110 \u00b0C, 75.2 at 150 \u00b0C, 72.0 at 190 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "111 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "110 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "228-232 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "109.4 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      },
+      {
+        "value": "228 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "531 to 536 \u00b0F at 760 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "280 \u00b0C, but volatilizes at lower temperature and is slightly volatile with steam",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "178.00 \u00b0C. @ 16.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "280 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "277-281 \u00b0C",
+        "source": "Joint FAO/WHO Expert Committee on Food Additives (JECFA)"
+      },
+      {
+        "value": "531 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "276.5 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      },
+      {
+        "value": "531 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Catechol",
+    "cas": "120-80-9",
+    "category": "crystalline_cosmetic",
+    "cid": 289,
+    "smiles": "C1=CC=C(C(=C1)O)O",
+    "iupac": "benzene-1,2-diol",
+    "mw": "110.11",
+    "vp_raw": [
+      {
+        "value": "5 mmHg at 219 \u00b0F ; 10 mmHg at 244.9 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.03 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "VP: 10 mm Hg at 118.3 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "3X10-2 mm Hg at 20 \u00b0C (extrapolated)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 20 \u00b0C: 3 (negligible)",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "10 mmHg at 245 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "(244 \u00b0F): 10 mmHg",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "221 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "105 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "105 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "105 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "105 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "221 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "104.6 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      },
+      {
+        "value": "221 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "473 \u00b0F at 760 mmHg (sublimes) (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "245 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "245.5 \u00b0C at 760 mm Hg; sublimes",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "BP: 221.5 \u00b0C at 400 mm Hg; 197.7 \u00b0C at 200 mm Hg; 176 \u00b0C at 100 mm Hg; 161.7 \u00b0C at 60 mm Hg; 134 \u00b0C at 20 mm Hg; 118.3 \u00b0C at 10 mm Hg; 104 \u00b0C at 5 mm Hg ... Volatile with steam",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "245.5 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "474 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "245 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      },
+      {
+        "value": "474 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Hydroquinone",
+    "cas": "123-31-9",
+    "category": "crystalline_cosmetic",
+    "cid": 785,
+    "smiles": "C1=CC(=CC=C1O)O",
+    "iupac": "benzene-1,4-diol",
+    "mw": "110.11",
+    "vp_raw": [
+      {
+        "value": "4 mmHg at 302 \u00b0F (EPA, 1998)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.000019 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "1.9X10-5 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 20 \u00b0C: 0.12",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "4 mmHg at 302 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "0.00001 mmHg",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "338 to 340 \u00b0F (EPA, 1998)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "170-171",
+        "source": "DrugBank"
+      },
+      {
+        "value": "170-171 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "MP: 173 \u00b0C; BP 288 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Heat of fusion at melting point = 2.71X10+7 J/kmol",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "172.3 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "172 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "338 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "172 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      },
+      {
+        "value": "338 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "545 to 549 \u00b0F at 760 mmHg (EPA, 1998)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "285-287",
+        "source": "DrugBank"
+      },
+      {
+        "value": "285-287 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "286.00 to 288.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "287 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "545 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      },
+      {
+        "value": "285 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      },
+      {
+        "value": "545 \u00b0F",
+        "source": "The National Institute for Occupational Safety and Health (NIOSH)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Malonic Acid",
+    "cas": "141-82-2",
+    "category": "crystalline_acid",
+    "cid": 867,
+    "smiles": "C(C(=O)O)C(=O)O",
+    "iupac": "propanedioic acid",
+    "mw": "104.06",
+    "vp_raw": [
+      {
+        "value": "0.0015 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "2.7X10-6 mm Hg at 23 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "276.1 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "135 dec \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "135-137 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "135 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "284 \u00b0F at 760 mmHg (decomposes) (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "Decomposes above 140 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Succinic Acid",
+    "cas": "110-15-6",
+    "category": "crystalline_acid",
+    "cid": 1110,
+    "smiles": "C(CC(=O)O)C(=O)O",
+    "iupac": "butanedioic acid",
+    "mw": "118.09",
+    "vp_raw": [
+      {
+        "value": "0.00000019 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "1.91X10-7 mm Hg @ 25 \u00b0C /extrapolated/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "363 to 365 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "188 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "185,0-190,0 \u00b0C",
+        "source": "EU Food Improvement Agents"
+      },
+      {
+        "value": "188 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "185 - 188 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "185 \u00b0C",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "455 \u00b0F at 760 mmHg (Decomposes) (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "235 dec \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "235 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "235 \u00b0C @760 [mm Hg]",
+        "source": "PAC Chemical Database, U.S. Department of Energy"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Adipic Acid",
+    "cas": "124-04-9",
+    "category": "crystalline_acid",
+    "cid": 196,
+    "smiles": "C(CCC(=O)O)CC(=O)O",
+    "iupac": "hexanedioic acid",
+    "mw": "146.14",
+    "vp_raw": [
+      {
+        "value": "3.02X10-5 Pa at 25 \u00b0C (2.27X10-7 mm Hg)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Vapor pressure, Pa at 18.5 \u00b0C: 10",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "304 \u00b0F (USCG, 1999)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "151,5-154,0 \u00b0C",
+        "source": "EU Food Improvement Agents"
+      },
+      {
+        "value": "151.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "151 - 154 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "152 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      },
+      {
+        "value": "304 \u00b0F",
+        "source": "Occupational Safety and Health Administration (OSHA)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "337.5 \u00b0C at 760 mm Hg: 265 \u00b0C at 100 mm Hg: 240.5 \u00b0C at 40 mm Hg: 222 \u00b0Cat 20 mm Hg: 205.5 \u00b0C at 10 mm Hg; 191 \u00b0C at 5 mm Hg; 159.5 \u00b0C at 1.0 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "265.00 \u00b0C. @ 100.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "338 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Azelaic Acid",
+    "cas": "123-99-9",
+    "category": "crystalline_acid",
+    "cid": 2266,
+    "smiles": "C(CCCC(=O)O)CCCC(=O)O",
+    "iupac": "nonanedioic acid",
+    "mw": "188.22",
+    "vp_raw": [
+      {
+        "value": "0.00000001 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "1.07X10-8 mm Hg at 25 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "106.5 \u00b0C",
+        "source": "DrugBank"
+      },
+      {
+        "value": "160.5 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "106.5 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "286.5 \u00b0C at 1.00E+02 mm Hg",
+        "source": "DrugBank"
+      },
+      {
+        "value": "357.1 \u00b0C; 287 \u00b0C at 100 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "BP: 365 \u00b0C (decomposes)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "Distills above 360 \u00b0C with partial anhydride formation. BP: 286.5 \u00b0C at 100 mm Hg; 265 \u00b0C at 50 mm Hg; 237 \u00b0C at 15 mm Hg; 225 dg C at 10 mm Hg",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Sebacic Acid",
+    "cas": "111-20-6",
+    "category": "crystalline_acid",
+    "cid": 5192,
+    "smiles": "C(CCCCC(=O)O)CCCC(=O)O",
+    "iupac": "decanedioic acid",
+    "mw": "202.25",
+    "vp_raw": [
+      {
+        "value": "1 mmHg at 361 \u00b0F ; 100 mmHg at 562.1 \u00b0F; 760 mmHg at 666.1 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "0.00000289 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "274.1 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "130.8 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "131 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "563 \u00b0F at 100 mmHg (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "364.00 to 365.00 \u00b0C. @ 760.00 mm Hg",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "at 13.3kPa: 294 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "Caffeine",
+    "cas": "58-08-2",
+    "category": "crystalline_cosmetic",
+    "cid": 2519,
+    "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+    "iupac": "1,3,7-trimethylpurine-2,6-dione",
+    "mw": "194.19",
+    "vp_raw": [
+      {
+        "value": "0.00000001 [mmHg]",
+        "source": "Haz-Map, Information on Hazardous Chemicals and Occupational Diseases"
+      },
+      {
+        "value": "9.0X10-7 mm Hg at 25 \u00b0C /Extrapolated/",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      }
+    ],
+    "mp_raw": [
+      {
+        "value": "460 \u00b0F (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "235-237",
+        "source": "DrugBank"
+      },
+      {
+        "value": "236.2 \u00b0C",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "238 \u00b0C",
+        "source": "Human Metabolome Database (HMDB)"
+      },
+      {
+        "value": "235 \u00b0C",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "bp_raw": [
+      {
+        "value": "352 \u00b0F at 760 mmHg (sublimes) (NTP, 1992)",
+        "source": "CAMEO Chemicals"
+      },
+      {
+        "value": "178",
+        "source": "DrugBank"
+      },
+      {
+        "value": "178 \u00b0C (sublimes)",
+        "source": "Hazardous Substances Data Bank (HSDB)"
+      },
+      {
+        "value": "178 \u00b0C (sublimes)",
+        "source": "ILO-WHO International Chemical Safety Cards (ICSCs)"
+      }
+    ],
+    "error": null
+  }
+]

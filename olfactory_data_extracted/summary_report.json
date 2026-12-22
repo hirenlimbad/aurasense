@@ -1,0 +1,190 @@
+{
+  "discovered_urls": 650,
+  "extracted_formulas": 650,
+  "extraction_errors_count": 0,
+  "unresolved_rsc_tokens_count": 0,
+  "empty_ingredient_formulas_count": 0,
+  "total_ingredient_rows": 11837,
+  "avg_ingredients_per_formula": 18.21,
+  "unique_material_names": 3496,
+  "unique_linked_material_ids": 992,
+  "unique_cas_numbers": 941,
+  "weight_mismatches_vs_rendered": 0,
+  "surfacing_tier_breakdown": {
+    "standard": 404,
+    "reduced": 245,
+    "none": 1
+  },
+  "classification_breakdown": {
+    "floral": 329,
+    "woody": 109,
+    "citrus": 50,
+    "fruity": 30,
+    "musky": 28,
+    "gourmand": 21,
+    "musk": 16,
+    "unclassified": 15,
+    "balsamic": 7,
+    "spicy": 7,
+    "aldehydic": 5,
+    "creamy": 4,
+    "animalic": 4,
+    "terpenic": 4,
+    "green": 3,
+    "herbal": 2,
+    "mossy": 2,
+    "tonka": 2,
+    "marine": 2,
+    "amber": 2,
+    "earthy": 2,
+    "leather": 2,
+    "berry": 1,
+    "chocolate": 1,
+    "nutty": 1,
+    "camphoreous": 1
+  },
+  "top_15_contributors": [
+    [
+      "Fragrance Drama",
+      86
+    ],
+    [
+      "Louis Appel",
+      82
+    ],
+    [
+      "Michael Salazar",
+      70
+    ],
+    [
+      "Nathanology",
+      45
+    ],
+    [
+      "TGSC",
+      35
+    ],
+    [
+      "Mathieu Saint-Dizier",
+      33
+    ],
+    [
+      "Firmenich",
+      32
+    ],
+    [
+      "Bedoukian",
+      27
+    ],
+    [
+      "Perfumer's Apprentice",
+      26
+    ],
+    [
+      "GivaudanHostage",
+      22
+    ],
+    [
+      "Rasmus",
+      21
+    ],
+    [
+      "F.V. Wells and M. Billot",
+      16
+    ],
+    [
+      "Ahmad Dehghani",
+      10
+    ],
+    [
+      "Anas Sabrani",
+      9
+    ],
+    [
+      "HENDRO MARYANTO",
+      8
+    ]
+  ],
+  "top_20_materials": [
+    [
+      "Linalool",
+      224
+    ],
+    [
+      "Hedione",
+      215
+    ],
+    [
+      "Coumarin",
+      132
+    ],
+    [
+      "Benzyl Acetate",
+      131
+    ],
+    [
+      "Vanillin",
+      124
+    ],
+    [
+      "Linalyl Acetate",
+      116
+    ],
+    [
+      "Geraniol",
+      115
+    ],
+    [
+      "ISO E Super",
+      108
+    ],
+    [
+      "Phenyl Ethyl Alcohol",
+      89
+    ],
+    [
+      "Ethylene Brassylate",
+      89
+    ],
+    [
+      "Benzyl Salicylate",
+      88
+    ],
+    [
+      "Dipropylene Glycol",
+      82
+    ],
+    [
+      "Ambrettolide",
+      80
+    ],
+    [
+      "Galaxolide",
+      80
+    ],
+    [
+      "Cashmeran",
+      70
+    ],
+    [
+      "Hydroxycitronellal",
+      70
+    ],
+    [
+      "Ethyl Maltol",
+      68
+    ],
+    [
+      "Helional",
+      65
+    ],
+    [
+      "Habanolide",
+      65
+    ],
+    [
+      "Citronellol",
+      65
+    ]
+  ]
+}

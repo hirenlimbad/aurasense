@@ -1,0 +1,3687 @@
+{
+  "metadata": {
+    "version": "2.1",
+    "description": "Upgraded 4-tier Crossover Phase Benchmark (25 Tier-1 pairs, fixed-base ratio & fixative-trapping laws, dual Self-Phase & Fixed-Clock semantics, Physics-vs-Perception gap diagnostics).",
+    "molecule_count": 49,
+    "counts": {
+      "tier1_pairs": 25,
+      "tier1_high_contrast": 20,
+      "tier1_subtle_adjacent": 5,
+      "tier2_pyramids": 8,
+      "tier3_comparative_laws": 15,
+      "tier3_total_runs": 41,
+      "tier4_negative_controls": 6
+    }
+  },
+  "tier1_pairs": [
+    {
+      "id": "t1_01",
+      "subtype": "high_contrast",
+      "title": "Ethyl Butyrate (50%) -> Coumarin (50%)",
+      "formula": [
+        {
+          "name": "Ethyl Butyrate",
+          "smiles": "CCCC(=O)OCC",
+          "quantity_pct": 50.0,
+          "tgsc_h": 2.0,
+          "broad": [
+            "Fruity Fresh Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Coumarin",
+          "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+          "quantity_pct": 50.0,
+          "tgsc_h": 380.0,
+          "broad": [
+            "Tonka / Coumarin Note",
+            "Gourmand / Sweet Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Ethyl Butyrate",
+      "mol_b": "Coumarin",
+      "tgsc_a_h": 2.0,
+      "tgsc_b_h": 380.0,
+      "broad_a": [
+        "Fruity Fresh Note"
+      ],
+      "broad_b": [
+        "Tonka / Coumarin Note",
+        "Gourmand / Sweet Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.05,
+        0.8
+      ],
+      "fixed_t_a": 0.05,
+      "fixed_t_b": 5.0,
+      "rationale": "High-VP ester vs solid coumarin"
+    },
+    {
+      "id": "t1_02",
+      "subtype": "high_contrast",
+      "title": "Isoamyl Acetate (60%) -> Guaiacol (40%)",
+      "formula": [
+        {
+          "name": "Isoamyl Acetate",
+          "smiles": "CC(=O)OCCC(C)C",
+          "quantity_pct": 60.0,
+          "tgsc_h": 4.0,
+          "broad": [
+            "Fruity Fresh Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Guaiacol",
+          "smiles": "COC1=CC=CC=C1O",
+          "quantity_pct": 40.0,
+          "tgsc_h": 48.0,
+          "broad": [
+            "Leather / Smoky Note",
+            "Spicy Warm Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Isoamyl Acetate",
+      "mol_b": "Guaiacol",
+      "tgsc_a_h": 4.0,
+      "tgsc_b_h": 48.0,
+      "broad_a": [
+        "Fruity Fresh Note"
+      ],
+      "broad_b": [
+        "Leather / Smoky Note",
+        "Spicy Warm Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.1,
+        1.5
+      ],
+      "fixed_t_a": 0.05,
+      "fixed_t_b": 5.0,
+      "rationale": "Top fruity ester vs phenolic smoke heart-base"
+    },
+    {
+      "id": "t1_03",
+      "subtype": "high_contrast",
+      "title": "alpha-Pinene (60%) -> Ethyl Maltol (40%)",
+      "formula": [
+        {
+          "name": "alpha-Pinene",
+          "smiles": "CC1=CCC2CC1C2(C)C",
+          "quantity_pct": 60.0,
+          "tgsc_h": 4.0,
+          "broad": [
+            "Green / Herbal Note",
+            "Woody Base Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Ethyl Maltol",
+          "smiles": "CCC1=C(C(=O)C=CO1)O",
+          "quantity_pct": 40.0,
+          "tgsc_h": 200.0,
+          "broad": [
+            "Gourmand / Sweet Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "alpha-Pinene",
+      "mol_b": "Ethyl Maltol",
+      "tgsc_a_h": 4.0,
+      "tgsc_b_h": 200.0,
+      "broad_a": [
+        "Green / Herbal Note",
+        "Woody Base Note"
+      ],
+      "broad_b": [
+        "Gourmand / Sweet Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.15,
+        1.8
+      ],
+      "fixed_t_a": 0.05,
+      "fixed_t_b": 5.0,
+      "rationale": "Volatile monoterpene vs crystalline maltol base"
+    },
+    {
+      "id": "t1_04",
+      "subtype": "high_contrast",
+      "title": "Hexyl Acetate (55%) -> Indole (45%)",
+      "formula": [
+        {
+          "name": "Hexyl Acetate",
+          "smiles": "CCCCCCOC(=O)C",
+          "quantity_pct": 55.0,
+          "tgsc_h": 4.5,
+          "broad": [
+            "Fruity Fresh Note",
+            "Green / Herbal Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Indole",
+          "smiles": "C1=CC=C2C(=C1)C=CN2",
+          "quantity_pct": 45.0,
+          "tgsc_h": 100.0,
+          "broad": [
+            "Floral Heart Note",
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Hexyl Acetate",
+      "mol_b": "Indole",
+      "tgsc_a_h": 4.5,
+      "tgsc_b_h": 100.0,
+      "broad_a": [
+        "Fruity Fresh Note",
+        "Green / Herbal Note"
+      ],
+      "broad_b": [
+        "Floral Heart Note",
+        "Musky / Animalic Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.2,
+        2.5
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 7.0,
+      "rationale": "Top ester vs potent nitrogenous white-floral base"
+    },
+    {
+      "id": "t1_05",
+      "subtype": "high_contrast",
+      "title": "d-Limonene (60%) -> Vanillin (40%)",
+      "formula": [
+        {
+          "name": "d-Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "quantity_pct": 60.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Vanillin",
+          "smiles": "COC1=C(C=CC(=C1)C=O)O",
+          "quantity_pct": 40.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "d-Limonene",
+      "mol_b": "Vanillin",
+      "tgsc_a_h": 8.0,
+      "tgsc_b_h": 400.0,
+      "broad_a": [
+        "Citrus Top Note"
+      ],
+      "broad_b": [
+        "Gourmand / Sweet Note",
+        "Balsamic / Amber Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.3,
+        3.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 7.0,
+      "rationale": "Classic citrus terpene vs vanillin base"
+    },
+    {
+      "id": "t1_06",
+      "subtype": "high_contrast",
+      "title": "Eucalyptol (55%) -> Patchoulol (45%)",
+      "formula": [
+        {
+          "name": "Eucalyptol",
+          "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+          "quantity_pct": 55.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Green / Herbal Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Patchoulol",
+          "smiles": "CC1CCC2(C)C3CCC(C)(C2C1)C3(C)O",
+          "quantity_pct": 45.0,
+          "tgsc_h": 350.0,
+          "broad": [
+            "Earthy / Patchouli Note",
+            "Woody Base Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Eucalyptol",
+      "mol_b": "Patchoulol",
+      "tgsc_a_h": 8.0,
+      "tgsc_b_h": 350.0,
+      "broad_a": [
+        "Green / Herbal Note"
+      ],
+      "broad_b": [
+        "Earthy / Patchouli Note",
+        "Woody Base Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.3,
+        3.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 7.0,
+      "rationale": "Camphoraceous ether vs earthy sesquiterpene alcohol"
+    },
+    {
+      "id": "t1_07",
+      "subtype": "high_contrast",
+      "title": "cis-3-Hexenol (45%) -> Ethylene Brassylate (55%)",
+      "formula": [
+        {
+          "name": "cis-3-Hexenol",
+          "smiles": "CC/C=C\\CCO",
+          "quantity_pct": 45.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Green / Herbal Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Ethylene Brassylate",
+          "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+          "quantity_pct": 55.0,
+          "tgsc_h": 500.0,
+          "broad": [
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "cis-3-Hexenol",
+      "mol_b": "Ethylene Brassylate",
+      "tgsc_a_h": 8.0,
+      "tgsc_b_h": 500.0,
+      "broad_a": [
+        "Green / Herbal Note"
+      ],
+      "broad_b": [
+        "Musky / Animalic Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.3,
+        3.5
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 10.0,
+      "rationale": "Green leaf alcohol vs macrocyclic musk"
+    },
+    {
+      "id": "t1_08",
+      "subtype": "high_contrast",
+      "title": "Octanal (40%) -> alpha-Santalol (60%)",
+      "formula": [
+        {
+          "name": "Octanal",
+          "smiles": "CCCCCCCC=O",
+          "quantity_pct": 40.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note",
+            "Aldehydic / Sparkling Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "alpha-Santalol",
+          "smiles": "C/C(=C\\CCC1(C2CC3C1(C3C2)C)C)/CO",
+          "quantity_pct": 60.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Woody Base Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Octanal",
+      "mol_b": "alpha-Santalol",
+      "tgsc_a_h": 8.0,
+      "tgsc_b_h": 400.0,
+      "broad_a": [
+        "Citrus Top Note",
+        "Aldehydic / Sparkling Note"
+      ],
+      "broad_b": [
+        "Woody Base Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.5,
+        5.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 10.0,
+      "rationale": "Aldehydic citrus top vs sandalwood sesquiterpene alcohol"
+    },
+    {
+      "id": "t1_09",
+      "subtype": "high_contrast",
+      "title": "d-Limonene (50%) -> Galaxolide (50%)",
+      "formula": [
+        {
+          "name": "d-Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "quantity_pct": 50.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Galaxolide",
+          "smiles": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+          "quantity_pct": 50.0,
+          "tgsc_h": 500.0,
+          "broad": [
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "d-Limonene",
+      "mol_b": "Galaxolide",
+      "tgsc_a_h": 8.0,
+      "tgsc_b_h": 500.0,
+      "broad_a": [
+        "Citrus Top Note"
+      ],
+      "broad_b": [
+        "Musky / Animalic Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.3,
+        3.5
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 10.0,
+      "rationale": "Citrus monoterpene vs polycyclic musk"
+    },
+    {
+      "id": "t1_10",
+      "subtype": "high_contrast",
+      "title": "Mata/Teixeira Ethanol/Limonene/Geraniol Archetype",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 80.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "d-Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "quantity_pct": 10.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Geraniol",
+          "smiles": "CC(=CCC/C(=C/CO)/C)C",
+          "quantity_pct": 10.0,
+          "tgsc_h": 48.0,
+          "broad": [
+            "Rose / Rosy Note",
+            "Floral Heart Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "d-Limonene",
+      "mol_b": "Geraniol",
+      "tgsc_a_h": 8.0,
+      "tgsc_b_h": 48.0,
+      "broad_a": [
+        "Citrus Top Note"
+      ],
+      "broad_b": [
+        "Rose / Rosy Note",
+        "Floral Heart Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.05,
+        0.8
+      ],
+      "fixed_t_a": 0.03,
+      "fixed_t_b": 5.0,
+      "rationale": "Mata/Teixeira et al. ethanol + limonene + geraniol evaporation pair"
+    },
+    {
+      "id": "t1_11",
+      "subtype": "high_contrast",
+      "title": "Mata/Teixeira Ethanol/Linalool/Vanillin Heart->Base",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 80.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Linalool",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "quantity_pct": 10.0,
+          "tgsc_h": 18.0,
+          "broad": [
+            "Floral Heart Note",
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Vanillin",
+          "smiles": "COC1=C(C=CC(=C1)C=O)O",
+          "quantity_pct": 10.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Linalool",
+      "mol_b": "Vanillin",
+      "tgsc_a_h": 18.0,
+      "tgsc_b_h": 400.0,
+      "broad_a": [
+        "Floral Heart Note",
+        "Citrus Top Note"
+      ],
+      "broad_b": [
+        "Gourmand / Sweet Note",
+        "Balsamic / Amber Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.8,
+        10.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 14.0,
+      "rationale": "Ethanol-diluted floral heart vs vanillin base"
+    },
+    {
+      "id": "t1_12",
+      "subtype": "high_contrast",
+      "title": "Ethanol/Linalyl Acetate/Ambroxan on Skin (32C)",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 75.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Linalyl Acetate",
+          "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+          "quantity_pct": 15.0,
+          "tgsc_h": 12.0,
+          "broad": [
+            "Citrus Top Note",
+            "Floral Heart Note",
+            "Green / Herbal Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Ambroxan",
+          "smiles": "C[C@]12CCCC([C@@H]1CC[C@@]3([C@@H]2CCO3)C)(C)C",
+          "quantity_pct": 10.0,
+          "tgsc_h": 450.0,
+          "broad": [
+            "Woody Base Note",
+            "Balsamic / Amber Note",
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Linalyl Acetate",
+      "mol_b": "Ambroxan",
+      "tgsc_a_h": 12.0,
+      "tgsc_b_h": 450.0,
+      "broad_a": [
+        "Citrus Top Note",
+        "Floral Heart Note",
+        "Green / Herbal Note"
+      ],
+      "broad_b": [
+        "Woody Base Note",
+        "Balsamic / Amber Note",
+        "Musky / Animalic Note"
+      ],
+      "temp_celsius": 32.0,
+      "substrate": "skin",
+      "ref_band_hours": [
+        1.0,
+        10.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 14.0,
+      "rationale": "Skin evaporation transition from bergamot ester to Ambroxan"
+    },
+    {
+      "id": "t1_13",
+      "subtype": "high_contrast",
+      "title": "Ethyl Acetate (50%) -> Muscone (50%)",
+      "formula": [
+        {
+          "name": "Ethyl Acetate",
+          "smiles": "CCOC(=O)C",
+          "quantity_pct": 50.0,
+          "tgsc_h": 1.5,
+          "broad": [
+            "Fruity Fresh Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Muscone",
+          "smiles": "CC1CCCCCCCCCCCCC(=O)C1",
+          "quantity_pct": 50.0,
+          "tgsc_h": 450.0,
+          "broad": [
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Ethyl Acetate",
+      "mol_b": "Muscone",
+      "tgsc_a_h": 1.5,
+      "tgsc_b_h": 450.0,
+      "broad_a": [
+        "Fruity Fresh Note"
+      ],
+      "broad_b": [
+        "Musky / Animalic Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.02,
+        0.4
+      ],
+      "fixed_t_a": 0.02,
+      "fixed_t_b": 3.5,
+      "rationale": "Ultra-volatile ester vs macrocyclic ketone musk"
+    },
+    {
+      "id": "t1_14",
+      "subtype": "high_contrast",
+      "title": "Hexanal (55%) -> gamma-Undecalactone (45%)",
+      "formula": [
+        {
+          "name": "Hexanal",
+          "smiles": "CCCCCC=O",
+          "quantity_pct": 55.0,
+          "tgsc_h": 3.0,
+          "broad": [
+            "Green / Herbal Note",
+            "Aldehydic / Sparkling Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "gamma-Undecalactone",
+          "smiles": "CCCCCCCC1CCC(=O)O1",
+          "quantity_pct": 45.0,
+          "tgsc_h": 120.0,
+          "broad": [
+            "Fruity Fresh Note",
+            "Gourmand / Sweet Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Hexanal",
+      "mol_b": "gamma-Undecalactone",
+      "tgsc_a_h": 3.0,
+      "tgsc_b_h": 120.0,
+      "broad_a": [
+        "Green / Herbal Note",
+        "Aldehydic / Sparkling Note"
+      ],
+      "broad_b": [
+        "Fruity Fresh Note",
+        "Gourmand / Sweet Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.05,
+        0.8
+      ],
+      "fixed_t_a": 0.03,
+      "fixed_t_b": 5.0,
+      "rationale": "C6 green aldehyde vs peach lactone base"
+    },
+    {
+      "id": "t1_15",
+      "subtype": "high_contrast",
+      "title": "Myrcene (50%) -> Cinnamaldehyde (50%)",
+      "formula": [
+        {
+          "name": "Myrcene",
+          "smiles": "CC(=CCCC(=C)C=C)C",
+          "quantity_pct": 50.0,
+          "tgsc_h": 5.0,
+          "broad": [
+            "Green / Herbal Note",
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Cinnamaldehyde",
+          "smiles": "C1=CC=C(C=C1)/C=C/C=O",
+          "quantity_pct": 50.0,
+          "tgsc_h": 48.0,
+          "broad": [
+            "Spicy Warm Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Myrcene",
+      "mol_b": "Cinnamaldehyde",
+      "tgsc_a_h": 5.0,
+      "tgsc_b_h": 48.0,
+      "broad_a": [
+        "Green / Herbal Note",
+        "Citrus Top Note"
+      ],
+      "broad_b": [
+        "Spicy Warm Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.2,
+        2.5
+      ],
+      "fixed_t_a": 0.05,
+      "fixed_t_b": 7.0,
+      "rationale": "Monoterpene top vs spicy aromatic aldehyde"
+    },
+    {
+      "id": "t1_16",
+      "subtype": "high_contrast",
+      "title": "Benzaldehyde (55%) -> Piperonal (45%)",
+      "formula": [
+        {
+          "name": "Benzaldehyde",
+          "smiles": "C1=CC=C(C=C1)C=O",
+          "quantity_pct": 55.0,
+          "tgsc_h": 6.0,
+          "broad": [
+            "Fruity Fresh Note",
+            "Gourmand / Sweet Note",
+            "Nutty / Pyrazine Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Piperonal",
+          "smiles": "C1OC2=C(O1)C=C(C=C2)C=O",
+          "quantity_pct": 45.0,
+          "tgsc_h": 240.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Floral Heart Note",
+            "Tonka / Coumarin Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Benzaldehyde",
+      "mol_b": "Piperonal",
+      "tgsc_a_h": 6.0,
+      "tgsc_b_h": 240.0,
+      "broad_a": [
+        "Fruity Fresh Note",
+        "Gourmand / Sweet Note",
+        "Nutty / Pyrazine Note"
+      ],
+      "broad_b": [
+        "Gourmand / Sweet Note",
+        "Floral Heart Note",
+        "Tonka / Coumarin Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.2,
+        2.5
+      ],
+      "fixed_t_a": 0.05,
+      "fixed_t_b": 7.0,
+      "rationale": "Almond top aldehyde vs heliotropin benzodioxole base"
+    },
+    {
+      "id": "t1_17",
+      "subtype": "high_contrast",
+      "title": "Nonanal (50%) -> Cashmeran (50%)",
+      "formula": [
+        {
+          "name": "Nonanal",
+          "smiles": "CCCCCCCCC=O",
+          "quantity_pct": 50.0,
+          "tgsc_h": 12.0,
+          "broad": [
+            "Aldehydic / Sparkling Note",
+            "Citrus Top Note",
+            "Floral Heart Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Cashmeran",
+          "smiles": "CC1C(C2=C(C1(C)C)C(=O)CCC2)(C)C",
+          "quantity_pct": 50.0,
+          "tgsc_h": 250.0,
+          "broad": [
+            "Woody Base Note",
+            "Musky / Animalic Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Nonanal",
+      "mol_b": "Cashmeran",
+      "tgsc_a_h": 12.0,
+      "tgsc_b_h": 250.0,
+      "broad_a": [
+        "Aldehydic / Sparkling Note",
+        "Citrus Top Note",
+        "Floral Heart Note"
+      ],
+      "broad_b": [
+        "Woody Base Note",
+        "Musky / Animalic Note",
+        "Balsamic / Amber Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.5,
+        6.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 14.0,
+      "rationale": "C9 waxy aldehyde vs woody musky cashmeran"
+    },
+    {
+      "id": "t1_18",
+      "subtype": "high_contrast",
+      "title": "L-Menthol (50%) -> Cedrol (50%)",
+      "formula": [
+        {
+          "name": "L-Menthol",
+          "smiles": "C[C@@H]1CC[C@H]([C@@H](C1)O)C(C)C",
+          "quantity_pct": 50.0,
+          "tgsc_h": 14.0,
+          "broad": [
+            "Green / Herbal Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Cedrol",
+          "smiles": "C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)O",
+          "quantity_pct": 50.0,
+          "tgsc_h": 300.0,
+          "broad": [
+            "Woody Base Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "L-Menthol",
+      "mol_b": "Cedrol",
+      "tgsc_a_h": 14.0,
+      "tgsc_b_h": 300.0,
+      "broad_a": [
+        "Green / Herbal Note"
+      ],
+      "broad_b": [
+        "Woody Base Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.5,
+        8.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 14.0,
+      "rationale": "Cool monoterpene alcohol vs dry cedar sesquiterpene alcohol"
+    },
+    {
+      "id": "t1_19",
+      "subtype": "high_contrast",
+      "title": "Decanal (50%) -> Muscone (50%)",
+      "formula": [
+        {
+          "name": "Decanal",
+          "smiles": "CCCCCCCCCC=O",
+          "quantity_pct": 50.0,
+          "tgsc_h": 16.0,
+          "broad": [
+            "Citrus Top Note",
+            "Aldehydic / Sparkling Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Muscone",
+          "smiles": "CC1CCCCCCCCCCCCC(=O)C1",
+          "quantity_pct": 50.0,
+          "tgsc_h": 450.0,
+          "broad": [
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Decanal",
+      "mol_b": "Muscone",
+      "tgsc_a_h": 16.0,
+      "tgsc_b_h": 450.0,
+      "broad_a": [
+        "Citrus Top Note",
+        "Aldehydic / Sparkling Note"
+      ],
+      "broad_b": [
+        "Musky / Animalic Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        1.0,
+        12.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 20.0,
+      "rationale": "C10 citrus aldehyde vs macrocyclic ketone musk"
+    },
+    {
+      "id": "t1_20",
+      "subtype": "high_contrast",
+      "title": "Benzyl Acetate (55%) -> Benzyl Salicylate (45%)",
+      "formula": [
+        {
+          "name": "Benzyl Acetate",
+          "smiles": "CC(=O)OCC1=CC=CC=C1",
+          "quantity_pct": 55.0,
+          "tgsc_h": 24.0,
+          "broad": [
+            "Floral Heart Note",
+            "Fruity Fresh Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Benzyl Salicylate",
+          "smiles": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2O",
+          "quantity_pct": 45.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Floral Heart Note",
+            "Balsamic / Amber Note",
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Benzyl Acetate",
+      "mol_b": "Benzyl Salicylate",
+      "tgsc_a_h": 24.0,
+      "tgsc_b_h": 400.0,
+      "broad_a": [
+        "Floral Heart Note",
+        "Fruity Fresh Note"
+      ],
+      "broad_b": [
+        "Floral Heart Note",
+        "Balsamic / Amber Note",
+        "Musky / Animalic Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        1.0,
+        15.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 20.0,
+      "rationale": "Jasmine floral ester vs heavy salicylate fixative"
+    },
+    {
+      "id": "t1_21",
+      "subtype": "subtle_adjacent",
+      "title": "Ethanol/Linalool/Geraniol Subtle Floral Shift",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 70.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Linalool",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "quantity_pct": 15.0,
+          "tgsc_h": 18.0,
+          "broad": [
+            "Floral Heart Note",
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Geraniol",
+          "smiles": "CC(=CCC/C(=C/CO)/C)C",
+          "quantity_pct": 15.0,
+          "tgsc_h": 48.0,
+          "broad": [
+            "Rose / Rosy Note",
+            "Floral Heart Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Linalool",
+      "mol_b": "Geraniol",
+      "tgsc_a_h": 18.0,
+      "tgsc_b_h": 48.0,
+      "broad_a": [
+        "Floral Heart Note",
+        "Citrus Top Note"
+      ],
+      "broad_b": [
+        "Rose / Rosy Note",
+        "Floral Heart Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.8,
+        12.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 14.0,
+      "rationale": "Closely adjacent monoterpene alcohols"
+    },
+    {
+      "id": "t1_22",
+      "subtype": "subtle_adjacent",
+      "title": "Ethanol/Citral/Eugenol Citrus->Spicy Shift",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 70.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Citral",
+          "smiles": "CC(=CCC/C(=C/C=O)/C)C",
+          "quantity_pct": 15.0,
+          "tgsc_h": 24.0,
+          "broad": [
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Eugenol",
+          "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+          "quantity_pct": 15.0,
+          "tgsc_h": 72.0,
+          "broad": [
+            "Spicy Warm Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Citral",
+      "mol_b": "Eugenol",
+      "tgsc_a_h": 24.0,
+      "tgsc_b_h": 72.0,
+      "broad_a": [
+        "Citrus Top Note"
+      ],
+      "broad_b": [
+        "Spicy Warm Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        1.0,
+        15.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 20.0,
+      "rationale": "Mid-heart aldehyde vs phenolic spice"
+    },
+    {
+      "id": "t1_23",
+      "subtype": "subtle_adjacent",
+      "title": "Ethanol/2-Phenylethanol/Beta-Ionone Rose->Violet",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 70.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "2-Phenylethanol",
+          "smiles": "OCCc1ccccc1",
+          "quantity_pct": 15.0,
+          "tgsc_h": 24.0,
+          "broad": [
+            "Floral Heart Note",
+            "Rose / Rosy Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Beta-Ionone",
+          "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+          "quantity_pct": 15.0,
+          "tgsc_h": 140.0,
+          "broad": [
+            "Floral Heart Note",
+            "Woody Base Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "2-Phenylethanol",
+      "mol_b": "Beta-Ionone",
+      "tgsc_a_h": 24.0,
+      "tgsc_b_h": 140.0,
+      "broad_a": [
+        "Floral Heart Note",
+        "Rose / Rosy Note"
+      ],
+      "broad_b": [
+        "Floral Heart Note",
+        "Woody Base Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        1.0,
+        18.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 20.0,
+      "rationale": "Aromatic rose alcohol vs woody violet ketone"
+    },
+    {
+      "id": "t1_24",
+      "subtype": "subtle_adjacent",
+      "title": "Ethanol/Linalool/gamma-Undecalactone Floral->Peach",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 70.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Linalool",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "quantity_pct": 15.0,
+          "tgsc_h": 18.0,
+          "broad": [
+            "Floral Heart Note",
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "gamma-Undecalactone",
+          "smiles": "CCCCCCCC1CCC(=O)O1",
+          "quantity_pct": 15.0,
+          "tgsc_h": 120.0,
+          "broad": [
+            "Fruity Fresh Note",
+            "Gourmand / Sweet Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Linalool",
+      "mol_b": "gamma-Undecalactone",
+      "tgsc_a_h": 18.0,
+      "tgsc_b_h": 120.0,
+      "broad_a": [
+        "Floral Heart Note",
+        "Citrus Top Note"
+      ],
+      "broad_b": [
+        "Fruity Fresh Note",
+        "Gourmand / Sweet Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        0.8,
+        12.0
+      ],
+      "fixed_t_a": 0.1,
+      "fixed_t_b": 14.0,
+      "rationale": "Floral alcohol vs C11 fruity lactone"
+    },
+    {
+      "id": "t1_25",
+      "subtype": "subtle_adjacent",
+      "title": "Ethanol/Beta-Caryophyllene/Cashmeran Woody Drydown",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 70.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Beta-Caryophyllene",
+          "smiles": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C",
+          "quantity_pct": 15.0,
+          "tgsc_h": 48.0,
+          "broad": [
+            "Spicy Warm Note",
+            "Woody Base Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Cashmeran",
+          "smiles": "CC1C(C2=C(C1(C)C)C(=O)CCC2)(C)C",
+          "quantity_pct": 15.0,
+          "tgsc_h": 250.0,
+          "broad": [
+            "Woody Base Note",
+            "Musky / Animalic Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Beta-Caryophyllene",
+      "mol_b": "Cashmeran",
+      "tgsc_a_h": 48.0,
+      "tgsc_b_h": 250.0,
+      "broad_a": [
+        "Spicy Warm Note",
+        "Woody Base Note"
+      ],
+      "broad_b": [
+        "Woody Base Note",
+        "Musky / Animalic Note",
+        "Balsamic / Amber Note"
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "ref_band_hours": [
+        2.0,
+        28.0
+      ],
+      "fixed_t_a": 0.25,
+      "fixed_t_b": 28.0,
+      "rationale": "Drydown shift from sesquiterpene spice to cashmeran musk"
+    }
+  ],
+  "tier2_pyramids": [
+    {
+      "id": "t2_01",
+      "title": "Modern Woody Amber EDP (Blotter 22C)",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 80.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "d-Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "quantity_pct": 8.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Linalool",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "quantity_pct": 6.0,
+          "tgsc_h": 18.0,
+          "broad": [
+            "Floral Heart Note",
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Ambroxan",
+          "smiles": "C[C@]12CCCC([C@@H]1CC[C@@]3([C@@H]2CCO3)C)(C)C",
+          "quantity_pct": 6.0,
+          "tgsc_h": 450.0,
+          "broad": [
+            "Woody Base Note",
+            "Balsamic / Amber Note",
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "sequence": [
+        "d-Limonene",
+        "Linalool",
+        "Ambroxan"
+      ],
+      "expected_broad_sequence": [
+        [
+          "Citrus Top Note"
+        ],
+        [
+          "Floral Heart Note",
+          "Citrus Top Note"
+        ],
+        [
+          "Woody Base Note",
+          "Balsamic / Amber Note",
+          "Musky / Animalic Note"
+        ]
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "fixed_anchors": [
+        0.05,
+        1.0,
+        14.0
+      ]
+    },
+    {
+      "id": "t2_02",
+      "title": "Citrus Floral Vanilla EDP (Skin 32C)",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 80.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "d-Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "quantity_pct": 8.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Linalool",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "quantity_pct": 6.0,
+          "tgsc_h": 18.0,
+          "broad": [
+            "Floral Heart Note",
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Vanillin",
+          "smiles": "COC1=C(C=CC(=C1)C=O)O",
+          "quantity_pct": 6.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "sequence": [
+        "d-Limonene",
+        "Linalool",
+        "Vanillin"
+      ],
+      "expected_broad_sequence": [
+        [
+          "Citrus Top Note"
+        ],
+        [
+          "Floral Heart Note",
+          "Citrus Top Note"
+        ],
+        [
+          "Gourmand / Sweet Note",
+          "Balsamic / Amber Note"
+        ]
+      ],
+      "temp_celsius": 32.0,
+      "substrate": "skin",
+      "fixed_anchors": [
+        0.03,
+        0.7,
+        10.0
+      ]
+    },
+    {
+      "id": "t2_03",
+      "title": "Mata/Teixeira Ethanol/Limonene/Linalool/Geraniol",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 80.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "d-Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "quantity_pct": 8.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Linalool",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "quantity_pct": 7.0,
+          "tgsc_h": 18.0,
+          "broad": [
+            "Floral Heart Note",
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Geraniol",
+          "smiles": "CC(=CCC/C(=C/CO)/C)C",
+          "quantity_pct": 5.0,
+          "tgsc_h": 48.0,
+          "broad": [
+            "Rose / Rosy Note",
+            "Floral Heart Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "sequence": [
+        "d-Limonene",
+        "Linalool",
+        "Geraniol"
+      ],
+      "expected_broad_sequence": [
+        [
+          "Citrus Top Note"
+        ],
+        [
+          "Floral Heart Note",
+          "Citrus Top Note"
+        ],
+        [
+          "Rose / Rosy Note",
+          "Floral Heart Note"
+        ]
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "fixed_anchors": [
+        0.05,
+        0.7,
+        10.0
+      ]
+    },
+    {
+      "id": "t2_04",
+      "title": "Green Jasmine Musk in DPG (Blotter 22C)",
+      "formula": [
+        {
+          "name": "Dipropylene Glycol",
+          "smiles": "CC(O)COCC(C)O",
+          "quantity_pct": 70.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "cis-3-Hexenol",
+          "smiles": "CC/C=C\\CCO",
+          "quantity_pct": 10.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Green / Herbal Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Benzyl Acetate",
+          "smiles": "CC(=O)OCC1=CC=CC=C1",
+          "quantity_pct": 12.0,
+          "tgsc_h": 24.0,
+          "broad": [
+            "Floral Heart Note",
+            "Fruity Fresh Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Ethylene Brassylate",
+          "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+          "quantity_pct": 8.0,
+          "tgsc_h": 500.0,
+          "broad": [
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "sequence": [
+        "cis-3-Hexenol",
+        "Benzyl Acetate",
+        "Ethylene Brassylate"
+      ],
+      "expected_broad_sequence": [
+        [
+          "Green / Herbal Note"
+        ],
+        [
+          "Floral Heart Note",
+          "Fruity Fresh Note"
+        ],
+        [
+          "Musky / Animalic Note"
+        ]
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "fixed_anchors": [
+        0.1,
+        5.0,
+        28.0
+      ]
+    },
+    {
+      "id": "t2_05",
+      "title": "Fresh Fougere Pyramid in EtOH (Blotter 22C)",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 75.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "alpha-Pinene",
+          "smiles": "CC1=CCC2CC1C2(C)C",
+          "quantity_pct": 8.0,
+          "tgsc_h": 4.0,
+          "broad": [
+            "Green / Herbal Note",
+            "Woody Base Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Linalool",
+          "smiles": "CC(=CCCC(C)(C=C)O)C",
+          "quantity_pct": 9.0,
+          "tgsc_h": 18.0,
+          "broad": [
+            "Floral Heart Note",
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Coumarin",
+          "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+          "quantity_pct": 8.0,
+          "tgsc_h": 380.0,
+          "broad": [
+            "Tonka / Coumarin Note",
+            "Gourmand / Sweet Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "sequence": [
+        "alpha-Pinene",
+        "Linalool",
+        "Coumarin"
+      ],
+      "expected_broad_sequence": [
+        [
+          "Green / Herbal Note",
+          "Woody Base Note"
+        ],
+        [
+          "Floral Heart Note",
+          "Citrus Top Note"
+        ],
+        [
+          "Tonka / Coumarin Note",
+          "Gourmand / Sweet Note"
+        ]
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "fixed_anchors": [
+        0.05,
+        1.0,
+        14.0
+      ]
+    },
+    {
+      "id": "t2_06",
+      "title": "Fruity Rose Cedar in TEC (Blotter 22C)",
+      "formula": [
+        {
+          "name": "Triethyl Citrate",
+          "smiles": "CCOC(=O)CC(O)(C(=O)OCC)CC(=O)OCC",
+          "quantity_pct": 70.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Ethyl Butyrate",
+          "smiles": "CCCC(=O)OCC",
+          "quantity_pct": 10.0,
+          "tgsc_h": 2.0,
+          "broad": [
+            "Fruity Fresh Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Geraniol",
+          "smiles": "CC(=CCC/C(=C/CO)/C)C",
+          "quantity_pct": 12.0,
+          "tgsc_h": 48.0,
+          "broad": [
+            "Rose / Rosy Note",
+            "Floral Heart Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Cedrol",
+          "smiles": "C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)O",
+          "quantity_pct": 8.0,
+          "tgsc_h": 300.0,
+          "broad": [
+            "Woody Base Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "sequence": [
+        "Ethyl Butyrate",
+        "Geraniol",
+        "Cedrol"
+      ],
+      "expected_broad_sequence": [
+        [
+          "Fruity Fresh Note"
+        ],
+        [
+          "Rose / Rosy Note",
+          "Floral Heart Note"
+        ],
+        [
+          "Woody Base Note"
+        ]
+      ],
+      "temp_celsius": 22.0,
+      "substrate": "blotter",
+      "fixed_anchors": [
+        0.05,
+        2.5,
+        28.0
+      ]
+    },
+    {
+      "id": "t2_07",
+      "title": "Aldehydic Spicy Vanilla in IPM (Skin 32C)",
+      "formula": [
+        {
+          "name": "Isopropyl Myristate",
+          "smiles": "CCCCCCCCCCCCCC(=O)OC(C)C",
+          "quantity_pct": 75.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Octanal",
+          "smiles": "CCCCCCCC=O",
+          "quantity_pct": 8.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note",
+            "Aldehydic / Sparkling Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Eugenol",
+          "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+          "quantity_pct": 10.0,
+          "tgsc_h": 72.0,
+          "broad": [
+            "Spicy Warm Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Vanillin",
+          "smiles": "COC1=C(C=CC(=C1)C=O)O",
+          "quantity_pct": 7.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "sequence": [
+        "Octanal",
+        "Eugenol",
+        "Vanillin"
+      ],
+      "expected_broad_sequence": [
+        [
+          "Citrus Top Note",
+          "Aldehydic / Sparkling Note"
+        ],
+        [
+          "Spicy Warm Note"
+        ],
+        [
+          "Gourmand / Sweet Note",
+          "Balsamic / Amber Note"
+        ]
+      ],
+      "temp_celsius": 32.0,
+      "substrate": "skin",
+      "fixed_anchors": [
+        0.05,
+        3.5,
+        28.0
+      ]
+    },
+    {
+      "id": "t2_08",
+      "title": "Herbal Rose Sandalwood in EtOH (Skin 32C)",
+      "formula": [
+        {
+          "name": "Ethanol",
+          "smiles": "CCO",
+          "quantity_pct": 75.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Eucalyptol",
+          "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+          "quantity_pct": 9.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Green / Herbal Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "2-Phenylethanol",
+          "smiles": "OCCc1ccccc1",
+          "quantity_pct": 9.0,
+          "tgsc_h": 24.0,
+          "broad": [
+            "Floral Heart Note",
+            "Rose / Rosy Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "alpha-Santalol",
+          "smiles": "C/C(=C\\CCC1(C2CC3C1(C3C2)C)C)/CO",
+          "quantity_pct": 7.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Woody Base Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "sequence": [
+        "Eucalyptol",
+        "2-Phenylethanol",
+        "alpha-Santalol"
+      ],
+      "expected_broad_sequence": [
+        [
+          "Green / Herbal Note"
+        ],
+        [
+          "Floral Heart Note",
+          "Rose / Rosy Note"
+        ],
+        [
+          "Woody Base Note"
+        ]
+      ],
+      "temp_celsius": 32.0,
+      "substrate": "skin",
+      "fixed_anchors": [
+        0.03,
+        1.0,
+        14.0
+      ]
+    }
+  ],
+  "tier3_comparative_laws": [
+    {
+      "id": "t3_ratio_01",
+      "title": "Fixed-Base Ratio Law: d-Limonene [2/8/20%] + 5% Vanillin in EtOH",
+      "law_type": "ratio_monotonic",
+      "expected_relation": "strict_increasing",
+      "mol_a": "d-Limonene",
+      "mol_b": "Vanillin",
+      "runs": [
+        {
+          "label": "2%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 93.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 2.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 5.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "8%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 87.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 8.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 5.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "20%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 75.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 20.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 5.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_ratio_02",
+      "title": "Fixed-Base Ratio Law: Ethyl Butyrate [2/8/20%] + 5% Coumarin in EtOH",
+      "law_type": "ratio_monotonic",
+      "expected_relation": "strict_increasing",
+      "mol_a": "Ethyl Butyrate",
+      "mol_b": "Coumarin",
+      "runs": [
+        {
+          "label": "2%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 93.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethyl Butyrate",
+              "smiles": "CCCC(=O)OCC",
+              "quantity_pct": 2.0,
+              "tgsc_h": 2.0,
+              "broad": [
+                "Fruity Fresh Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Coumarin",
+              "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+              "quantity_pct": 5.0,
+              "tgsc_h": 380.0,
+              "broad": [
+                "Tonka / Coumarin Note",
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "8%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 87.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethyl Butyrate",
+              "smiles": "CCCC(=O)OCC",
+              "quantity_pct": 8.0,
+              "tgsc_h": 2.0,
+              "broad": [
+                "Fruity Fresh Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Coumarin",
+              "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+              "quantity_pct": 5.0,
+              "tgsc_h": 380.0,
+              "broad": [
+                "Tonka / Coumarin Note",
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "20%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 75.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethyl Butyrate",
+              "smiles": "CCCC(=O)OCC",
+              "quantity_pct": 20.0,
+              "tgsc_h": 2.0,
+              "broad": [
+                "Fruity Fresh Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Coumarin",
+              "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+              "quantity_pct": 5.0,
+              "tgsc_h": 380.0,
+              "broad": [
+                "Tonka / Coumarin Note",
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_ratio_03",
+      "title": "Fixed-Base Ratio Law: cis-3-Hexenol [2/8/20%] + 5% Ethylene Brassylate in EtOH",
+      "law_type": "ratio_monotonic",
+      "expected_relation": "strict_increasing",
+      "mol_a": "cis-3-Hexenol",
+      "mol_b": "Ethylene Brassylate",
+      "runs": [
+        {
+          "label": "2%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 93.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "cis-3-Hexenol",
+              "smiles": "CC/C=C\\CCO",
+              "quantity_pct": 2.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethylene Brassylate",
+              "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+              "quantity_pct": 5.0,
+              "tgsc_h": 500.0,
+              "broad": [
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "8%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 87.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "cis-3-Hexenol",
+              "smiles": "CC/C=C\\CCO",
+              "quantity_pct": 8.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethylene Brassylate",
+              "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+              "quantity_pct": 5.0,
+              "tgsc_h": 500.0,
+              "broad": [
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "20%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 75.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "cis-3-Hexenol",
+              "smiles": "CC/C=C\\CCO",
+              "quantity_pct": 20.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethylene Brassylate",
+              "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+              "quantity_pct": 5.0,
+              "tgsc_h": 500.0,
+              "broad": [
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_ratio_04",
+      "title": "Fixed-Base Ratio Law: Eucalyptol [2/8/20%] + 5% Cedrol in EtOH",
+      "law_type": "ratio_monotonic",
+      "expected_relation": "strict_increasing",
+      "mol_a": "Eucalyptol",
+      "mol_b": "Cedrol",
+      "runs": [
+        {
+          "label": "2%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 93.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Eucalyptol",
+              "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+              "quantity_pct": 2.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Cedrol",
+              "smiles": "C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)O",
+              "quantity_pct": 5.0,
+              "tgsc_h": 300.0,
+              "broad": [
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "8%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 87.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Eucalyptol",
+              "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+              "quantity_pct": 8.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Cedrol",
+              "smiles": "C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)O",
+              "quantity_pct": 5.0,
+              "tgsc_h": 300.0,
+              "broad": [
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "20%A",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 75.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Eucalyptol",
+              "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+              "quantity_pct": 20.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Cedrol",
+              "smiles": "C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)O",
+              "quantity_pct": 5.0,
+              "tgsc_h": 300.0,
+              "broad": [
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_temp_01",
+      "title": "Temp Law: d-Limonene (50%) -> Vanillin (50%)",
+      "law_type": "temp_monotonic",
+      "expected_relation": "strict_decreasing",
+      "mol_a": "d-Limonene",
+      "mol_b": "Vanillin",
+      "runs": [
+        {
+          "label": "15C",
+          "formula": [
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 50.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 50.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 15.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "22C",
+          "formula": [
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 50.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 50.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "32C",
+          "formula": [
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 50.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 50.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 32.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_temp_02",
+      "title": "Temp Law: Eucalyptol (50%) -> Patchoulol (50%)",
+      "law_type": "temp_monotonic",
+      "expected_relation": "strict_decreasing",
+      "mol_a": "Eucalyptol",
+      "mol_b": "Patchoulol",
+      "runs": [
+        {
+          "label": "15C",
+          "formula": [
+            {
+              "name": "Eucalyptol",
+              "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+              "quantity_pct": 50.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Patchoulol",
+              "smiles": "CC1CCC2(C)C3CCC(C)(C2C1)C3(C)O",
+              "quantity_pct": 50.0,
+              "tgsc_h": 350.0,
+              "broad": [
+                "Earthy / Patchouli Note",
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 15.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "22C",
+          "formula": [
+            {
+              "name": "Eucalyptol",
+              "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+              "quantity_pct": 50.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Patchoulol",
+              "smiles": "CC1CCC2(C)C3CCC(C)(C2C1)C3(C)O",
+              "quantity_pct": 50.0,
+              "tgsc_h": 350.0,
+              "broad": [
+                "Earthy / Patchouli Note",
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "32C",
+          "formula": [
+            {
+              "name": "Eucalyptol",
+              "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+              "quantity_pct": 50.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Patchoulol",
+              "smiles": "CC1CCC2(C)C3CCC(C)(C2C1)C3(C)O",
+              "quantity_pct": 50.0,
+              "tgsc_h": 350.0,
+              "broad": [
+                "Earthy / Patchouli Note",
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 32.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_temp_03",
+      "title": "Temp Law: alpha-Pinene (50%) -> Ethyl Maltol (50%)",
+      "law_type": "temp_monotonic",
+      "expected_relation": "strict_decreasing",
+      "mol_a": "alpha-Pinene",
+      "mol_b": "Ethyl Maltol",
+      "runs": [
+        {
+          "label": "15C",
+          "formula": [
+            {
+              "name": "alpha-Pinene",
+              "smiles": "CC1=CCC2CC1C2(C)C",
+              "quantity_pct": 50.0,
+              "tgsc_h": 4.0,
+              "broad": [
+                "Green / Herbal Note",
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethyl Maltol",
+              "smiles": "CCC1=C(C(=O)C=CO1)O",
+              "quantity_pct": 50.0,
+              "tgsc_h": 200.0,
+              "broad": [
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 15.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "22C",
+          "formula": [
+            {
+              "name": "alpha-Pinene",
+              "smiles": "CC1=CCC2CC1C2(C)C",
+              "quantity_pct": 50.0,
+              "tgsc_h": 4.0,
+              "broad": [
+                "Green / Herbal Note",
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethyl Maltol",
+              "smiles": "CCC1=C(C(=O)C=CO1)O",
+              "quantity_pct": 50.0,
+              "tgsc_h": 200.0,
+              "broad": [
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "32C",
+          "formula": [
+            {
+              "name": "alpha-Pinene",
+              "smiles": "CC1=CCC2CC1C2(C)C",
+              "quantity_pct": 50.0,
+              "tgsc_h": 4.0,
+              "broad": [
+                "Green / Herbal Note",
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethyl Maltol",
+              "smiles": "CCC1=C(C(=O)C=CO1)O",
+              "quantity_pct": 50.0,
+              "tgsc_h": 200.0,
+              "broad": [
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 32.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_temp_04",
+      "title": "Temp Law: EtOH/Limonene/Ambroxan",
+      "law_type": "temp_monotonic",
+      "expected_relation": "strict_decreasing",
+      "mol_a": "d-Limonene",
+      "mol_b": "Ambroxan",
+      "runs": [
+        {
+          "label": "15C",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ambroxan",
+              "smiles": "C[C@]12CCCC([C@@H]1CC[C@@]3([C@@H]2CCO3)C)(C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 450.0,
+              "broad": [
+                "Woody Base Note",
+                "Balsamic / Amber Note",
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 15.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "22C",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ambroxan",
+              "smiles": "C[C@]12CCCC([C@@H]1CC[C@@]3([C@@H]2CCO3)C)(C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 450.0,
+              "broad": [
+                "Woody Base Note",
+                "Balsamic / Amber Note",
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "32C",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ambroxan",
+              "smiles": "C[C@]12CCCC([C@@H]1CC[C@@]3([C@@H]2CCO3)C)(C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 450.0,
+              "broad": [
+                "Woody Base Note",
+                "Balsamic / Amber Note",
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 32.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_solv_01",
+      "title": "Solvent Law: d-Limonene/Vanillin (EtOH vs TEC)",
+      "law_type": "solvent_matrix",
+      "expected_relation": "strict_increasing",
+      "mol_a": "d-Limonene",
+      "mol_b": "Vanillin",
+      "runs": [
+        {
+          "label": "80% Ethanol",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 10.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "70% Triethyl Citrate",
+          "formula": [
+            {
+              "name": "Triethyl Citrate",
+              "smiles": "CCOC(=O)CC(O)(C(=O)OCC)CC(=O)OCC",
+              "quantity_pct": 70.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 15.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 15.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_solv_02",
+      "title": "Solvent Law: cis-3-Hexenol/Ethylene Brassylate (EtOH vs DPG)",
+      "law_type": "solvent_matrix",
+      "expected_relation": "strict_increasing",
+      "mol_a": "cis-3-Hexenol",
+      "mol_b": "Ethylene Brassylate",
+      "runs": [
+        {
+          "label": "80% Ethanol",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "cis-3-Hexenol",
+              "smiles": "CC/C=C\\CCO",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethylene Brassylate",
+              "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+              "quantity_pct": 10.0,
+              "tgsc_h": 500.0,
+              "broad": [
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "70% Dipropylene Glycol",
+          "formula": [
+            {
+              "name": "Dipropylene Glycol",
+              "smiles": "CC(O)COCC(C)O",
+              "quantity_pct": 70.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "cis-3-Hexenol",
+              "smiles": "CC/C=C\\CCO",
+              "quantity_pct": 15.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethylene Brassylate",
+              "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+              "quantity_pct": 15.0,
+              "tgsc_h": 500.0,
+              "broad": [
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_solv_03",
+      "title": "Solvent Law: Ethyl Butyrate/Coumarin (EtOH vs IPM)",
+      "law_type": "solvent_matrix",
+      "expected_relation": "strict_increasing",
+      "mol_a": "Ethyl Butyrate",
+      "mol_b": "Coumarin",
+      "runs": [
+        {
+          "label": "80% Ethanol",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethyl Butyrate",
+              "smiles": "CCCC(=O)OCC",
+              "quantity_pct": 10.0,
+              "tgsc_h": 2.0,
+              "broad": [
+                "Fruity Fresh Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Coumarin",
+              "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+              "quantity_pct": 10.0,
+              "tgsc_h": 380.0,
+              "broad": [
+                "Tonka / Coumarin Note",
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "70% Isopropyl Myristate",
+          "formula": [
+            {
+              "name": "Isopropyl Myristate",
+              "smiles": "CCCCCCCCCCCCCC(=O)OC(C)C",
+              "quantity_pct": 70.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethyl Butyrate",
+              "smiles": "CCCC(=O)OCC",
+              "quantity_pct": 15.0,
+              "tgsc_h": 2.0,
+              "broad": [
+                "Fruity Fresh Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Coumarin",
+              "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+              "quantity_pct": 15.0,
+              "tgsc_h": 380.0,
+              "broad": [
+                "Tonka / Coumarin Note",
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_solv_04",
+      "title": "Solvent Law: alpha-Pinene/Cedrol (EtOH vs DPG)",
+      "law_type": "solvent_matrix",
+      "expected_relation": "strict_increasing",
+      "mol_a": "alpha-Pinene",
+      "mol_b": "Cedrol",
+      "runs": [
+        {
+          "label": "80% Ethanol",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "alpha-Pinene",
+              "smiles": "CC1=CCC2CC1C2(C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 4.0,
+              "broad": [
+                "Green / Herbal Note",
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Cedrol",
+              "smiles": "C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)O",
+              "quantity_pct": 10.0,
+              "tgsc_h": 300.0,
+              "broad": [
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "70% Dipropylene Glycol",
+          "formula": [
+            {
+              "name": "Dipropylene Glycol",
+              "smiles": "CC(O)COCC(C)O",
+              "quantity_pct": 70.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "alpha-Pinene",
+              "smiles": "CC1=CCC2CC1C2(C)C",
+              "quantity_pct": 15.0,
+              "tgsc_h": 4.0,
+              "broad": [
+                "Green / Herbal Note",
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Cedrol",
+              "smiles": "C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)O",
+              "quantity_pct": 15.0,
+              "tgsc_h": 300.0,
+              "broad": [
+                "Woody Base Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_fix_01",
+      "title": "Fixative Trapping: d-Limonene(10)/Vanillin(10) in TEC [0/30/60%]",
+      "law_type": "fixative_trapping",
+      "expected_relation": "strict_increasing",
+      "mol_a": "d-Limonene",
+      "mol_b": "Vanillin",
+      "runs": [
+        {
+          "label": "0%TC",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 10.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "30%TC",
+          "formula": [
+            {
+              "name": "Triethyl Citrate",
+              "smiles": "CCOC(=O)CC(O)(C(=O)OCC)CC(=O)OCC",
+              "quantity_pct": 30.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 50.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 10.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "60%TC",
+          "formula": [
+            {
+              "name": "Triethyl Citrate",
+              "smiles": "CCOC(=O)CC(O)(C(=O)OCC)CC(=O)OCC",
+              "quantity_pct": 60.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 20.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "d-Limonene",
+              "smiles": "CC1=CCC(CC1)C(=C)C",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Citrus Top Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Vanillin",
+              "smiles": "COC1=C(C=CC(=C1)C=O)O",
+              "quantity_pct": 10.0,
+              "tgsc_h": 400.0,
+              "broad": [
+                "Gourmand / Sweet Note",
+                "Balsamic / Amber Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_fix_02",
+      "title": "Fixative Trapping: cis-3-Hexenol(10)/Ethylene Brassylate(10) in DPG [0/30/60%]",
+      "law_type": "fixative_trapping",
+      "expected_relation": "strict_increasing",
+      "mol_a": "cis-3-Hexenol",
+      "mol_b": "Ethylene Brassylate",
+      "runs": [
+        {
+          "label": "0%DG",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "cis-3-Hexenol",
+              "smiles": "CC/C=C\\CCO",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethylene Brassylate",
+              "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+              "quantity_pct": 10.0,
+              "tgsc_h": 500.0,
+              "broad": [
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "30%DG",
+          "formula": [
+            {
+              "name": "Dipropylene Glycol",
+              "smiles": "CC(O)COCC(C)O",
+              "quantity_pct": 30.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 50.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "cis-3-Hexenol",
+              "smiles": "CC/C=C\\CCO",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethylene Brassylate",
+              "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+              "quantity_pct": 10.0,
+              "tgsc_h": 500.0,
+              "broad": [
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "60%DG",
+          "formula": [
+            {
+              "name": "Dipropylene Glycol",
+              "smiles": "CC(O)COCC(C)O",
+              "quantity_pct": 60.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 20.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "cis-3-Hexenol",
+              "smiles": "CC/C=C\\CCO",
+              "quantity_pct": 10.0,
+              "tgsc_h": 8.0,
+              "broad": [
+                "Green / Herbal Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Ethylene Brassylate",
+              "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+              "quantity_pct": 10.0,
+              "tgsc_h": 500.0,
+              "broad": [
+                "Musky / Animalic Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    },
+    {
+      "id": "t3_fix_03",
+      "title": "Fixative Trapping: Ethyl Butyrate(10)/Coumarin(10) in IPM [0/30/60%]",
+      "law_type": "fixative_trapping",
+      "expected_relation": "strict_increasing",
+      "mol_a": "Ethyl Butyrate",
+      "mol_b": "Coumarin",
+      "runs": [
+        {
+          "label": "0%IM",
+          "formula": [
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 80.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethyl Butyrate",
+              "smiles": "CCCC(=O)OCC",
+              "quantity_pct": 10.0,
+              "tgsc_h": 2.0,
+              "broad": [
+                "Fruity Fresh Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Coumarin",
+              "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+              "quantity_pct": 10.0,
+              "tgsc_h": 380.0,
+              "broad": [
+                "Tonka / Coumarin Note",
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "30%IM",
+          "formula": [
+            {
+              "name": "Isopropyl Myristate",
+              "smiles": "CCCCCCCCCCCCCC(=O)OC(C)C",
+              "quantity_pct": 30.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 50.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethyl Butyrate",
+              "smiles": "CCCC(=O)OCC",
+              "quantity_pct": 10.0,
+              "tgsc_h": 2.0,
+              "broad": [
+                "Fruity Fresh Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Coumarin",
+              "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+              "quantity_pct": 10.0,
+              "tgsc_h": 380.0,
+              "broad": [
+                "Tonka / Coumarin Note",
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        },
+        {
+          "label": "60%IM",
+          "formula": [
+            {
+              "name": "Isopropyl Myristate",
+              "smiles": "CCCCCCCCCCCCCC(=O)OC(C)C",
+              "quantity_pct": 60.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethanol",
+              "smiles": "CCO",
+              "quantity_pct": 20.0,
+              "tgsc_h": 0.0,
+              "broad": [],
+              "is_carrier": true
+            },
+            {
+              "name": "Ethyl Butyrate",
+              "smiles": "CCCC(=O)OCC",
+              "quantity_pct": 10.0,
+              "tgsc_h": 2.0,
+              "broad": [
+                "Fruity Fresh Note"
+              ],
+              "is_carrier": false
+            },
+            {
+              "name": "Coumarin",
+              "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+              "quantity_pct": 10.0,
+              "tgsc_h": 380.0,
+              "broad": [
+                "Tonka / Coumarin Note",
+                "Gourmand / Sweet Note"
+              ],
+              "is_carrier": false
+            }
+          ],
+          "temp_celsius": 22.0,
+          "substrate": "blotter"
+        }
+      ]
+    }
+  ],
+  "tier4_negative_controls": [
+    {
+      "id": "t4_01",
+      "title": "Co-Dominant Rose Alcohols (Geraniol + Citronellol)",
+      "control_type": "co_dominant",
+      "formula": [
+        {
+          "name": "Geraniol",
+          "smiles": "CC(=CCC/C(=C/CO)/C)C",
+          "quantity_pct": 50.0,
+          "tgsc_h": 48.0,
+          "broad": [
+            "Rose / Rosy Note",
+            "Floral Heart Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Citronellol",
+          "smiles": "CC(CCC=C(C)C)CCO",
+          "quantity_pct": 50.0,
+          "tgsc_h": 36.0,
+          "broad": [
+            "Rose / Rosy Note",
+            "Floral Heart Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Geraniol",
+      "mol_b": "Citronellol",
+      "max_eval_hours": 12.0,
+      "temp_celsius": 22.0,
+      "substrate": "blotter"
+    },
+    {
+      "id": "t4_02",
+      "title": "Co-Dominant Monoterpenes within 1h Lifespan",
+      "control_type": "co_dominant",
+      "formula": [
+        {
+          "name": "d-Limonene",
+          "smiles": "CC1=CCC(CC1)C(=C)C",
+          "quantity_pct": 50.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "gamma-Terpinene",
+          "smiles": "CC1=CCC(=CC1)C(C)C",
+          "quantity_pct": 50.0,
+          "tgsc_h": 8.0,
+          "broad": [
+            "Citrus Top Note",
+            "Green / Herbal Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "d-Limonene",
+      "mol_b": "gamma-Terpinene",
+      "max_eval_hours": 1.0,
+      "temp_celsius": 22.0,
+      "substrate": "blotter"
+    },
+    {
+      "id": "t4_03",
+      "title": "Co-Dominant Vanilla Phenols (Vanillin + Ethyl Vanillin)",
+      "control_type": "co_dominant",
+      "formula": [
+        {
+          "name": "Vanillin",
+          "smiles": "COC1=C(C=CC(=C1)C=O)O",
+          "quantity_pct": 55.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Ethyl Vanillin",
+          "smiles": "CCOc1cc(C=O)ccc1O",
+          "quantity_pct": 45.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Vanillin",
+      "mol_b": "Ethyl Vanillin",
+      "max_eval_hours": 24.0,
+      "temp_celsius": 22.0,
+      "substrate": "blotter"
+    },
+    {
+      "id": "t4_04",
+      "title": "Single-Dominant Base Ambergris (Ambroxan 98% / EB 2%)",
+      "control_type": "single_dominant",
+      "formula": [
+        {
+          "name": "Ambroxan",
+          "smiles": "C[C@]12CCCC([C@@H]1CC[C@@]3([C@@H]2CCO3)C)(C)C",
+          "quantity_pct": 98.0,
+          "tgsc_h": 450.0,
+          "broad": [
+            "Woody Base Note",
+            "Balsamic / Amber Note",
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Ethylene Brassylate",
+          "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+          "quantity_pct": 2.0,
+          "tgsc_h": 500.0,
+          "broad": [
+            "Musky / Animalic Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Ambroxan",
+      "mol_b": "Ethylene Brassylate",
+      "max_eval_hours": 24.0,
+      "temp_celsius": 22.0,
+      "substrate": "blotter"
+    },
+    {
+      "id": "t4_05",
+      "title": "Single-Dominant Coumarin Base (Coumarin 95% / Vanillin 5%)",
+      "control_type": "single_dominant",
+      "formula": [
+        {
+          "name": "Coumarin",
+          "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+          "quantity_pct": 95.0,
+          "tgsc_h": 380.0,
+          "broad": [
+            "Tonka / Coumarin Note",
+            "Gourmand / Sweet Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Vanillin",
+          "smiles": "COC1=C(C=CC(=C1)C=O)O",
+          "quantity_pct": 5.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Coumarin",
+      "mol_b": "Vanillin",
+      "max_eval_hours": 24.0,
+      "temp_celsius": 22.0,
+      "substrate": "blotter"
+    },
+    {
+      "id": "t4_06",
+      "title": "DPG-Diluted Co-Dominant Vanillin + Ethyl Vanillin",
+      "control_type": "co_dominant",
+      "formula": [
+        {
+          "name": "Dipropylene Glycol",
+          "smiles": "CC(O)COCC(C)O",
+          "quantity_pct": 70.0,
+          "tgsc_h": 0.0,
+          "broad": [],
+          "is_carrier": true
+        },
+        {
+          "name": "Vanillin",
+          "smiles": "COC1=C(C=CC(=C1)C=O)O",
+          "quantity_pct": 15.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        },
+        {
+          "name": "Ethyl Vanillin",
+          "smiles": "CCOc1cc(C=O)ccc1O",
+          "quantity_pct": 15.0,
+          "tgsc_h": 400.0,
+          "broad": [
+            "Gourmand / Sweet Note",
+            "Balsamic / Amber Note"
+          ],
+          "is_carrier": false
+        }
+      ],
+      "mol_a": "Vanillin",
+      "mol_b": "Ethyl Vanillin",
+      "max_eval_hours": 24.0,
+      "temp_celsius": 22.0,
+      "substrate": "blotter"
+    }
+  ]
+}

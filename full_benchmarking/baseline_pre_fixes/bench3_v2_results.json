@@ -1,0 +1,5005 @@
+{
+  "strict_ml": {
+    "mode": "Strict ML Mode",
+    "tier1": {
+      "phys": {
+        "n": 25,
+        "flips": 23,
+        "flip_rate": 0.92,
+        "overlaps": 13,
+        "overlap_rate": 0.52,
+        "midpoints": 9,
+        "midpoint_rate": 0.36,
+        "mean_log10_iou": 0.108124,
+        "median_band_log10_err": 0.0566,
+        "spearman_tgsc_a": 0.8339,
+        "spearman_p_val": 7.677840832716669e-07
+      },
+      "perc": {
+        "n": 25,
+        "flips": 24,
+        "flip_rate": 0.96,
+        "overlaps": 24,
+        "overlap_rate": 0.96,
+        "midpoints": 16,
+        "midpoint_rate": 0.64,
+        "mean_log10_iou": 0.34876799999999997,
+        "median_band_log10_err": 0.0,
+        "spearman_tgsc_a": 0.3638,
+        "spearman_p_val": 0.08056598607540316
+      },
+      "high_contrast": {
+        "phys": {
+          "n": 20,
+          "flips": 18,
+          "flip_rate": 0.9,
+          "overlaps": 8,
+          "overlap_rate": 0.4,
+          "midpoints": 6,
+          "midpoint_rate": 0.3,
+          "mean_log10_iou": 0.04352,
+          "median_band_log10_err": 0.11125,
+          "spearman_tgsc_a": 0.7724,
+          "spearman_p_val": 0.00017234079508303293
+        },
+        "perc": {
+          "n": 20,
+          "flips": 19,
+          "flip_rate": 0.95,
+          "overlaps": 19,
+          "overlap_rate": 0.95,
+          "midpoints": 14,
+          "midpoint_rate": 0.7,
+          "mean_log10_iou": 0.347605,
+          "median_band_log10_err": 0.0,
+          "spearman_tgsc_a": 0.7446,
+          "spearman_p_val": 0.00025515431798824034
+        }
+      },
+      "subtle_adjacent": {
+        "phys": {
+          "n": 5,
+          "flips": 5,
+          "flip_rate": 1.0,
+          "overlaps": 5,
+          "overlap_rate": 1.0,
+          "midpoints": 3,
+          "midpoint_rate": 0.6,
+          "mean_log10_iou": 0.36654,
+          "median_band_log10_err": 0.0,
+          "spearman_tgsc_a": 0.6325,
+          "spearman_p_val": 0.25221549635550466
+        },
+        "perc": {
+          "n": 5,
+          "flips": 5,
+          "flip_rate": 1.0,
+          "overlaps": 5,
+          "overlap_rate": 1.0,
+          "midpoints": 2,
+          "midpoint_rate": 0.4,
+          "mean_log10_iou": 0.35342,
+          "median_band_log10_err": 0.2252,
+          "spearman_tgsc_a": -0.527,
+          "spearman_p_val": 0.3614548502018728
+        }
+      },
+      "sem_self_hits": 24,
+      "sem_self_acc": 0.96,
+      "sem_fixed_hits": 24,
+      "sem_fixed_acc": 0.96,
+      "rows": [
+        {
+          "id": "t1_01",
+          "subtype": "high_contrast",
+          "title": "Ethyl Butyrate (50%) -> Coumarin (50%)",
+          "mol_a": "Ethyl Butyrate",
+          "mol_b": "Coumarin",
+          "tgsc_a_h": 2.0,
+          "ref_band": [
+            0.05,
+            0.8
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.7416,
+            "t_50": 0.8784,
+            "t_complete": 1.0616,
+            "complete_reached": true,
+            "w_b_initial": 0.0,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.0248,
+            "band_log10_err": 0.0406
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.37,
+            "t_50": 0.5916,
+            "t_complete": 0.7714,
+            "complete_reached": true,
+            "w_b_initial": 0.0529,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.265,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.05,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_02",
+          "subtype": "high_contrast",
+          "title": "Isoamyl Acetate (60%) -> Guaiacol (40%)",
+          "mol_a": "Isoamyl Acetate",
+          "mol_b": "Guaiacol",
+          "tgsc_a_h": 4.0,
+          "ref_band": [
+            0.1,
+            1.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.555,
+            "t_50": 0.654,
+            "t_complete": 0.7894,
+            "complete_reached": true,
+            "w_b_initial": 0.0113,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1301,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 0.3352,
+            "t_complete": 0.6578,
+            "complete_reached": true,
+            "w_b_initial": 0.4003,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3303,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.05,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_03",
+          "subtype": "high_contrast",
+          "title": "alpha-Pinene (60%) -> Ethyl Maltol (40%)",
+          "mol_a": "alpha-Pinene",
+          "mol_b": "Ethyl Maltol",
+          "tgsc_a_h": 4.0,
+          "ref_band": [
+            0.15,
+            1.8
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 1.9761,
+            "t_50": 2.3302,
+            "t_complete": 2.8388,
+            "complete_reached": true,
+            "w_b_initial": 0.0,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.1121
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0295,
+            "t_50": 0.769,
+            "t_complete": 1.2604,
+            "complete_reached": true,
+            "w_b_initial": 0.2984,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.5178,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.05,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_04",
+          "subtype": "high_contrast",
+          "title": "Hexyl Acetate (55%) -> Indole (45%)",
+          "mol_a": "Hexyl Acetate",
+          "mol_b": "Indole",
+          "tgsc_a_h": 4.5,
+          "ref_band": [
+            0.2,
+            2.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 3.4413,
+            "t_50": 4.031,
+            "t_complete": 4.6847,
+            "complete_reached": true,
+            "w_b_initial": 0.0042,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.2075
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 1.8206,
+            "t_complete": 4.4387,
+            "complete_reached": true,
+            "w_b_initial": 0.4099,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3721,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_05",
+          "subtype": "high_contrast",
+          "title": "d-Limonene (60%) -> Vanillin (40%)",
+          "mol_a": "d-Limonene",
+          "mol_b": "Vanillin",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.3,
+            3.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 1.5829,
+            "t_50": 1.8584,
+            "t_complete": 2.1942,
+            "complete_reached": true,
+            "w_b_initial": 0.0,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1418,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.5272,
+            "t_50": 0.7305,
+            "t_complete": 0.8282,
+            "complete_reached": true,
+            "w_b_initial": 0.3177,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1962,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_06",
+          "subtype": "high_contrast",
+          "title": "Eucalyptol (55%) -> Patchoulol (45%)",
+          "mol_a": "Eucalyptol",
+          "mol_b": "Patchoulol",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.3,
+            3.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 2.1626,
+            "t_50": 2.6226,
+            "t_complete": 3.1275,
+            "complete_reached": true,
+            "w_b_initial": 0.0003,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1396,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.885,
+            "t_50": 1.4788,
+            "t_complete": 1.9539,
+            "complete_reached": true,
+            "w_b_initial": 0.1623,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.344,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_07",
+          "subtype": "high_contrast",
+          "title": "cis-3-Hexenol (45%) -> Ethylene Brassylate (55%)",
+          "mol_a": "cis-3-Hexenol",
+          "mol_b": "Ethylene Brassylate",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.3,
+            3.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 6.1365,
+            "t_50": 7.7906,
+            "t_complete": 10.3422,
+            "complete_reached": true,
+            "w_b_initial": 0.0001,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.3475
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 1.6117,
+            "t_50": 2.9073,
+            "t_complete": 3.7829,
+            "complete_reached": true,
+            "w_b_initial": 0.2132,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.306,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            10.0
+          ]
+        },
+        {
+          "id": "t1_08",
+          "subtype": "high_contrast",
+          "title": "Octanal (40%) -> alpha-Santalol (60%)",
+          "mol_a": "Octanal",
+          "mol_b": "alpha-Santalol",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.5,
+            5.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 7.3942,
+            "t_50": 8.8077,
+            "t_complete": 10.7323,
+            "complete_reached": true,
+            "w_b_initial": 0.0007,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.2459
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 2.8829,
+            "t_50": 5.4997,
+            "t_complete": 8.6776,
+            "complete_reached": true,
+            "w_b_initial": 0.1062,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1929,
+            "band_log10_err": 0.0414
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            10.0
+          ]
+        },
+        {
+          "id": "t1_09",
+          "subtype": "high_contrast",
+          "title": "d-Limonene (50%) -> Galaxolide (50%)",
+          "mol_a": "d-Limonene",
+          "mol_b": "Galaxolide",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.3,
+            3.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 4.1531,
+            "t_50": 5.0433,
+            "t_complete": 6.0745,
+            "complete_reached": true,
+            "w_b_initial": 0.0001,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.1586
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0809,
+            "t_50": 1.7149,
+            "t_complete": 2.726,
+            "complete_reached": true,
+            "w_b_initial": 0.2984,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.5858,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            10.0
+          ]
+        },
+        {
+          "id": "t1_10",
+          "subtype": "high_contrast",
+          "title": "Mata/Teixeira Ethanol/Limonene/Geraniol Archetype",
+          "mol_a": "d-Limonene",
+          "mol_b": "Geraniol",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.05,
+            0.8
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.3302,
+            "t_50": 0.3975,
+            "t_complete": 0.4673,
+            "complete_reached": true,
+            "w_b_initial": 0.0016,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1253,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0331,
+            "t_50": 0.1731,
+            "t_complete": 0.3556,
+            "complete_reached": true,
+            "w_b_initial": 0.2309,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.6159,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.03,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_11",
+          "subtype": "high_contrast",
+          "title": "Mata/Teixeira Ethanol/Linalool/Vanillin Heart->Base",
+          "mol_a": "Linalool",
+          "mol_b": "Vanillin",
+          "tgsc_a_h": 18.0,
+          "ref_band": [
+            0.8,
+            10.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 10.9349,
+            "t_50": 12.8931,
+            "t_complete": 15.8397,
+            "complete_reached": true,
+            "w_b_initial": 0.0003,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.1104
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.1135,
+            "t_50": 4.5993,
+            "t_complete": 7.1068,
+            "complete_reached": true,
+            "w_b_initial": 0.1055,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4877,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_12",
+          "subtype": "high_contrast",
+          "title": "Ethanol/Linalyl Acetate/Ambroxan on Skin (32C)",
+          "mol_a": "Linalyl Acetate",
+          "mol_b": "Ambroxan",
+          "tgsc_a_h": 12.0,
+          "ref_band": [
+            1.0,
+            10.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 23.498,
+            "t_50": 29.0612,
+            "t_complete": 34.9155,
+            "complete_reached": true,
+            "w_b_initial": 0.005,
+            "w_b_final": 0.8571
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.4633
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0072,
+            "t_50": 8.897,
+            "t_complete": 15.1968,
+            "complete_reached": true,
+            "w_b_initial": 0.2739,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3008,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_13",
+          "subtype": "high_contrast",
+          "title": "Ethyl Acetate (50%) -> Muscone (50%)",
+          "mol_a": "Ethyl Acetate",
+          "mol_b": "Muscone",
+          "tgsc_a_h": 1.5,
+          "ref_band": [
+            0.02,
+            0.4
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.1867,
+            "t_50": 0.2308,
+            "t_complete": 0.286,
+            "complete_reached": true,
+            "w_b_initial": 0.0,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1424,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0092,
+            "t_50": 0.0542,
+            "t_complete": 0.0633,
+            "complete_reached": true,
+            "w_b_initial": 0.052,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3054,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.02,
+            3.5
+          ]
+        },
+        {
+          "id": "t1_14",
+          "subtype": "high_contrast",
+          "title": "Hexanal (55%) -> gamma-Undecalactone (45%)",
+          "mol_a": "Hexanal",
+          "mol_b": "gamma-Undecalactone",
+          "tgsc_a_h": 3.0,
+          "ref_band": [
+            0.05,
+            0.8
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.7233,
+            "t_50": 0.8534,
+            "t_complete": 1.011,
+            "complete_reached": true,
+            "w_b_initial": 0.0,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.0335,
+            "band_log10_err": 0.0281
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.3773,
+            "t_50": 0.7704,
+            "t_complete": 1.0773,
+            "complete_reached": true,
+            "w_b_initial": 0.0355,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.2448,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.03,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_15",
+          "subtype": "high_contrast",
+          "title": "Myrcene (50%) -> Cinnamaldehyde (50%)",
+          "mol_a": "Myrcene",
+          "mol_b": "Cinnamaldehyde",
+          "tgsc_a_h": 5.0,
+          "ref_band": [
+            0.2,
+            2.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 1.1539,
+            "t_50": 1.3813,
+            "t_complete": 1.6142,
+            "complete_reached": true,
+            "w_b_initial": 0.008,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1329,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 0.7052,
+            "t_complete": 1.6652,
+            "complete_reached": true,
+            "w_b_initial": 0.426,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.341,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.05,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_16",
+          "subtype": "high_contrast",
+          "title": "Benzaldehyde (55%) -> Piperonal (45%)",
+          "mol_a": "Benzaldehyde",
+          "mol_b": "Piperonal",
+          "tgsc_a_h": 6.0,
+          "ref_band": [
+            0.2,
+            2.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 7.3341,
+            "t_50": 8.5223,
+            "t_complete": 9.9029,
+            "complete_reached": true,
+            "w_b_initial": 0.0096,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.5326
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.5429,
+            "t_50": 4.6934,
+            "t_complete": 8.7272,
+            "complete_reached": true,
+            "w_b_initial": 0.2804,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4044,
+            "band_log10_err": 0.2735
+          },
+          "sem_self_both": false,
+          "sem_fixed_a": false,
+          "sem_fixed_b": true,
+          "sem_fixed_both": false,
+          "fixed_anchors": [
+            0.05,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_17",
+          "subtype": "high_contrast",
+          "title": "Nonanal (50%) -> Cashmeran (50%)",
+          "mol_a": "Nonanal",
+          "mol_b": "Cashmeran",
+          "tgsc_a_h": 12.0,
+          "ref_band": [
+            0.5,
+            6.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 7.0186,
+            "t_50": 8.2945,
+            "t_complete": 9.8024,
+            "complete_reached": true,
+            "w_b_initial": 0.0274,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.1406
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 1.1482,
+            "t_50": 7.0567,
+            "t_complete": 14.8915,
+            "complete_reached": true,
+            "w_b_initial": 0.2434,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4872,
+            "band_log10_err": 0.0705
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_18",
+          "subtype": "high_contrast",
+          "title": "L-Menthol (50%) -> Cedrol (50%)",
+          "mol_a": "L-Menthol",
+          "mol_b": "Cedrol",
+          "tgsc_a_h": 14.0,
+          "ref_band": [
+            0.5,
+            8.0
+          ],
+          "phys_phase": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.0368,
+            "w_b_final": 0.0406
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": null
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.1439,
+            "t_50": 26.9921,
+            "t_complete": 48.0,
+            "complete_reached": false,
+            "w_b_initial": 0.3336,
+            "w_b_final": 0.5695
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4772,
+            "band_log10_err": 0.5281
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_19",
+          "subtype": "high_contrast",
+          "title": "Decanal (50%) -> Muscone (50%)",
+          "mol_a": "Decanal",
+          "mol_b": "Muscone",
+          "tgsc_a_h": 16.0,
+          "ref_band": [
+            1.0,
+            12.0
+          ],
+          "phys_phase": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.0006,
+            "w_b_final": 0.1429
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": null
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 6.486,
+            "t_50": 19.2761,
+            "t_complete": 31.9412,
+            "complete_reached": true,
+            "w_b_initial": 0.1299,
+            "w_b_final": 0.8682
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1776,
+            "band_log10_err": 0.2058
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            20.0
+          ]
+        },
+        {
+          "id": "t1_20",
+          "subtype": "high_contrast",
+          "title": "Benzyl Acetate (55%) -> Benzyl Salicylate (45%)",
+          "mol_a": "Benzyl Acetate",
+          "mol_b": "Benzyl Salicylate",
+          "tgsc_a_h": 24.0,
+          "ref_band": [
+            1.0,
+            15.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 39.6231,
+            "t_50": 48.0,
+            "t_complete": 48.0,
+            "complete_reached": false,
+            "w_b_initial": 0.0001,
+            "w_b_final": 0.5
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.5051
+          },
+          "perc_phase": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.1351,
+            "w_b_final": 0.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": null
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            20.0
+          ]
+        },
+        {
+          "id": "t1_21",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/Linalool/Geraniol Subtle Floral Shift",
+          "mol_a": "Linalool",
+          "mol_b": "Geraniol",
+          "tgsc_a_h": 18.0,
+          "ref_band": [
+            0.8,
+            12.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 5.0027,
+            "t_50": 7.4469,
+            "t_complete": 9.6867,
+            "complete_reached": true,
+            "w_b_initial": 0.1167,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.244,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 2.9315,
+            "t_complete": 9.8526,
+            "complete_reached": true,
+            "w_b_initial": 0.4225,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3226,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_22",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/Citral/Eugenol Citrus->Spicy Shift",
+          "mol_a": "Citral",
+          "mol_b": "Eugenol",
+          "tgsc_a_h": 24.0,
+          "ref_band": [
+            1.0,
+            15.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.0546,
+            "t_50": 17.0875,
+            "t_complete": 26.4701,
+            "complete_reached": true,
+            "w_b_initial": 0.4498,
+            "w_b_final": 0.9612
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4379,
+            "band_log10_err": 0.0566
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.01,
+            "t_50": 0.036,
+            "t_complete": 31.9274,
+            "complete_reached": true,
+            "w_b_initial": 0.6154,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3356,
+            "band_log10_err": 1.4437
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            20.0
+          ]
+        },
+        {
+          "id": "t1_23",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/2-Phenylethanol/Beta-Ionone Rose->Violet",
+          "mol_a": "2-Phenylethanol",
+          "mol_b": "Beta-Ionone",
+          "tgsc_a_h": 24.0,
+          "ref_band": [
+            1.0,
+            18.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.0295,
+            "t_50": 24.248,
+            "t_complete": 37.8864,
+            "complete_reached": true,
+            "w_b_initial": 0.6168,
+            "w_b_final": 0.8549
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4038,
+            "band_log10_err": 0.1294
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 30.2309,
+            "t_complete": 48.0,
+            "complete_reached": false,
+            "w_b_initial": 0.4944,
+            "w_b_final": 0.6795
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3152,
+            "band_log10_err": 0.2252
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            20.0
+          ]
+        },
+        {
+          "id": "t1_24",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/Linalool/gamma-Undecalactone Floral->Peach",
+          "mol_a": "Linalool",
+          "mol_b": "gamma-Undecalactone",
+          "tgsc_a_h": 18.0,
+          "ref_band": [
+            0.8,
+            12.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 8.484,
+            "t_50": 10.1796,
+            "t_complete": 12.0215,
+            "complete_reached": true,
+            "w_b_initial": 0.0235,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.128,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0569,
+            "t_50": 5.3981,
+            "t_complete": 9.473,
+            "complete_reached": true,
+            "w_b_initial": 0.305,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4619,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_25",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/Beta-Caryophyllene/Cashmeran Woody Drydown",
+          "mol_a": "Beta-Caryophyllene",
+          "mol_b": "Cashmeran",
+          "tgsc_a_h": 48.0,
+          "ref_band": [
+            2.0,
+            28.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 4.7533,
+            "t_50": 16.2594,
+            "t_complete": 24.3491,
+            "complete_reached": true,
+            "w_b_initial": 0.0848,
+            "w_b_final": 0.9684
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.619,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.01,
+            "t_50": 0.0132,
+            "t_complete": 28.4328,
+            "complete_reached": true,
+            "w_b_initial": 0.5176,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3318,
+            "band_log10_err": 2.1805
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.25,
+            28.0
+          ]
+        }
+      ]
+    },
+    "tier2": {
+      "n": 8,
+      "phys_th": 8,
+      "phys_hb": 6,
+      "phys_ordered": 6,
+      "perc_th": 8,
+      "perc_hb": 8,
+      "perc_ordered": 8,
+      "sem_self_all3": 8,
+      "sem_fixed_all3": 8,
+      "rows": [
+        {
+          "id": "t2_01",
+          "title": "Modern Woody Amber EDP (Blotter 22C)",
+          "sequence": [
+            "d-Limonene",
+            "Linalool",
+            "Ambroxan"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.2187,
+            "t_50": 0.3075,
+            "t_complete": 0.4066,
+            "complete_reached": true,
+            "w_b_initial": 0.009,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 3.7781,
+            "t_50": 4.321,
+            "t_complete": 4.942,
+            "complete_reached": true,
+            "w_b_initial": 0.0171,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.012,
+            "t_50": 0.0798,
+            "t_complete": 0.3845,
+            "complete_reached": true,
+            "w_b_initial": 0.2656,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.0708,
+            "t_50": 2.5331,
+            "t_complete": 3.4272,
+            "complete_reached": true,
+            "w_b_initial": 0.3428,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_02",
+          "title": "Citrus Floral Vanilla EDP (Skin 32C)",
+          "sequence": [
+            "d-Limonene",
+            "Linalool",
+            "Vanillin"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.0298,
+            "t_50": 0.0436,
+            "t_complete": 0.06,
+            "complete_reached": true,
+            "w_b_initial": 0.0067,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 3.5081,
+            "t_50": 4.1626,
+            "t_complete": 4.9393,
+            "complete_reached": true,
+            "w_b_initial": 0.0002,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0066,
+            "t_50": 0.0162,
+            "t_complete": 0.0562,
+            "complete_reached": true,
+            "w_b_initial": 0.2406,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.0162,
+            "t_50": 1.53,
+            "t_complete": 2.0056,
+            "complete_reached": true,
+            "w_b_initial": 0.0,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_03",
+          "title": "Mata/Teixeira Ethanol/Limonene/Linalool/Geraniol",
+          "sequence": [
+            "d-Limonene",
+            "Linalool",
+            "Geraniol"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.2191,
+            "t_50": 0.2809,
+            "t_complete": 0.3446,
+            "complete_reached": true,
+            "w_b_initial": 0.0102,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 2.6989,
+            "t_50": 3.8178,
+            "t_complete": 4.8891,
+            "complete_reached": true,
+            "w_b_initial": 0.0862,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0063,
+            "t_50": 0.1566,
+            "t_complete": 0.3335,
+            "complete_reached": true,
+            "w_b_initial": 0.2701,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 1.9371,
+            "t_complete": 4.9927,
+            "complete_reached": true,
+            "w_b_initial": 0.3722,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_04",
+          "title": "Green Jasmine Musk in DPG (Blotter 22C)",
+          "sequence": [
+            "cis-3-Hexenol",
+            "Benzyl Acetate",
+            "Ethylene Brassylate"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 0.0359,
+            "t_complete": 10.8942,
+            "complete_reached": true,
+            "w_b_initial": 0.4713,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 15.5572,
+            "t_50": 18.7206,
+            "t_complete": 22.9199,
+            "complete_reached": true,
+            "w_b_initial": 0.0003,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 0.0456,
+            "t_complete": 7.0,
+            "complete_reached": false,
+            "w_b_initial": 0.4846,
+            "w_b_final": 0.5465
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 1.8289,
+            "t_50": 5.0726,
+            "t_complete": 7.5313,
+            "complete_reached": true,
+            "w_b_initial": 0.258,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_05",
+          "title": "Fresh Fougere Pyramid in EtOH (Blotter 22C)",
+          "sequence": [
+            "alpha-Pinene",
+            "Linalool",
+            "Coumarin"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.1031,
+            "t_50": 0.1301,
+            "t_complete": 0.1652,
+            "complete_reached": true,
+            "w_b_initial": 0.004,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 5.673,
+            "t_50": 6.4657,
+            "t_complete": 7.6332,
+            "complete_reached": true,
+            "w_b_initial": 0.0095,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0087,
+            "t_50": 0.0876,
+            "t_complete": 0.1754,
+            "complete_reached": true,
+            "w_b_initial": 0.2118,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 3.655,
+            "t_complete": 5.3696,
+            "complete_reached": true,
+            "w_b_initial": 0.3786,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_06",
+          "title": "Fruity Rose Cedar in TEC (Blotter 22C)",
+          "sequence": [
+            "Ethyl Butyrate",
+            "Geraniol",
+            "Cedrol"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.1333,
+            "t_50": 0.2527,
+            "t_complete": 0.3301,
+            "complete_reached": true,
+            "w_b_initial": 0.0011,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.0678,
+            "w_b_final": 0.1088
+          },
+          "phys_ordered": false,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0143,
+            "t_50": 0.2524,
+            "t_complete": 0.4907,
+            "complete_reached": true,
+            "w_b_initial": 0.1372,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.2376,
+            "t_50": 12.0519,
+            "t_complete": 48.0,
+            "complete_reached": false,
+            "w_b_initial": 0.3285,
+            "w_b_final": 0.6376
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_07",
+          "title": "Aldehydic Spicy Vanilla in IPM (Skin 32C)",
+          "sequence": [
+            "Octanal",
+            "Eugenol",
+            "Vanillin"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.4152,
+            "t_50": 0.5678,
+            "t_complete": 0.7334,
+            "complete_reached": true,
+            "w_b_initial": 0.0081,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.0043,
+            "w_b_final": 0.0851
+          },
+          "phys_ordered": false,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0368,
+            "t_50": 0.5077,
+            "t_complete": 1.3391,
+            "complete_reached": true,
+            "w_b_initial": 0.2822,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 2.5988,
+            "t_50": 21.8278,
+            "t_complete": 41.8636,
+            "complete_reached": true,
+            "w_b_initial": 0.1731,
+            "w_b_final": 0.763
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_08",
+          "title": "Herbal Rose Sandalwood in EtOH (Skin 32C)",
+          "sequence": [
+            "Eucalyptol",
+            "2-Phenylethanol",
+            "alpha-Santalol"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.0274,
+            "t_50": 0.037,
+            "t_complete": 0.0496,
+            "complete_reached": true,
+            "w_b_initial": 0.0025,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 5.0,
+            "t_50": 5.8571,
+            "t_complete": 6.861,
+            "complete_reached": true,
+            "w_b_initial": 0.0089,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0061,
+            "t_50": 0.019,
+            "t_complete": 0.0661,
+            "complete_reached": true,
+            "w_b_initial": 0.2467,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 2.1801,
+            "t_50": 4.0082,
+            "t_complete": 6.0186,
+            "complete_reached": true,
+            "w_b_initial": 0.1233,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        }
+      ]
+    },
+    "tier3": {
+      "n": 15,
+      "phys_pass": 15,
+      "perc_pass": 12,
+      "by_law": {
+        "ratio_monotonic": {
+          "n": 4,
+          "phys_pass": 4,
+          "perc_pass": 4
+        },
+        "temp_monotonic": {
+          "n": 4,
+          "phys_pass": 4,
+          "perc_pass": 3
+        },
+        "solvent_matrix": {
+          "n": 4,
+          "phys_pass": 4,
+          "perc_pass": 3
+        },
+        "fixative_trapping": {
+          "n": 3,
+          "phys_pass": 3,
+          "perc_pass": 2
+        }
+      },
+      "rows": [
+        {
+          "id": "t3_ratio_01",
+          "title": "Fixed-Base Ratio Law: d-Limonene [2/8/20%] + 5% Vanillin in EtOH",
+          "law_type": "ratio_monotonic",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "2%A",
+              "phys_t50": 0.2719,
+              "perc_t50": 0.0929,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "8%A",
+              "phys_t50": 0.3216,
+              "perc_t50": 0.1358,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "20%A",
+              "phys_t50": 0.452,
+              "perc_t50": 0.2536,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.2207,
+          "perc_pass": true,
+          "perc_log10_span": 0.4361
+        },
+        {
+          "id": "t3_ratio_02",
+          "title": "Fixed-Base Ratio Law: Ethyl Butyrate [2/8/20%] + 5% Coumarin in EtOH",
+          "law_type": "ratio_monotonic",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "2%A",
+              "phys_t50": 0.1304,
+              "perc_t50": 0.0987,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "8%A",
+              "phys_t50": 0.139,
+              "perc_t50": 0.1026,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "20%A",
+              "phys_t50": 0.1515,
+              "perc_t50": 0.1119,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.0651,
+          "perc_pass": true,
+          "perc_log10_span": 0.0545
+        },
+        {
+          "id": "t3_ratio_03",
+          "title": "Fixed-Base Ratio Law: cis-3-Hexenol [2/8/20%] + 5% Ethylene Brassylate in EtOH",
+          "law_type": "ratio_monotonic",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "2%A",
+              "phys_t50": 0.9395,
+              "perc_t50": 0.3953,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "8%A",
+              "phys_t50": 1.2043,
+              "perc_t50": 0.6033,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "20%A",
+              "phys_t50": 1.5881,
+              "perc_t50": 0.9273,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.228,
+          "perc_pass": true,
+          "perc_log10_span": 0.3703
+        },
+        {
+          "id": "t3_ratio_04",
+          "title": "Fixed-Base Ratio Law: Eucalyptol [2/8/20%] + 5% Cedrol in EtOH",
+          "law_type": "ratio_monotonic",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "2%A",
+              "phys_t50": 0.36,
+              "perc_t50": 0.2126,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "8%A",
+              "phys_t50": 0.4393,
+              "perc_t50": 0.2849,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "20%A",
+              "phys_t50": 0.563,
+              "perc_t50": 0.3848,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.1942,
+          "perc_pass": true,
+          "perc_log10_span": 0.2577
+        },
+        {
+          "id": "t3_temp_01",
+          "title": "Temp Law: d-Limonene (50%) -> Vanillin (50%)",
+          "law_type": "temp_monotonic",
+          "expected_relation": "strict_decreasing",
+          "runs": [
+            {
+              "label": "15C",
+              "phys_t50": 3.7144,
+              "perc_t50": null,
+              "phys_flipped": true,
+              "perc_flipped": false
+            },
+            {
+              "label": "22C",
+              "phys_t50": 2.0465,
+              "perc_t50": 0.7155,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "32C",
+              "phys_t50": 0.8797,
+              "perc_t50": 0.3199,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.6256,
+          "perc_pass": false,
+          "perc_log10_span": null
+        },
+        {
+          "id": "t3_temp_02",
+          "title": "Temp Law: Eucalyptol (50%) -> Patchoulol (50%)",
+          "law_type": "temp_monotonic",
+          "expected_relation": "strict_decreasing",
+          "runs": [
+            {
+              "label": "15C",
+              "phys_t50": 5.49,
+              "perc_t50": 2.7253,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "22C",
+              "phys_t50": 2.8688,
+              "perc_t50": 1.5682,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "32C",
+              "phys_t50": 1.1985,
+              "perc_t50": 0.7276,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.6609,
+          "perc_pass": true,
+          "perc_log10_span": 0.5735
+        },
+        {
+          "id": "t3_temp_03",
+          "title": "Temp Law: alpha-Pinene (50%) -> Ethyl Maltol (50%)",
+          "law_type": "temp_monotonic",
+          "expected_relation": "strict_decreasing",
+          "runs": [
+            {
+              "label": "15C",
+              "phys_t50": 5.0783,
+              "perc_t50": 1.5251,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "22C",
+              "phys_t50": 2.792,
+              "perc_t50": 0.8432,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "32C",
+              "phys_t50": 1.2407,
+              "perc_t50": 0.3799,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.6121,
+          "perc_pass": true,
+          "perc_log10_span": 0.6036
+        },
+        {
+          "id": "t3_temp_04",
+          "title": "Temp Law: EtOH/Limonene/Ambroxan",
+          "law_type": "temp_monotonic",
+          "expected_relation": "strict_decreasing",
+          "runs": [
+            {
+              "label": "15C",
+              "phys_t50": 2.407,
+              "perc_t50": 0.7827,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "22C",
+              "phys_t50": 1.3156,
+              "perc_t50": 0.4458,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "32C",
+              "phys_t50": 0.5831,
+              "perc_t50": 0.2027,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.6157,
+          "perc_pass": true,
+          "perc_log10_span": 0.5867
+        },
+        {
+          "id": "t3_solv_01",
+          "title": "Solvent Law: d-Limonene/Vanillin (EtOH vs TEC)",
+          "law_type": "solvent_matrix",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "80% Ethanol",
+              "phys_t50": 0.4392,
+              "perc_t50": 0.1525,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "70% Triethyl Citrate",
+              "phys_t50": 4.0009,
+              "perc_t50": null,
+              "phys_flipped": true,
+              "perc_flipped": false
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.9595,
+          "perc_pass": false,
+          "perc_log10_span": null
+        },
+        {
+          "id": "t3_solv_02",
+          "title": "Solvent Law: cis-3-Hexenol/Ethylene Brassylate (EtOH vs DPG)",
+          "law_type": "solvent_matrix",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "80% Ethanol",
+              "phys_t50": 1.5676,
+              "perc_t50": 0.7212,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "70% Dipropylene Glycol",
+              "phys_t50": 15.9957,
+              "perc_t50": 4.3197,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 1.0088,
+          "perc_pass": true,
+          "perc_log10_span": 0.7774
+        },
+        {
+          "id": "t3_solv_03",
+          "title": "Solvent Law: Ethyl Butyrate/Coumarin (EtOH vs IPM)",
+          "law_type": "solvent_matrix",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "80% Ethanol",
+              "phys_t50": 0.1927,
+              "perc_t50": 0.1391,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "70% Isopropyl Myristate",
+              "phys_t50": 0.8503,
+              "perc_t50": 0.5438,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.6447,
+          "perc_pass": true,
+          "perc_log10_span": 0.5921
+        },
+        {
+          "id": "t3_solv_04",
+          "title": "Solvent Law: alpha-Pinene/Cedrol (EtOH vs DPG)",
+          "law_type": "solvent_matrix",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "80% Ethanol",
+              "phys_t50": 0.2764,
+              "perc_t50": 0.1254,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "70% Dipropylene Glycol",
+              "phys_t50": 0.4052,
+              "perc_t50": 0.1641,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.1661,
+          "perc_pass": true,
+          "perc_log10_span": 0.1168
+        },
+        {
+          "id": "t3_fix_01",
+          "title": "Fixative Trapping: d-Limonene(10)/Vanillin(10) in TEC [0/30/60%]",
+          "law_type": "fixative_trapping",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "0%TC",
+              "phys_t50": 0.4392,
+              "perc_t50": 0.1525,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "30%TC",
+              "phys_t50": 1.8,
+              "perc_t50": 0.3613,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "60%TC",
+              "phys_t50": 3.0593,
+              "perc_t50": null,
+              "phys_flipped": true,
+              "perc_flipped": false
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.843,
+          "perc_pass": false,
+          "perc_log10_span": null
+        },
+        {
+          "id": "t3_fix_02",
+          "title": "Fixative Trapping: cis-3-Hexenol(10)/Ethylene Brassylate(10) in DPG [0/30/60%]",
+          "law_type": "fixative_trapping",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "0%DG",
+              "phys_t50": 1.5676,
+              "perc_t50": 0.7212,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "30%DG",
+              "phys_t50": 8.5113,
+              "perc_t50": 2.7259,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "60%DG",
+              "phys_t50": 13.3495,
+              "perc_t50": 3.7962,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.9302,
+          "perc_pass": true,
+          "perc_log10_span": 0.7213
+        },
+        {
+          "id": "t3_fix_03",
+          "title": "Fixative Trapping: Ethyl Butyrate(10)/Coumarin(10) in IPM [0/30/60%]",
+          "law_type": "fixative_trapping",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "0%IM",
+              "phys_t50": 0.1927,
+              "perc_t50": 0.1391,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "30%IM",
+              "phys_t50": 0.4592,
+              "perc_t50": 0.3041,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "60%IM",
+              "phys_t50": 0.73,
+              "perc_t50": 0.4664,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.5784,
+          "perc_pass": true,
+          "perc_log10_span": 0.5254
+        }
+      ]
+    },
+    "tier4": {
+      "n": 6,
+      "phys_pass": 5,
+      "perc_pass": 6,
+      "rows": [
+        {
+          "id": "t4_01",
+          "title": "Co-Dominant Rose Alcohols (Geraniol + Citronellol)",
+          "control_type": "co_dominant",
+          "max_eval_hours": 12.0,
+          "phys_pass": true,
+          "phys_wb_range": [
+            0.538,
+            0.604
+          ],
+          "phys_n_pts": 21,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.506,
+            0.533
+          ],
+          "perc_n_pts": 21
+        },
+        {
+          "id": "t4_02",
+          "title": "Co-Dominant Monoterpenes within 1h Lifespan",
+          "control_type": "co_dominant",
+          "max_eval_hours": 1.0,
+          "phys_pass": true,
+          "phys_wb_range": [
+            0.447,
+            0.533
+          ],
+          "phys_n_pts": 14,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.449,
+            0.484
+          ],
+          "perc_n_pts": 14
+        },
+        {
+          "id": "t4_03",
+          "title": "Co-Dominant Vanilla Phenols (Vanillin + Ethyl Vanillin)",
+          "control_type": "co_dominant",
+          "max_eval_hours": 24.0,
+          "phys_pass": false,
+          "phys_wb_range": [
+            0.143,
+            0.25
+          ],
+          "phys_n_pts": 23,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.0,
+            0.4
+          ],
+          "perc_n_pts": 23
+        },
+        {
+          "id": "t4_04",
+          "title": "Single-Dominant Base Ambergris (Ambroxan 98% / EB 2%)",
+          "control_type": "single_dominant",
+          "max_eval_hours": 24.0,
+          "phys_pass": true,
+          "phys_wb_range": [
+            0.0,
+            0.016
+          ],
+          "phys_n_pts": 23,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.0,
+            0.0
+          ],
+          "perc_n_pts": 23
+        },
+        {
+          "id": "t4_05",
+          "title": "Single-Dominant Coumarin Base (Coumarin 95% / Vanillin 5%)",
+          "control_type": "single_dominant",
+          "max_eval_hours": 24.0,
+          "phys_pass": true,
+          "phys_wb_range": [
+            0.004,
+            0.064
+          ],
+          "phys_n_pts": 23,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.0,
+            0.358
+          ],
+          "perc_n_pts": 23
+        },
+        {
+          "id": "t4_06",
+          "title": "DPG-Diluted Co-Dominant Vanillin + Ethyl Vanillin",
+          "control_type": "co_dominant",
+          "max_eval_hours": 24.0,
+          "phys_pass": true,
+          "phys_wb_range": [
+            0.2,
+            0.333
+          ],
+          "phys_n_pts": 23,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.0,
+            0.402
+          ],
+          "perc_n_pts": 4
+        }
+      ]
+    },
+    "divergences": [
+      {
+        "tier": "Tier 1",
+        "id": "t1_03",
+        "title": "alpha-Pinene (60%) -> Ethyl Maltol (40%)",
+        "phys_status": "ov=N, t50=2.3302",
+        "perc_status": "ov=Y, t50=0.769",
+        "comp_oav_odt": "alpha-Pinene(maxOAV=8.8e+03, ODT=-4.27/emp=-4.10); Ethyl Maltol(maxOAV=63, ODT=-5.54/emp=-6.15)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_04",
+        "title": "Hexyl Acetate (55%) -> Indole (45%)",
+        "phys_status": "ov=N, t50=4.031",
+        "perc_status": "ov=Y, t50=1.8206",
+        "comp_oav_odt": "Hexyl Acetate(maxOAV=6.1e+03, ODT=-4.70/emp=-4.70); Indole(maxOAV=4.1e+02, ODT=-5.56/emp=-6.30)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_07",
+        "title": "cis-3-Hexenol (45%) -> Ethylene Brassylate (55%)",
+        "phys_status": "ov=N, t50=7.7906",
+        "perc_status": "ov=Y, t50=2.9073",
+        "comp_oav_odt": "cis-3-Hexenol(maxOAV=8.3e+03, ODT=-4.97/emp=-4.60); Ethylene Brassylate(maxOAV=37, ODT=-5.69/emp=-6.10)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_08",
+        "title": "Octanal (40%) -> alpha-Santalol (60%)",
+        "phys_status": "ov=N, t50=8.8077",
+        "perc_status": "ov=Y, t50=5.4997",
+        "comp_oav_odt": "Octanal(maxOAV=1.6e+05, ODT=-6.04/emp=-6.20); alpha-Santalol(maxOAV=77, ODT=-5.28/emp=-5.40)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_09",
+        "title": "d-Limonene (50%) -> Galaxolide (50%)",
+        "phys_status": "ov=N, t50=5.0433",
+        "perc_status": "ov=Y, t50=1.7149",
+        "comp_oav_odt": "d-Limonene(maxOAV=1.6e+03, ODT=-4.00/emp=-4.20); Galaxolide(maxOAV=21, ODT=-5.30/emp=-5.65)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_11",
+        "title": "Mata/Teixeira Ethanol/Linalool/Vanillin Heart->Base",
+        "phys_status": "ov=N, t50=12.8931",
+        "perc_status": "ov=Y, t50=4.5993",
+        "comp_oav_odt": "Linalool(maxOAV=2.2e+02, ODT=-4.62/emp=-5.20); Vanillin(maxOAV=3.5, ODT=-5.61/emp=-6.20)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_12",
+        "title": "Ethanol/Linalyl Acetate/Ambroxan on Skin (32C)",
+        "phys_status": "ov=N, t50=29.0612",
+        "perc_status": "ov=Y, t50=8.897",
+        "comp_oav_odt": "Linalyl Acetate(maxOAV=8e+02, ODT=-4.92/emp=-4.85); Ambroxan(maxOAV=38, ODT=-5.35/emp=-6.30)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_16",
+        "title": "Benzaldehyde (55%) -> Piperonal (45%)",
+        "phys_status": "ov=N, t50=8.5223",
+        "perc_status": "ov=Y, t50=4.6934",
+        "comp_oav_odt": "Benzaldehyde(maxOAV=1.4e+04, ODT=-5.45/emp=-4.70); Piperonal(maxOAV=4.4e+02, ODT=-5.60/emp=-5.60)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_17",
+        "title": "Nonanal (50%) -> Cashmeran (50%)",
+        "phys_status": "ov=N, t50=8.2945",
+        "perc_status": "ov=Y, t50=7.0567",
+        "comp_oav_odt": "Nonanal(maxOAV=6.9e+04, ODT=-6.12/emp=-6.12); Cashmeran(maxOAV=5.6e+02, ODT=-5.50/emp=-5.50)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_18",
+        "title": "L-Menthol (50%) -> Cedrol (50%)",
+        "phys_status": "ov=N, t50=None",
+        "perc_status": "ov=Y, t50=26.9921",
+        "comp_oav_odt": "L-Menthol(maxOAV=1.2e+03, ODT=-5.11/emp=-4.42); Cedrol(maxOAV=94, ODT=-5.26/emp=-4.60)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_19",
+        "title": "Decanal (50%) -> Muscone (50%)",
+        "phys_status": "ov=N, t50=None",
+        "perc_status": "ov=Y, t50=19.2761",
+        "comp_oav_odt": "Decanal(maxOAV=3.6e+04, ODT=-6.11/emp=-6.11); Muscone(maxOAV=26, ODT=-5.58/emp=-6.20)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_20",
+        "title": "Benzyl Acetate (55%) -> Benzyl Salicylate (45%)",
+        "phys_status": "ov=N, t50=48.0",
+        "perc_status": "ov=N, t50=None",
+        "comp_oav_odt": "Benzyl Acetate(maxOAV=2.8e+03, ODT=-4.96/emp=-4.60); Benzyl Salicylate(maxOAV=6.7, ODT=-5.17/emp=-5.20)"
+      },
+      {
+        "tier": "Tier 2",
+        "id": "t2_06",
+        "title": "Fruity Rose Cedar in TEC (Blotter 22C)",
+        "phys_status": "ord=N (TH=0.2527, HB=None)",
+        "perc_status": "ord=Y (TH=0.2524, HB=12.0519)",
+        "comp_oav_odt": "Ethyl Butyrate(maxOAV=9.6e+04, ODT=-5.47/emp=-5.00); Geraniol(maxOAV=5.1e+02, ODT=-4.87/emp=-5.40); Cedrol(maxOAV=47, ODT=-5.26/emp=-4.60)"
+      },
+      {
+        "tier": "Tier 2",
+        "id": "t2_07",
+        "title": "Aldehydic Spicy Vanilla in IPM (Skin 32C)",
+        "phys_status": "ord=N (TH=0.5678, HB=None)",
+        "perc_status": "ord=Y (TH=0.5077, HB=21.8278)",
+        "comp_oav_odt": "Octanal(maxOAV=6.5e+04, ODT=-6.04/emp=-6.20); Eugenol(maxOAV=1.8e+03, ODT=-5.61/emp=-5.50); Vanillin(maxOAV=17, ODT=-5.61/emp=-6.20)"
+      },
+      {
+        "tier": "Tier 3",
+        "id": "t3_temp_01",
+        "title": "Temp Law: d-Limonene (50%) -> Vanillin (50%)",
+        "phys_status": "PASS (15C:3.7144, 22C:2.0465, 32C:0.8797)",
+        "perc_status": "FAIL (15C:None, 22C:0.7155, 32C:0.3199)",
+        "comp_oav_odt": "d-Limonene(maxOAV=3.4e+03, ODT=-4.00/emp=-4.20); Vanillin(maxOAV=83, ODT=-5.61/emp=-6.20)"
+      },
+      {
+        "tier": "Tier 3",
+        "id": "t3_solv_01",
+        "title": "Solvent Law: d-Limonene/Vanillin (EtOH vs TEC)",
+        "phys_status": "PASS (80% Ethanol:0.4392, 70% Triethyl Citrate:4.0009)",
+        "perc_status": "FAIL (80% Ethanol:0.1525, 70% Triethyl Citrate:None)",
+        "comp_oav_odt": "d-Limonene(maxOAV=1.5e+03, ODT=-4.00/emp=-4.20); Vanillin(maxOAV=23, ODT=-5.61/emp=-6.20)"
+      },
+      {
+        "tier": "Tier 3",
+        "id": "t3_fix_01",
+        "title": "Fixative Trapping: d-Limonene(10)/Vanillin(10) in TEC [0/30/60%]",
+        "phys_status": "PASS (0%TC:0.4392, 30%TC:1.8, 60%TC:3.0593)",
+        "perc_status": "FAIL (0%TC:0.1525, 30%TC:0.3613, 60%TC:None)",
+        "comp_oav_odt": "d-Limonene(maxOAV=1.4e+03, ODT=-4.00/emp=-4.20); Vanillin(maxOAV=21, ODT=-5.61/emp=-6.20)"
+      }
+    ]
+  },
+  "production": {
+    "mode": "Production Mode",
+    "tier1": {
+      "phys": {
+        "n": 25,
+        "flips": 23,
+        "flip_rate": 0.92,
+        "overlaps": 15,
+        "overlap_rate": 0.6,
+        "midpoints": 9,
+        "midpoint_rate": 0.36,
+        "mean_log10_iou": 0.109876,
+        "median_band_log10_err": 0.0406,
+        "spearman_tgsc_a": 0.8339,
+        "spearman_p_val": 7.677840832716669e-07
+      },
+      "perc": {
+        "n": 25,
+        "flips": 24,
+        "flip_rate": 0.96,
+        "overlaps": 24,
+        "overlap_rate": 0.96,
+        "midpoints": 16,
+        "midpoint_rate": 0.64,
+        "mean_log10_iou": 0.43979200000000007,
+        "median_band_log10_err": 0.0,
+        "spearman_tgsc_a": 0.2098,
+        "spearman_p_val": 0.3252599550208335
+      },
+      "high_contrast": {
+        "phys": {
+          "n": 20,
+          "flips": 18,
+          "flip_rate": 0.9,
+          "overlaps": 10,
+          "overlap_rate": 0.5,
+          "midpoints": 6,
+          "midpoint_rate": 0.3,
+          "mean_log10_iou": 0.04571,
+          "median_band_log10_err": 0.04885,
+          "spearman_tgsc_a": 0.7724,
+          "spearman_p_val": 0.00017234079508303293
+        },
+        "perc": {
+          "n": 20,
+          "flips": 19,
+          "flip_rate": 0.95,
+          "overlaps": 19,
+          "overlap_rate": 0.95,
+          "midpoints": 14,
+          "midpoint_rate": 0.7,
+          "mean_log10_iou": 0.43123500000000003,
+          "median_band_log10_err": 0.0,
+          "spearman_tgsc_a": 0.8142,
+          "spearman_p_val": 2.2096976776943918e-05
+        }
+      },
+      "subtle_adjacent": {
+        "phys": {
+          "n": 5,
+          "flips": 5,
+          "flip_rate": 1.0,
+          "overlaps": 5,
+          "overlap_rate": 1.0,
+          "midpoints": 3,
+          "midpoint_rate": 0.6,
+          "mean_log10_iou": 0.36654,
+          "median_band_log10_err": 0.0,
+          "spearman_tgsc_a": 0.6325,
+          "spearman_p_val": 0.25221549635550466
+        },
+        "perc": {
+          "n": 5,
+          "flips": 5,
+          "flip_rate": 1.0,
+          "overlaps": 5,
+          "overlap_rate": 1.0,
+          "midpoints": 2,
+          "midpoint_rate": 0.4,
+          "mean_log10_iou": 0.47402,
+          "median_band_log10_err": 1.4685,
+          "spearman_tgsc_a": -0.9487,
+          "spearman_p_val": 0.013846832988859102
+        }
+      },
+      "sem_self_hits": 23,
+      "sem_self_acc": 0.92,
+      "sem_fixed_hits": 23,
+      "sem_fixed_acc": 0.92,
+      "rows": [
+        {
+          "id": "t1_01",
+          "subtype": "high_contrast",
+          "title": "Ethyl Butyrate (50%) -> Coumarin (50%)",
+          "mol_a": "Ethyl Butyrate",
+          "mol_b": "Coumarin",
+          "tgsc_a_h": 2.0,
+          "ref_band": [
+            0.05,
+            0.8
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.7416,
+            "t_50": 0.8784,
+            "t_complete": 1.0616,
+            "complete_reached": true,
+            "w_b_initial": 0.0,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.0248,
+            "band_log10_err": 0.0406
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.2979,
+            "t_50": 0.4314,
+            "t_complete": 0.5549,
+            "complete_reached": true,
+            "w_b_initial": 0.0322,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.2243,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.05,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_02",
+          "subtype": "high_contrast",
+          "title": "Isoamyl Acetate (60%) -> Guaiacol (40%)",
+          "mol_a": "Isoamyl Acetate",
+          "mol_b": "Guaiacol",
+          "tgsc_a_h": 4.0,
+          "ref_band": [
+            0.1,
+            1.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.555,
+            "t_50": 0.654,
+            "t_complete": 0.7894,
+            "complete_reached": true,
+            "w_b_initial": 0.0113,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1301,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0668,
+            "t_50": 0.3718,
+            "t_complete": 0.6008,
+            "complete_reached": true,
+            "w_b_initial": 0.274,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.5763,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.05,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_03",
+          "subtype": "high_contrast",
+          "title": "alpha-Pinene (60%) -> Ethyl Maltol (40%)",
+          "mol_a": "alpha-Pinene",
+          "mol_b": "Ethyl Maltol",
+          "tgsc_a_h": 4.0,
+          "ref_band": [
+            0.15,
+            1.8
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 1.5773,
+            "t_50": 1.8925,
+            "t_complete": 2.2462,
+            "complete_reached": true,
+            "w_b_initial": 0.0001,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.0488,
+            "band_log10_err": 0.0218
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0622,
+            "t_50": 0.5217,
+            "t_complete": 0.9519,
+            "complete_reached": true,
+            "w_b_initial": 0.2737,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.5491,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.05,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_04",
+          "subtype": "high_contrast",
+          "title": "Hexyl Acetate (55%) -> Indole (45%)",
+          "mol_a": "Hexyl Acetate",
+          "mol_b": "Indole",
+          "tgsc_a_h": 4.5,
+          "ref_band": [
+            0.2,
+            2.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 3.4413,
+            "t_50": 4.031,
+            "t_complete": 4.6847,
+            "complete_reached": true,
+            "w_b_initial": 0.0042,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.2075
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 0.8303,
+            "t_complete": 3.7746,
+            "complete_reached": true,
+            "w_b_initial": 0.3545,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3811,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_05",
+          "subtype": "high_contrast",
+          "title": "d-Limonene (60%) -> Vanillin (40%)",
+          "mol_a": "d-Limonene",
+          "mol_b": "Vanillin",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.3,
+            3.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 1.4433,
+            "t_50": 1.6375,
+            "t_complete": 1.9093,
+            "complete_reached": true,
+            "w_b_initial": 0.0001,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1215,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.4084,
+            "t_50": 0.7034,
+            "t_complete": 0.8097,
+            "complete_reached": true,
+            "w_b_initial": 0.2439,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.2972,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_06",
+          "subtype": "high_contrast",
+          "title": "Eucalyptol (55%) -> Patchoulol (45%)",
+          "mol_a": "Eucalyptol",
+          "mol_b": "Patchoulol",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.3,
+            3.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 2.1626,
+            "t_50": 2.6226,
+            "t_complete": 3.1275,
+            "complete_reached": true,
+            "w_b_initial": 0.0003,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1396,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 1.0154,
+            "t_50": 1.613,
+            "t_complete": 2.3543,
+            "complete_reached": true,
+            "w_b_initial": 0.0465,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3652,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_07",
+          "subtype": "high_contrast",
+          "title": "cis-3-Hexenol (45%) -> Ethylene Brassylate (55%)",
+          "mol_a": "cis-3-Hexenol",
+          "mol_b": "Ethylene Brassylate",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.3,
+            3.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 6.1365,
+            "t_50": 7.7906,
+            "t_complete": 10.3422,
+            "complete_reached": true,
+            "w_b_initial": 0.0001,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.3475
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.6421,
+            "t_50": 2.3553,
+            "t_complete": 2.8343,
+            "complete_reached": true,
+            "w_b_initial": 0.1365,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.6044,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            10.0
+          ]
+        },
+        {
+          "id": "t1_08",
+          "subtype": "high_contrast",
+          "title": "Octanal (40%) -> alpha-Santalol (60%)",
+          "mol_a": "Octanal",
+          "mol_b": "alpha-Santalol",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.5,
+            5.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 7.3942,
+            "t_50": 8.8077,
+            "t_complete": 10.7323,
+            "complete_reached": true,
+            "w_b_initial": 0.0007,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.2459
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 2.9339,
+            "t_50": 5.5849,
+            "t_complete": 8.9025,
+            "complete_reached": true,
+            "w_b_initial": 0.0329,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1851,
+            "band_log10_err": 0.048
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            10.0
+          ]
+        },
+        {
+          "id": "t1_09",
+          "subtype": "high_contrast",
+          "title": "d-Limonene (50%) -> Galaxolide (50%)",
+          "mol_a": "d-Limonene",
+          "mol_b": "Galaxolide",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.3,
+            3.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 4.1531,
+            "t_50": 5.0433,
+            "t_complete": 6.0745,
+            "complete_reached": true,
+            "w_b_initial": 0.0001,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.1586
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.4735,
+            "t_50": 1.6354,
+            "t_complete": 2.726,
+            "complete_reached": true,
+            "w_b_initial": 0.1382,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.7125,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            10.0
+          ]
+        },
+        {
+          "id": "t1_10",
+          "subtype": "high_contrast",
+          "title": "Mata/Teixeira Ethanol/Limonene/Geraniol Archetype",
+          "mol_a": "d-Limonene",
+          "mol_b": "Geraniol",
+          "tgsc_a_h": 8.0,
+          "ref_band": [
+            0.05,
+            0.8
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.3302,
+            "t_50": 0.3975,
+            "t_complete": 0.4673,
+            "complete_reached": true,
+            "w_b_initial": 0.0016,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1253,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0545,
+            "t_50": 0.2249,
+            "t_complete": 0.3324,
+            "complete_reached": true,
+            "w_b_initial": 0.2264,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.6521,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.03,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_11",
+          "subtype": "high_contrast",
+          "title": "Mata/Teixeira Ethanol/Linalool/Vanillin Heart->Base",
+          "mol_a": "Linalool",
+          "mol_b": "Vanillin",
+          "tgsc_a_h": 18.0,
+          "ref_band": [
+            0.8,
+            10.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 9.579,
+            "t_50": 11.4046,
+            "t_complete": 13.353,
+            "complete_reached": true,
+            "w_b_initial": 0.0006,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.0153,
+            "band_log10_err": 0.0571
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.3541,
+            "t_50": 3.8873,
+            "t_complete": 7.0834,
+            "complete_reached": true,
+            "w_b_initial": 0.1633,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.6528,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_12",
+          "subtype": "high_contrast",
+          "title": "Ethanol/Linalyl Acetate/Ambroxan on Skin (32C)",
+          "mol_a": "Linalyl Acetate",
+          "mol_b": "Ambroxan",
+          "tgsc_a_h": 12.0,
+          "ref_band": [
+            1.0,
+            10.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 23.498,
+            "t_50": 29.0612,
+            "t_complete": 34.9155,
+            "complete_reached": true,
+            "w_b_initial": 0.005,
+            "w_b_final": 0.8571
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.4633
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0152,
+            "t_50": 3.822,
+            "t_complete": 14.1031,
+            "complete_reached": true,
+            "w_b_initial": 0.4698,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.337,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_13",
+          "subtype": "high_contrast",
+          "title": "Ethyl Acetate (50%) -> Muscone (50%)",
+          "mol_a": "Ethyl Acetate",
+          "mol_b": "Muscone",
+          "tgsc_a_h": 1.5,
+          "ref_band": [
+            0.02,
+            0.4
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.1867,
+            "t_50": 0.2308,
+            "t_complete": 0.286,
+            "complete_reached": true,
+            "w_b_initial": 0.0,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1424,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0352,
+            "t_50": 0.0495,
+            "t_complete": 0.0601,
+            "complete_reached": true,
+            "w_b_initial": 0.0249,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1786,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.02,
+            3.5
+          ]
+        },
+        {
+          "id": "t1_14",
+          "subtype": "high_contrast",
+          "title": "Hexanal (55%) -> gamma-Undecalactone (45%)",
+          "mol_a": "Hexanal",
+          "mol_b": "gamma-Undecalactone",
+          "tgsc_a_h": 3.0,
+          "ref_band": [
+            0.05,
+            0.8
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.7233,
+            "t_50": 0.8534,
+            "t_complete": 1.011,
+            "complete_reached": true,
+            "w_b_initial": 0.0,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.0335,
+            "band_log10_err": 0.0281
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.3396,
+            "t_50": 0.7025,
+            "t_complete": 1.0513,
+            "complete_reached": true,
+            "w_b_initial": 0.0133,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.2813,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.03,
+            5.0
+          ]
+        },
+        {
+          "id": "t1_15",
+          "subtype": "high_contrast",
+          "title": "Myrcene (50%) -> Cinnamaldehyde (50%)",
+          "mol_a": "Myrcene",
+          "mol_b": "Cinnamaldehyde",
+          "tgsc_a_h": 5.0,
+          "ref_band": [
+            0.2,
+            2.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 1.1539,
+            "t_50": 1.3813,
+            "t_complete": 1.6142,
+            "complete_reached": true,
+            "w_b_initial": 0.008,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.1329,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.1097,
+            "t_50": 0.7738,
+            "t_complete": 1.7138,
+            "complete_reached": true,
+            "w_b_initial": 0.2677,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.6871,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.05,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_16",
+          "subtype": "high_contrast",
+          "title": "Benzaldehyde (55%) -> Piperonal (45%)",
+          "mol_a": "Benzaldehyde",
+          "mol_b": "Piperonal",
+          "tgsc_a_h": 6.0,
+          "ref_band": [
+            0.2,
+            2.5
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 7.3341,
+            "t_50": 8.5223,
+            "t_complete": 9.9029,
+            "complete_reached": true,
+            "w_b_initial": 0.0096,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.5326
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.334,
+            "t_50": 3.1037,
+            "t_complete": 7.1468,
+            "complete_reached": true,
+            "w_b_initial": 0.2163,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.5629,
+            "band_log10_err": 0.0939
+          },
+          "sem_self_both": false,
+          "sem_fixed_a": false,
+          "sem_fixed_b": true,
+          "sem_fixed_both": false,
+          "fixed_anchors": [
+            0.05,
+            7.0
+          ]
+        },
+        {
+          "id": "t1_17",
+          "subtype": "high_contrast",
+          "title": "Nonanal (50%) -> Cashmeran (50%)",
+          "mol_a": "Nonanal",
+          "mol_b": "Cashmeran",
+          "tgsc_a_h": 12.0,
+          "ref_band": [
+            0.5,
+            6.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 7.0186,
+            "t_50": 8.2945,
+            "t_complete": 9.8024,
+            "complete_reached": true,
+            "w_b_initial": 0.0274,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.1406
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 1.1482,
+            "t_50": 7.0567,
+            "t_complete": 14.8915,
+            "complete_reached": true,
+            "w_b_initial": 0.1053,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4872,
+            "band_log10_err": 0.0705
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_18",
+          "subtype": "high_contrast",
+          "title": "L-Menthol (50%) -> Cedrol (50%)",
+          "mol_a": "L-Menthol",
+          "mol_b": "Cedrol",
+          "tgsc_a_h": 14.0,
+          "ref_band": [
+            0.5,
+            8.0
+          ],
+          "phys_phase": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.0202,
+            "w_b_final": 0.0472
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": null
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.398,
+            "t_50": 21.031,
+            "t_complete": 47.1671,
+            "complete_reached": true,
+            "w_b_initial": 0.1754,
+            "w_b_final": 0.7053
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.5806,
+            "band_log10_err": 0.4198
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_19",
+          "subtype": "high_contrast",
+          "title": "Decanal (50%) -> Muscone (50%)",
+          "mol_a": "Decanal",
+          "mol_b": "Muscone",
+          "tgsc_a_h": 16.0,
+          "ref_band": [
+            1.0,
+            12.0
+          ],
+          "phys_phase": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.0006,
+            "w_b_final": 0.1429
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": null
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 4.1904,
+            "t_50": 15.1679,
+            "t_complete": 29.8287,
+            "complete_reached": true,
+            "w_b_initial": 0.0693,
+            "w_b_final": 0.8714
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3099,
+            "band_log10_err": 0.1017
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            20.0
+          ]
+        },
+        {
+          "id": "t1_20",
+          "subtype": "high_contrast",
+          "title": "Benzyl Acetate (55%) -> Benzyl Salicylate (45%)",
+          "mol_a": "Benzyl Acetate",
+          "mol_b": "Benzyl Salicylate",
+          "tgsc_a_h": 24.0,
+          "ref_band": [
+            1.0,
+            15.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 39.6231,
+            "t_50": 48.0,
+            "t_complete": 48.0,
+            "complete_reached": false,
+            "w_b_initial": 0.0001,
+            "w_b_final": 0.5
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": 0.5051
+          },
+          "perc_phase": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.0641,
+            "w_b_final": 0.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": false,
+            "log10_iou": 0.0,
+            "band_log10_err": null
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": false,
+          "sem_fixed_both": false,
+          "fixed_anchors": [
+            0.1,
+            20.0
+          ]
+        },
+        {
+          "id": "t1_21",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/Linalool/Geraniol Subtle Floral Shift",
+          "mol_a": "Linalool",
+          "mol_b": "Geraniol",
+          "tgsc_a_h": 18.0,
+          "ref_band": [
+            0.8,
+            12.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 5.0027,
+            "t_50": 7.4469,
+            "t_complete": 9.6867,
+            "complete_reached": true,
+            "w_b_initial": 0.1167,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.244,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.0912,
+            "t_50": 3.2057,
+            "t_complete": 10.374,
+            "complete_reached": true,
+            "w_b_initial": 0.4124,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.5251,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_22",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/Citral/Eugenol Citrus->Spicy Shift",
+          "mol_a": "Citral",
+          "mol_b": "Eugenol",
+          "tgsc_a_h": 24.0,
+          "ref_band": [
+            1.0,
+            15.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.0546,
+            "t_50": 17.0875,
+            "t_complete": 26.4701,
+            "complete_reached": true,
+            "w_b_initial": 0.4498,
+            "w_b_final": 0.9612
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4379,
+            "band_log10_err": 0.0566
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.02,
+            "t_50": 0.0253,
+            "t_complete": 29.9408,
+            "complete_reached": true,
+            "w_b_initial": 0.6963,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3704,
+            "band_log10_err": 1.5969
+          },
+          "sem_self_both": false,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            20.0
+          ]
+        },
+        {
+          "id": "t1_23",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/2-Phenylethanol/Beta-Ionone Rose->Violet",
+          "mol_a": "2-Phenylethanol",
+          "mol_b": "Beta-Ionone",
+          "tgsc_a_h": 24.0,
+          "ref_band": [
+            1.0,
+            18.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 0.0295,
+            "t_50": 24.248,
+            "t_complete": 37.8864,
+            "complete_reached": true,
+            "w_b_initial": 0.6168,
+            "w_b_final": 0.8549
+          },
+          "phys_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.4038,
+            "band_log10_err": 0.1294
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.01,
+            "t_50": 0.034,
+            "t_complete": 39.6584,
+            "complete_reached": true,
+            "w_b_initial": 0.5925,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3488,
+            "band_log10_err": 1.4685
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            20.0
+          ]
+        },
+        {
+          "id": "t1_24",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/Linalool/gamma-Undecalactone Floral->Peach",
+          "mol_a": "Linalool",
+          "mol_b": "gamma-Undecalactone",
+          "tgsc_a_h": 18.0,
+          "ref_band": [
+            0.8,
+            12.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 8.484,
+            "t_50": 10.1796,
+            "t_complete": 12.0215,
+            "complete_reached": true,
+            "w_b_initial": 0.0235,
+            "w_b_final": 1.0
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.128,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.4799,
+            "t_50": 5.8774,
+            "t_complete": 10.3077,
+            "complete_reached": true,
+            "w_b_initial": 0.2543,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.794,
+            "band_log10_err": 0.0
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.1,
+            14.0
+          ]
+        },
+        {
+          "id": "t1_25",
+          "subtype": "subtle_adjacent",
+          "title": "Ethanol/Beta-Caryophyllene/Cashmeran Woody Drydown",
+          "mol_a": "Beta-Caryophyllene",
+          "mol_b": "Cashmeran",
+          "tgsc_a_h": 48.0,
+          "ref_band": [
+            2.0,
+            28.0
+          ],
+          "phys_phase": {
+            "flipped": true,
+            "t_onset": 4.7533,
+            "t_50": 16.2594,
+            "t_complete": 24.3491,
+            "complete_reached": true,
+            "w_b_initial": 0.0848,
+            "w_b_final": 0.9684
+          },
+          "phys_score": {
+            "midpoint_in_band": true,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.619,
+            "band_log10_err": 0.0
+          },
+          "perc_phase": {
+            "flipped": true,
+            "t_onset": 0.01,
+            "t_50": 0.0137,
+            "t_complete": 28.4328,
+            "complete_reached": true,
+            "w_b_initial": 0.5172,
+            "w_b_final": 1.0
+          },
+          "perc_score": {
+            "midpoint_in_band": false,
+            "phase_overlaps_band": true,
+            "log10_iou": 0.3318,
+            "band_log10_err": 2.1643
+          },
+          "sem_self_both": true,
+          "sem_fixed_a": true,
+          "sem_fixed_b": true,
+          "sem_fixed_both": true,
+          "fixed_anchors": [
+            0.25,
+            28.0
+          ]
+        }
+      ]
+    },
+    "tier2": {
+      "n": 8,
+      "phys_th": 8,
+      "phys_hb": 6,
+      "phys_ordered": 6,
+      "perc_th": 8,
+      "perc_hb": 8,
+      "perc_ordered": 8,
+      "sem_self_all3": 8,
+      "sem_fixed_all3": 8,
+      "rows": [
+        {
+          "id": "t2_01",
+          "title": "Modern Woody Amber EDP (Blotter 22C)",
+          "sequence": [
+            "d-Limonene",
+            "Linalool",
+            "Ambroxan"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.2187,
+            "t_50": 0.3075,
+            "t_complete": 0.4066,
+            "complete_reached": true,
+            "w_b_initial": 0.009,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 3.7781,
+            "t_50": 4.321,
+            "t_complete": 4.942,
+            "complete_reached": true,
+            "w_b_initial": 0.0171,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0144,
+            "t_50": 0.125,
+            "t_complete": 0.3104,
+            "complete_reached": true,
+            "w_b_initial": 0.2785,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.4697,
+            "t_50": 2.2632,
+            "t_complete": 3.3751,
+            "complete_reached": true,
+            "w_b_initial": 0.3876,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_02",
+          "title": "Citrus Floral Vanilla EDP (Skin 32C)",
+          "sequence": [
+            "d-Limonene",
+            "Linalool",
+            "Vanillin"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.0298,
+            "t_50": 0.0436,
+            "t_complete": 0.06,
+            "complete_reached": true,
+            "w_b_initial": 0.0067,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 2.927,
+            "t_50": 3.5678,
+            "t_complete": 4.3223,
+            "complete_reached": true,
+            "w_b_initial": 0.0005,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0108,
+            "t_50": 0.0184,
+            "t_complete": 0.0437,
+            "complete_reached": true,
+            "w_b_initial": 0.2566,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.3653,
+            "t_50": 1.3219,
+            "t_complete": 2.3453,
+            "complete_reached": true,
+            "w_b_initial": 0.1464,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_03",
+          "title": "Mata/Teixeira Ethanol/Limonene/Linalool/Geraniol",
+          "sequence": [
+            "d-Limonene",
+            "Linalool",
+            "Geraniol"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.2191,
+            "t_50": 0.2809,
+            "t_complete": 0.3446,
+            "complete_reached": true,
+            "w_b_initial": 0.0102,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 2.6989,
+            "t_50": 3.8178,
+            "t_complete": 4.8891,
+            "complete_reached": true,
+            "w_b_initial": 0.0862,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0104,
+            "t_50": 0.1661,
+            "t_complete": 0.2835,
+            "complete_reached": true,
+            "w_b_initial": 0.2878,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 2.0458,
+            "t_complete": 5.2459,
+            "complete_reached": true,
+            "w_b_initial": 0.3739,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_04",
+          "title": "Green Jasmine Musk in DPG (Blotter 22C)",
+          "sequence": [
+            "cis-3-Hexenol",
+            "Benzyl Acetate",
+            "Ethylene Brassylate"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 0.0359,
+            "t_complete": 10.8942,
+            "complete_reached": true,
+            "w_b_initial": 0.4713,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 15.5572,
+            "t_50": 18.7206,
+            "t_complete": 22.9199,
+            "complete_reached": true,
+            "w_b_initial": 0.0003,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.005,
+            "t_50": 0.0398,
+            "t_complete": 5.6534,
+            "complete_reached": true,
+            "w_b_initial": 0.4831,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.6104,
+            "t_50": 3.5404,
+            "t_complete": 6.7586,
+            "complete_reached": true,
+            "w_b_initial": 0.1715,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_05",
+          "title": "Fresh Fougere Pyramid in EtOH (Blotter 22C)",
+          "sequence": [
+            "alpha-Pinene",
+            "Linalool",
+            "Coumarin"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.1031,
+            "t_50": 0.1301,
+            "t_complete": 0.1652,
+            "complete_reached": true,
+            "w_b_initial": 0.004,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 5.673,
+            "t_50": 6.4657,
+            "t_complete": 7.6332,
+            "complete_reached": true,
+            "w_b_initial": 0.0095,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0086,
+            "t_50": 0.0702,
+            "t_complete": 0.1243,
+            "complete_reached": true,
+            "w_b_initial": 0.252,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.4662,
+            "t_50": 3.839,
+            "t_complete": 5.4825,
+            "complete_reached": true,
+            "w_b_initial": 0.2836,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_06",
+          "title": "Fruity Rose Cedar in TEC (Blotter 22C)",
+          "sequence": [
+            "Ethyl Butyrate",
+            "Geraniol",
+            "Cedrol"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.1333,
+            "t_50": 0.2527,
+            "t_complete": 0.3301,
+            "complete_reached": true,
+            "w_b_initial": 0.0011,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.0678,
+            "w_b_final": 0.1088
+          },
+          "phys_ordered": false,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0143,
+            "t_50": 0.0733,
+            "t_complete": 0.3285,
+            "complete_reached": true,
+            "w_b_initial": 0.1101,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 4.4576,
+            "t_50": 22.4039,
+            "t_complete": 48.0,
+            "complete_reached": false,
+            "w_b_initial": 0.1427,
+            "w_b_final": 0.6493
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_07",
+          "title": "Aldehydic Spicy Vanilla in IPM (Skin 32C)",
+          "sequence": [
+            "Octanal",
+            "Eugenol",
+            "Vanillin"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.4152,
+            "t_50": 0.5677,
+            "t_complete": 0.7334,
+            "complete_reached": true,
+            "w_b_initial": 0.0081,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": false,
+            "t_onset": null,
+            "t_50": null,
+            "t_complete": null,
+            "complete_reached": false,
+            "w_b_initial": 0.0093,
+            "w_b_final": 0.1569
+          },
+          "phys_ordered": false,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0703,
+            "t_50": 0.6197,
+            "t_complete": 1.4157,
+            "complete_reached": true,
+            "w_b_initial": 0.1003,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 0.2287,
+            "t_50": 19.14,
+            "t_complete": 48.0,
+            "complete_reached": false,
+            "w_b_initial": 0.3251,
+            "w_b_final": 0.6631
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        },
+        {
+          "id": "t2_08",
+          "title": "Herbal Rose Sandalwood in EtOH (Skin 32C)",
+          "sequence": [
+            "Eucalyptol",
+            "2-Phenylethanol",
+            "alpha-Santalol"
+          ],
+          "phys_th": {
+            "flipped": true,
+            "t_onset": 0.0274,
+            "t_50": 0.037,
+            "t_complete": 0.0496,
+            "complete_reached": true,
+            "w_b_initial": 0.0025,
+            "w_b_final": 1.0
+          },
+          "phys_hb": {
+            "flipped": true,
+            "t_onset": 5.0,
+            "t_50": 5.8571,
+            "t_complete": 6.861,
+            "complete_reached": true,
+            "w_b_initial": 0.0089,
+            "w_b_final": 1.0
+          },
+          "phys_ordered": true,
+          "perc_th": {
+            "flipped": true,
+            "t_onset": 0.0164,
+            "t_50": 0.0328,
+            "t_complete": 0.0741,
+            "complete_reached": true,
+            "w_b_initial": 0.089,
+            "w_b_final": 1.0
+          },
+          "perc_hb": {
+            "flipped": true,
+            "t_onset": 1.3255,
+            "t_50": 3.3064,
+            "t_complete": 5.0156,
+            "complete_reached": true,
+            "w_b_initial": 0.202,
+            "w_b_final": 1.0
+          },
+          "perc_ordered": true,
+          "sem_self_all3": true,
+          "sem_fixed_top": true,
+          "sem_fixed_heart": true,
+          "sem_fixed_base": true,
+          "sem_fixed_all3": true
+        }
+      ]
+    },
+    "tier3": {
+      "n": 15,
+      "phys_pass": 15,
+      "perc_pass": 15,
+      "by_law": {
+        "ratio_monotonic": {
+          "n": 4,
+          "phys_pass": 4,
+          "perc_pass": 4
+        },
+        "temp_monotonic": {
+          "n": 4,
+          "phys_pass": 4,
+          "perc_pass": 4
+        },
+        "solvent_matrix": {
+          "n": 4,
+          "phys_pass": 4,
+          "perc_pass": 4
+        },
+        "fixative_trapping": {
+          "n": 3,
+          "phys_pass": 3,
+          "perc_pass": 3
+        }
+      },
+      "rows": [
+        {
+          "id": "t3_ratio_01",
+          "title": "Fixed-Base Ratio Law: d-Limonene [2/8/20%] + 5% Vanillin in EtOH",
+          "law_type": "ratio_monotonic",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "2%A",
+              "phys_t50": 0.2346,
+              "perc_t50": 0.0888,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "8%A",
+              "phys_t50": 0.2902,
+              "perc_t50": 0.1285,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "20%A",
+              "phys_t50": 0.4227,
+              "perc_t50": 0.2414,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.2557,
+          "perc_pass": true,
+          "perc_log10_span": 0.4343
+        },
+        {
+          "id": "t3_ratio_02",
+          "title": "Fixed-Base Ratio Law: Ethyl Butyrate [2/8/20%] + 5% Coumarin in EtOH",
+          "law_type": "ratio_monotonic",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "2%A",
+              "phys_t50": 0.1304,
+              "perc_t50": 0.0767,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "8%A",
+              "phys_t50": 0.139,
+              "perc_t50": 0.0831,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "20%A",
+              "phys_t50": 0.1515,
+              "perc_t50": 0.0883,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.0651,
+          "perc_pass": true,
+          "perc_log10_span": 0.0612
+        },
+        {
+          "id": "t3_ratio_03",
+          "title": "Fixed-Base Ratio Law: cis-3-Hexenol [2/8/20%] + 5% Ethylene Brassylate in EtOH",
+          "law_type": "ratio_monotonic",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "2%A",
+              "phys_t50": 0.9395,
+              "perc_t50": 0.2957,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "8%A",
+              "phys_t50": 1.2043,
+              "perc_t50": 0.505,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "20%A",
+              "phys_t50": 1.5881,
+              "perc_t50": 0.8005,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.228,
+          "perc_pass": true,
+          "perc_log10_span": 0.4325
+        },
+        {
+          "id": "t3_ratio_04",
+          "title": "Fixed-Base Ratio Law: Eucalyptol [2/8/20%] + 5% Cedrol in EtOH",
+          "law_type": "ratio_monotonic",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "2%A",
+              "phys_t50": 0.36,
+              "perc_t50": 0.3154,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "8%A",
+              "phys_t50": 0.4393,
+              "perc_t50": 0.366,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "20%A",
+              "phys_t50": 0.563,
+              "perc_t50": 0.5016,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.1942,
+          "perc_pass": true,
+          "perc_log10_span": 0.2015
+        },
+        {
+          "id": "t3_temp_01",
+          "title": "Temp Law: d-Limonene (50%) -> Vanillin (50%)",
+          "law_type": "temp_monotonic",
+          "expected_relation": "strict_decreasing",
+          "runs": [
+            {
+              "label": "15C",
+              "phys_t50": 3.5,
+              "perc_t50": 1.1446,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "22C",
+              "phys_t50": 1.8421,
+              "perc_t50": 0.6487,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "32C",
+              "phys_t50": 0.7892,
+              "perc_t50": 0.2956,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.6469,
+          "perc_pass": true,
+          "perc_log10_span": 0.5879
+        },
+        {
+          "id": "t3_temp_02",
+          "title": "Temp Law: Eucalyptol (50%) -> Patchoulol (50%)",
+          "law_type": "temp_monotonic",
+          "expected_relation": "strict_decreasing",
+          "runs": [
+            {
+              "label": "15C",
+              "phys_t50": 5.49,
+              "perc_t50": 2.9484,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "22C",
+              "phys_t50": 2.8688,
+              "perc_t50": 1.7202,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "32C",
+              "phys_t50": 1.1985,
+              "perc_t50": 0.8042,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.6609,
+          "perc_pass": true,
+          "perc_log10_span": 0.5642
+        },
+        {
+          "id": "t3_temp_03",
+          "title": "Temp Law: alpha-Pinene (50%) -> Ethyl Maltol (50%)",
+          "law_type": "temp_monotonic",
+          "expected_relation": "strict_decreasing",
+          "runs": [
+            {
+              "label": "15C",
+              "phys_t50": 3.7056,
+              "perc_t50": 0.7168,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "22C",
+              "phys_t50": 2.0926,
+              "perc_t50": 0.5102,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "32C",
+              "phys_t50": 0.9773,
+              "perc_t50": 0.287,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.5788,
+          "perc_pass": true,
+          "perc_log10_span": 0.3975
+        },
+        {
+          "id": "t3_temp_04",
+          "title": "Temp Law: EtOH/Limonene/Ambroxan",
+          "law_type": "temp_monotonic",
+          "expected_relation": "strict_decreasing",
+          "runs": [
+            {
+              "label": "15C",
+              "phys_t50": 2.407,
+              "perc_t50": 0.634,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "22C",
+              "phys_t50": 1.3156,
+              "perc_t50": 0.4037,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "32C",
+              "phys_t50": 0.5831,
+              "perc_t50": 0.2121,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.6157,
+          "perc_pass": true,
+          "perc_log10_span": 0.4755
+        },
+        {
+          "id": "t3_solv_01",
+          "title": "Solvent Law: d-Limonene/Vanillin (EtOH vs TEC)",
+          "law_type": "solvent_matrix",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "80% Ethanol",
+              "phys_t50": 0.3922,
+              "perc_t50": 0.1426,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "70% Triethyl Citrate",
+              "phys_t50": 3.2807,
+              "perc_t50": 0.5745,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.9225,
+          "perc_pass": true,
+          "perc_log10_span": 0.6052
+        },
+        {
+          "id": "t3_solv_02",
+          "title": "Solvent Law: cis-3-Hexenol/Ethylene Brassylate (EtOH vs DPG)",
+          "law_type": "solvent_matrix",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "80% Ethanol",
+              "phys_t50": 1.5676,
+              "perc_t50": 0.627,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "70% Dipropylene Glycol",
+              "phys_t50": 15.9957,
+              "perc_t50": 2.8541,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 1.0088,
+          "perc_pass": true,
+          "perc_log10_span": 0.6582
+        },
+        {
+          "id": "t3_solv_03",
+          "title": "Solvent Law: Ethyl Butyrate/Coumarin (EtOH vs IPM)",
+          "law_type": "solvent_matrix",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "80% Ethanol",
+              "phys_t50": 0.1927,
+              "perc_t50": 0.105,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "70% Isopropyl Myristate",
+              "phys_t50": 0.8503,
+              "perc_t50": 0.3678,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.6447,
+          "perc_pass": true,
+          "perc_log10_span": 0.5444
+        },
+        {
+          "id": "t3_solv_04",
+          "title": "Solvent Law: alpha-Pinene/Cedrol (EtOH vs DPG)",
+          "law_type": "solvent_matrix",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "80% Ethanol",
+              "phys_t50": 0.2764,
+              "perc_t50": 0.1503,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "70% Dipropylene Glycol",
+              "phys_t50": 0.4052,
+              "perc_t50": 0.2009,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.1661,
+          "perc_pass": true,
+          "perc_log10_span": 0.126
+        },
+        {
+          "id": "t3_fix_01",
+          "title": "Fixative Trapping: d-Limonene(10)/Vanillin(10) in TEC [0/30/60%]",
+          "law_type": "fixative_trapping",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "0%TC",
+              "phys_t50": 0.3922,
+              "perc_t50": 0.1426,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "30%TC",
+              "phys_t50": 1.5588,
+              "perc_t50": 0.2797,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "60%TC",
+              "phys_t50": 2.8602,
+              "perc_t50": 0.4761,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.8629,
+          "perc_pass": true,
+          "perc_log10_span": 0.5236
+        },
+        {
+          "id": "t3_fix_02",
+          "title": "Fixative Trapping: cis-3-Hexenol(10)/Ethylene Brassylate(10) in DPG [0/30/60%]",
+          "law_type": "fixative_trapping",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "0%DG",
+              "phys_t50": 1.5676,
+              "perc_t50": 0.627,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "30%DG",
+              "phys_t50": 8.5113,
+              "perc_t50": 1.859,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "60%DG",
+              "phys_t50": 13.3495,
+              "perc_t50": 2.5182,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.9302,
+          "perc_pass": true,
+          "perc_log10_span": 0.6038
+        },
+        {
+          "id": "t3_fix_03",
+          "title": "Fixative Trapping: Ethyl Butyrate(10)/Coumarin(10) in IPM [0/30/60%]",
+          "law_type": "fixative_trapping",
+          "expected_relation": "strict_increasing",
+          "runs": [
+            {
+              "label": "0%IM",
+              "phys_t50": 0.1927,
+              "perc_t50": 0.105,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "30%IM",
+              "phys_t50": 0.4592,
+              "perc_t50": 0.2096,
+              "phys_flipped": true,
+              "perc_flipped": true
+            },
+            {
+              "label": "60%IM",
+              "phys_t50": 0.73,
+              "perc_t50": 0.3106,
+              "phys_flipped": true,
+              "perc_flipped": true
+            }
+          ],
+          "phys_pass": true,
+          "phys_log10_span": 0.5784,
+          "perc_pass": true,
+          "perc_log10_span": 0.471
+        }
+      ]
+    },
+    "tier4": {
+      "n": 6,
+      "phys_pass": 4,
+      "perc_pass": 5,
+      "rows": [
+        {
+          "id": "t4_01",
+          "title": "Co-Dominant Rose Alcohols (Geraniol + Citronellol)",
+          "control_type": "co_dominant",
+          "max_eval_hours": 12.0,
+          "phys_pass": true,
+          "phys_wb_range": [
+            0.538,
+            0.604
+          ],
+          "phys_n_pts": 21,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.474,
+            0.516
+          ],
+          "perc_n_pts": 21
+        },
+        {
+          "id": "t4_02",
+          "title": "Co-Dominant Monoterpenes within 1h Lifespan",
+          "control_type": "co_dominant",
+          "max_eval_hours": 1.0,
+          "phys_pass": true,
+          "phys_wb_range": [
+            0.447,
+            0.533
+          ],
+          "phys_n_pts": 14,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.483,
+            0.53
+          ],
+          "perc_n_pts": 14
+        },
+        {
+          "id": "t4_03",
+          "title": "Co-Dominant Vanilla Phenols (Vanillin + Ethyl Vanillin)",
+          "control_type": "co_dominant",
+          "max_eval_hours": 24.0,
+          "phys_pass": false,
+          "phys_wb_range": [
+            0.077,
+            0.143
+          ],
+          "phys_n_pts": 23,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.268,
+            0.458
+          ],
+          "perc_n_pts": 23
+        },
+        {
+          "id": "t4_04",
+          "title": "Single-Dominant Base Ambergris (Ambroxan 98% / EB 2%)",
+          "control_type": "single_dominant",
+          "max_eval_hours": 24.0,
+          "phys_pass": true,
+          "phys_wb_range": [
+            0.0,
+            0.016
+          ],
+          "phys_n_pts": 23,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.0,
+            0.25
+          ],
+          "perc_n_pts": 23
+        },
+        {
+          "id": "t4_05",
+          "title": "Single-Dominant Coumarin Base (Coumarin 95% / Vanillin 5%)",
+          "control_type": "single_dominant",
+          "max_eval_hours": 24.0,
+          "phys_pass": true,
+          "phys_wb_range": [
+            0.01,
+            0.12
+          ],
+          "phys_n_pts": 23,
+          "perc_pass": false,
+          "perc_wb_range": [
+            0.283,
+            0.515
+          ],
+          "perc_n_pts": 23
+        },
+        {
+          "id": "t4_06",
+          "title": "DPG-Diluted Co-Dominant Vanillin + Ethyl Vanillin",
+          "control_type": "co_dominant",
+          "max_eval_hours": 24.0,
+          "phys_pass": false,
+          "phys_wb_range": [
+            0.111,
+            0.2
+          ],
+          "phys_n_pts": 23,
+          "perc_pass": true,
+          "perc_wb_range": [
+            0.0,
+            0.336
+          ],
+          "perc_n_pts": 23
+        }
+      ]
+    },
+    "divergences": [
+      {
+        "tier": "Tier 1",
+        "id": "t1_04",
+        "title": "Hexyl Acetate (55%) -> Indole (45%)",
+        "phys_status": "ov=N, t50=4.031",
+        "perc_status": "ov=Y, t50=0.8303",
+        "comp_oav_odt": "Hexyl Acetate(maxOAV=6.1e+03, ODT=-4.70/emp=-4.70); Indole(maxOAV=2.2e+03, ODT=-6.30/emp=-6.30)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_07",
+        "title": "cis-3-Hexenol (45%) -> Ethylene Brassylate (55%)",
+        "phys_status": "ov=N, t50=7.7906",
+        "perc_status": "ov=Y, t50=2.3553",
+        "comp_oav_odt": "cis-3-Hexenol(maxOAV=3.5e+03, ODT=-4.60/emp=-4.60); Ethylene Brassylate(maxOAV=95, ODT=-6.10/emp=-6.10)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_08",
+        "title": "Octanal (40%) -> alpha-Santalol (60%)",
+        "phys_status": "ov=N, t50=8.8077",
+        "perc_status": "ov=Y, t50=5.5849",
+        "comp_oav_odt": "Octanal(maxOAV=2.2e+05, ODT=-6.20/emp=-6.20); alpha-Santalol(maxOAV=1e+02, ODT=-5.40/emp=-5.40)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_09",
+        "title": "d-Limonene (50%) -> Galaxolide (50%)",
+        "phys_status": "ov=N, t50=5.0433",
+        "perc_status": "ov=Y, t50=1.6354",
+        "comp_oav_odt": "d-Limonene(maxOAV=2.5e+03, ODT=-4.20/emp=-4.20); Galaxolide(maxOAV=47, ODT=-5.65/emp=-5.65)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_12",
+        "title": "Ethanol/Linalyl Acetate/Ambroxan on Skin (32C)",
+        "phys_status": "ov=N, t50=29.0612",
+        "perc_status": "ov=Y, t50=3.822",
+        "comp_oav_odt": "Linalyl Acetate(maxOAV=6.8e+02, ODT=-4.85/emp=-4.85); Ambroxan(maxOAV=3.4e+02, ODT=-6.30/emp=-6.30)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_16",
+        "title": "Benzaldehyde (55%) -> Piperonal (45%)",
+        "phys_status": "ov=N, t50=8.5223",
+        "perc_status": "ov=Y, t50=3.1037",
+        "comp_oav_odt": "Benzaldehyde(maxOAV=2.5e+03, ODT=-4.70/emp=-4.70); Piperonal(maxOAV=4.4e+02, ODT=-5.60/emp=-5.60)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_17",
+        "title": "Nonanal (50%) -> Cashmeran (50%)",
+        "phys_status": "ov=N, t50=8.2945",
+        "perc_status": "ov=Y, t50=7.0567",
+        "comp_oav_odt": "Nonanal(maxOAV=6.9e+04, ODT=-6.12/emp=-6.12); Cashmeran(maxOAV=5.6e+02, ODT=-5.50/emp=-5.50)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_18",
+        "title": "L-Menthol (50%) -> Cedrol (50%)",
+        "phys_status": "ov=N, t50=None",
+        "perc_status": "ov=Y, t50=21.031",
+        "comp_oav_odt": "L-Menthol(maxOAV=3.5e+02, ODT=-4.42/emp=-4.42); Cedrol(maxOAV=20, ODT=-4.60/emp=-4.60)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_19",
+        "title": "Decanal (50%) -> Muscone (50%)",
+        "phys_status": "ov=N, t50=None",
+        "perc_status": "ov=Y, t50=15.1679",
+        "comp_oav_odt": "Decanal(maxOAV=3.6e+04, ODT=-6.11/emp=-6.11); Muscone(maxOAV=1.1e+02, ODT=-6.20/emp=-6.20)"
+      },
+      {
+        "tier": "Tier 1",
+        "id": "t1_20",
+        "title": "Benzyl Acetate (55%) -> Benzyl Salicylate (45%)",
+        "phys_status": "ov=N, t50=48.0",
+        "perc_status": "ov=N, t50=None",
+        "comp_oav_odt": "Benzyl Acetate(maxOAV=1.2e+03, ODT=-4.60/emp=-4.60); Benzyl Salicylate(maxOAV=7.2, ODT=-5.20/emp=-5.20)"
+      },
+      {
+        "tier": "Tier 2",
+        "id": "t2_06",
+        "title": "Fruity Rose Cedar in TEC (Blotter 22C)",
+        "phys_status": "ord=N (TH=0.2527, HB=None)",
+        "perc_status": "ord=Y (TH=0.0733, HB=22.4039)",
+        "comp_oav_odt": "Ethyl Butyrate(maxOAV=3.2e+04, ODT=-5.00/emp=-5.00); Geraniol(maxOAV=1.7e+03, ODT=-5.40/emp=-5.40); Cedrol(maxOAV=10, ODT=-4.60/emp=-4.60)"
+      },
+      {
+        "tier": "Tier 2",
+        "id": "t2_07",
+        "title": "Aldehydic Spicy Vanilla in IPM (Skin 32C)",
+        "phys_status": "ord=N (TH=0.5677, HB=None)",
+        "perc_status": "ord=Y (TH=0.6197, HB=19.14)",
+        "comp_oav_odt": "Octanal(maxOAV=9.3e+04, ODT=-6.20/emp=-6.20); Eugenol(maxOAV=1.4e+03, ODT=-5.50/emp=-5.50); Vanillin(maxOAV=1.4e+02, ODT=-6.20/emp=-6.20)"
+      }
+    ]
+  },
+  "elapsed_s": 424.88
+}

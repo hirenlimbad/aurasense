@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraSense | Olfactory Formulation Studio</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+
+  <!-- Non-blocking Engine Initialization Progress -->
+  <div id="engineTopProgress" class="engine-top-progress visible" aria-hidden="true">
+    <div id="engineTopProgressFill" class="engine-top-progress-fill" style="width: 6%;"></div>
+  </div>
+  <div id="engineLoaderToast" class="engine-loader-toast visible" role="status" aria-live="polite">
+    <div class="engine-loader-header">
+      <div class="engine-loader-title-wrap">
+        <span class="engine-loader-spinner" id="engineLoaderSpinner"></span>
+        <span class="engine-loader-title" id="engineLoaderTitle">Initializing ML Engine</span>
+      </div>
+      <span class="engine-loader-pct" id="engineLoaderPct">6%</span>
+    </div>
+    <div class="engine-loader-track">
+      <div class="engine-loader-fill" id="engineLoaderFill" style="width: 6%;"></div>
+    </div>
+    <div class="engine-loader-meta">
+      <span id="engineLoaderStage">Launching local ML runtime...</span>
+      <span class="engine-loader-hint" id="engineLoaderHint">Cached graphs ready • Live inference unlocks at 100%</span>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="toast-banner" style="display: none;"></div>
+
+  <!-- =========================================================
+       VIEW 1: FORMULATION DASHBOARD (PRIMARY LANDING VIEW)
+       ========================================================= -->
+  <section class="app-view active" id="viewDashboard">
+    <header class="dash-topbar">
+      <div class="brand-area">
+        <div class="brand-mark">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+            <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z"/>
+            <circle cx="12" cy="12" r="3"/>
+          </svg>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-name">AuraSense</span>
+          <span class="brand-sub">Formulation Workspace</span>
+        </div>
+      </div>
+
+      <div class="dash-topbar-actions">
+        <div class="status-pill" id="statusPill">
+          <span class="status-dot" id="statusDot"></span>
+          <span id="statusText">Loading Engine...</span>
+        </div>
+
+        <button type="button" class="btn-secondary" id="dashOpenLibraryBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 3h6v5l4 9a2 2 0 0 1-1.8 2.9H6.8A2 2 0 0 1 5 17l4-9V3z"/>
+            <path d="M7 14h10"/>
+          </svg>
+          <span>Materials</span>
+        </button>
+
+        <button type="button" class="btn-secondary" id="dashImportBatchBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1"/>
+            <rect x="14" y="3" width="7" height="7" rx="1"/>
+            <rect x="3" y="14" width="7" height="7" rx="1"/>
+            <rect x="14" y="14" width="7" height="7" rx="1"/>
+          </svg>
+          <span>Batch Suite</span>
+        </button>
+
+        <button type="button" class="btn-secondary btn-icon-only" id="themeToggleBtn" title="Toggle theme">
+          <svg id="themeSvgIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <span id="themeLabel">Dark</span>
+        </button>
+
+        <button type="button" class="btn-primary" id="dashNewScentBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M12 5v14M5 12h14"/>
+          </svg>
+          <span>New Formulation</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="view-container-full">
+      <!-- Executive KPI Strip -->
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-icon kpi-accent">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="8" y1="13" x2="16" y2="13"/>
+              <line x1="8" y1="17" x2="13" y2="17"/>
+            </svg>
+          </div>
+          <div class="kpi-body">
+            <div class="kpi-label">Saved Formulations</div>
+            <div class="kpi-value" id="kpiTotalScents">0</div>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-icon kpi-teal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 3h6v5l4 9a2 2 0 0 1-1.8 2.9H6.8A2 2 0 0 1 5 17l4-9V3z"/>
+              <path d="M7 14h10"/>
+            </svg>
+          </div>
+          <div class="kpi-body">
+            <div class="kpi-label">Lab Materials</div>
+            <div class="kpi-value" id="kpiTotalMaterials">0</div>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-icon kpi-amber">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"/>
+              <polyline points="12 7 12 12 15.5 14"/>
+            </svg>
+          </div>
+          <div class="kpi-body">
+            <div class="kpi-label">Avg. Longevity</div>
+            <div class="kpi-value" id="kpiAvgLongevity">—</div>
+          </div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-icon kpi-slate">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L20.66 7V17L12 22L3.34 17V7L12 2Z"/>
+              <path d="M12 22V12"/>
+              <path d="M20.66 7L12 12L3.34 7"/>
+            </svg>
+          </div>
+          <div class="kpi-body">
+            <div class="kpi-label">Application Coverage</div>
+            <div class="kpi-value" id="kpiAppCategories">0</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter & Search Toolbar -->
+      <div class="card filter-toolbar">
+        <div class="search-input-wrap">
+          <svg class="search-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+          </svg>
+          <input type="text" id="dashSearchInput" class="input-field search-input-padded" placeholder="Search formulations by name, material, or olfactory note...">
+        </div>
+        <select id="dashAppFilter" class="select-field">
+          <option value="all">All Applications</option>
+          <option value="fine_fragrance">Fine Fragrance</option>
+          <option value="personal_care">Personal Care</option>
+          <option value="home_care">Home &amp; Air Care</option>
+          <option value="industrial_odorant">Industrial / LPG Odorant</option>
+          <option value="aroma_chemical">Aroma Chemical</option>
+          <option value="custom">Custom</option>
+        </select>
+        <select id="dashGenderFilter" class="select-field">
+          <option value="all">All Genders</option>
+          <option value="unspecified">Unspecified</option>
+          <option value="unisex">Unisex</option>
+          <option value="feminine">Feminine</option>
+          <option value="masculine">Masculine</option>
+        </select>
+        <select id="dashAgeFilter" class="select-field">
+          <option value="all">All Age Groups</option>
+          <option value="unspecified">Unspecified</option>
+          <option value="youth">Youth (13–24)</option>
+          <option value="adult">Adult (25–44)</option>
+          <option value="mature">Mature (45+)</option>
+          <option value="all">All Ages</option>
+        </select>
+        <select id="dashSubstrateFilter" class="select-field">
+          <option value="all">All Substrates</option>
+          <option value="blotter">Blotter (25°C)</option>
+          <option value="skin">Skin (32°C)</option>
+          <option value="glass">Glass</option>
+        </select>
+      </div>
+
+      <!-- Bulk Actions Bar -->
+      <div class="bulk-action-bar" id="dashBulkBar" style="display: none;">
+        <span class="bulk-count" id="dashSelectedCount">0 formulations selected</span>
+        <div class="bulk-buttons">
+          <button type="button" class="btn-secondary btn-sm" id="dashBulkBatchBtn">Evaluate in Batch Suite</button>
+          <button type="button" class="btn-secondary btn-sm" id="dashBulkExportBtn">Export Selected JSON</button>
+          <button type="button" class="btn-danger btn-sm" id="dashBulkDeleteBtn">Bulk Delete</button>
+        </div>
+      </div>
+
+      <!-- Dashboard Formulations Tiles Header -->
+      <div class="tiles-toolbar">
+        <label class="checkbox-inline">
+          <input type="checkbox" id="dashSelectAll">
+          <span>Select All</span>
+        </label>
+        <span class="tiles-count-meta" id="dashTilesCountMeta">0 formulations</span>
+      </div>
+
+      <!-- Full-Width Dashboard Tiles Grid -->
+      <div class="scents-tiles-grid" id="scentsTilesGrid"></div>
+
+      <div id="dashEmptyState" class="card empty-state" style="display: none;">
+        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" opacity="0.45">
+          <path d="M9 3h6v5l4 9a2 2 0 0 1-1.8 2.9H6.8A2 2 0 0 1 5 17l4-9V3z"/>
+          <path d="M7 14h10"/>
+        </svg>
+        <p>No formulations match the current filters.</p>
+        <button type="button" class="btn-primary" id="dashEmptyNewBtn">Create Formulation</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       VIEW 2: FORMULATION STUDIO (OPENED FROM DASHBOARD)
+       ========================================================= -->
+  <section class="app-view" id="viewStudio">
+    <div class="studio-topbar">
+      <div class="studio-name-group">
+        <button type="button" class="btn-icon-square" id="studioBackToDashBtn" title="Back to Dashboard" aria-label="Back to Dashboard">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+          </svg>
+        </button>
+        <input type="text" id="scentNameInput" class="scent-title-input" value="Classic Chypre Accord" placeholder="Enter formulation name...">
+        <button type="button" class="btn-secondary btn-sm" id="toggleConfigDrawerBtn" title="Formulation Profile &amp; Metadata">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+          <span>Configuration</span>
+        </button>
+        <span class="config-pill-summary" id="configPillSummary">Fine Fragrance • Unisex • Adult • Blotter</span>
+      </div>
+
+      <div class="studio-action-buttons">
+        <span class="predict-status-pill" id="predictStatusBadge" style="display: none;"></span>
+
+        <label class="autosave-toggle" title="Automatically save formulation changes and predictions">
+          <input type="checkbox" id="autoSaveToggle">
+          <span class="autosave-track"><span class="autosave-thumb"></span></span>
+          <span class="autosave-label">Auto-save</span>
+        </label>
+
+        <button type="button" class="btn-secondary btn-sm" id="saveScentBtn" title="Save formulation to Dashboard">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/>
+            <polyline points="17 21 17 13 7 13 7 21"/>
+            <polyline points="7 3 7 8 15 8"/>
+          </svg>
+          <span>Save</span>
+        </button>
+
+        <div class="export-dropdown-wrap" id="exportDropdownWrap">
+          <button type="button" class="btn-secondary btn-sm" id="exportMenuBtn" aria-haspopup="true" aria-expanded="false">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            <span>Export</span>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="export-dropdown-menu" id="exportMenuDropdown">
+            <button type="button" class="export-menu-item" id="exportPdfBtn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+              </svg>
+              <div>
+                <div class="export-item-title">Export PDF Dossier</div>
+                <div class="export-item-sub">Includes Scent Evolution Curve &amp; notes</div>
+              </div>
+            </button>
+            <button type="button" class="export-menu-item" id="exportJsonBtn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"/>
+                <polyline points="8 6 2 12 8 18"/>
+              </svg>
+              <div>
+                <div class="export-item-title">Export JSON Bundle</div>
+                <div class="export-item-sub">Formula, metadata &amp; trajectory data</div>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <button type="button" class="btn-primary btn-run-icon" id="predictNowBtn" title="Run Prediction" aria-label="Run Prediction">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="5 3 21 12 5 21 5 3"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Full-Width Studio Resizable Multi-Column Workspace -->
+    <div class="studio-grid" id="studioGrid">
+      <aside class="card composer-panel" id="composerPanel">
+        <div class="panel-header">
+          <h2>Formula Composition</h2>
+          <span class="count-badge" id="ingCountBadge">3 Materials</span>
+        </div>
+
+        <div class="substrate-row">
+          <span class="field-label-inline">Substrate</span>
+          <div class="segmented-group" id="substrateChips">
+            <button type="button" class="seg-btn active" data-substrate="blotter">Blotter (25°C)</button>
+            <button type="button" class="seg-btn" data-substrate="skin">Skin (32°C)</button>
+            <button type="button" class="seg-btn" data-substrate="glass">Glass</button>
+          </div>
+        </div>
+
+        <div class="quick-library-add">
+          <select id="quickLibSelect" class="select-field">
+            <option value="">Insert from Lab Library...</option>
+          </select>
+          <button type="button" class="btn-secondary btn-sm" id="quickLibAddBtn">Add</button>
+        </div>
+
+        <div class="composer-hint-row">
+          <span>Adjust slider to update prediction • Lock fixes ratio</span>
+        </div>
+
+        <div class="ingredients-list" id="ingredientsList"></div>
+
+        <div id="composerErrorBanner" class="inline-error" style="display: none;"></div>
+
+        <div class="composer-footer-actions">
+          <button type="button" class="btn-outline-full" id="openAddModalBtn">+ Add New Molecule / Custom Material</button>
+          <button type="button" class="btn-outline-full" id="openLoadFormulaModalBtn">{ } Import Formula JSON</button>
+        </div>
+      </aside>
+
+      <div class="wb-sash wb-sash-vertical sidebar-sash" id="sidebarSash" role="separator" aria-orientation="vertical" title="Drag to resize sidebar (double-click to reset)"></div>
+
+      <main class="canvas-panel">
+        <div class="studio-canvas-workspace" id="studioCanvasWorkspace" data-layout="single">
+        <!-- PANEL 1 (DEFAULT): SCENT EVOLUTION GRAPH (PERCEPTUAL JOURNEY) -->
+        <div class="canvas-section active" id="panelEvolution" data-panel="evolution">
+          <div class="pane-header">
+            <div class="pane-header-left">
+              <span class="pane-drag-grip" title="Drag pane to rearrange">⋮⋮</span>
+              <span class="pane-title">Scent Evolution</span>
+            </div>
+            <div class="pane-header-actions">
+              <button type="button" class="pane-act-btn pane-focus-btn" data-panel="evolution" title="Focus single view">⤢</button>
+              <button type="button" class="pane-act-btn pane-close-btn" data-panel="evolution" title="Remove from screen">&times;</button>
+            </div>
+          </div>
+          <div class="card evolution-card">
+            <div class="evolution-legend-bar">
+              <div class="evolution-legend" id="evolutionLegend"></div>
+              <button type="button" class="raw-timeline-toggle-btn" id="rawTimelineToggleBtn" title="Show/hide unmerged per-timestamp raw scent predictions">Raw Timeline</button>
+            </div>
+
+            <div class="evolution-svg-container" id="evolutionSvgContainer">
+              <svg id="evolutionSvg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid meet"></svg>
+              <div id="chartLoadingOverlay" class="chart-loading-overlay" aria-hidden="true">
+                <div class="chart-loading-pill">
+                  <span class="chart-loading-spinner"></span>
+                  <span id="chartLoadingText">Running physical &amp; perceptual simulation...</span>
+                </div>
+              </div>
+              <div id="chartTooltip" class="chart-tooltip" style="display: none;"></div>
+            </div>
+
+            <div class="journey-summary-strip" id="journeySummaryStrip" style="display: none;">
+              <div class="journey-card" id="journeyTopCard">
+                <div class="journey-card-phase">Top Notes</div>
+                <div class="journey-card-scent">—</div>
+                <div class="journey-card-meta"></div>
+              </div>
+              <div class="journey-card" id="journeyHeartCard">
+                <div class="journey-card-phase">Heart Notes</div>
+                <div class="journey-card-scent">—</div>
+                <div class="journey-card-meta"></div>
+              </div>
+              <div class="journey-card" id="journeyBaseCard">
+                <div class="journey-card-phase">Base Notes</div>
+                <div class="journey-card-scent">—</div>
+                <div class="journey-card-meta"></div>
+              </div>
+              <div class="journey-card journey-card-inshort" id="journeyInShortCard">
+                <div class="journey-card-phase">Trajectory Summary</div>
+                <div class="journey-card-summary">Run a prediction to compute the full drydown profile.</div>
+              </div>
+            </div>
+
+            <div class="raw-timeline-panel" id="rawTimelinePanel" style="display: none;">
+              <div class="raw-timeline-header">
+                <span class="raw-timeline-title">Unmerged Per-Timestamp Predictions (Debug View)</span>
+                <span class="raw-timeline-sub">Raw pre-consolidation scent vs. grouped phase</span>
+              </div>
+              <div class="raw-timeline-table-wrap">
+                <table class="raw-timeline-table">
+                  <thead>
+                    <tr>
+                      <th>Time</th>
+                      <th>Int%</th>
+                      <th>Raw Scent (Unmerged)</th>
+                      <th>Grouped Phase</th>
+                      <th>Top Audible Drivers (Occupancy%)</th>
+                      <th>Fine Notes</th>
+                    </tr>
+                  </thead>
+                  <tbody id="rawTimelineBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 2: VAPOR OCCUPANCY GRAPH -->
+        <div class="canvas-section" id="panelOccupancy" data-panel="occupancy">
+          <div class="pane-header">
+            <div class="pane-header-left">
+              <span class="pane-drag-grip" title="Drag pane to rearrange">⋮⋮</span>
+              <span class="pane-title">Vapor Occupancy &amp; Autoxidation</span>
+            </div>
+            <div class="pane-header-actions">
+              <button type="button" class="pane-act-btn pane-focus-btn" data-panel="occupancy" title="Focus single view">⤢</button>
+              <button type="button" class="pane-act-btn pane-close-btn" data-panel="occupancy" title="Remove from screen">&times;</button>
+            </div>
+          </div>
+          <div class="card evolution-card">
+            <div class="panel-header">
+              <h2>Vapor Occupancy &amp; Autoxidation</h2>
+              <span class="panel-subtext">Headspace receptor share &amp; oxidative drift across drydown</span>
+            </div>
+            <div class="evolution-legend" id="occupancyLegend"></div>
+            <div class="evolution-svg-container">
+              <svg id="occupancySvg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid meet"></svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 3: VAPOR & PHYSICS + DRYDOWN TIMELINE (COMBINED) -->
+        <div class="canvas-section" id="panelPhysics" data-panel="physics">
+          <div class="pane-header">
+            <div class="pane-header-left">
+              <span class="pane-drag-grip" title="Drag pane to rearrange">⋮⋮</span>
+              <span class="pane-title">Vapor &amp; Drydown</span>
+            </div>
+            <div class="pane-header-actions">
+              <button type="button" class="pane-act-btn pane-focus-btn" data-panel="physics" title="Focus single view">⤢</button>
+              <button type="button" class="pane-act-btn pane-close-btn" data-panel="physics" title="Remove from screen">&times;</button>
+            </div>
+          </div>
+          <div class="card">
+            <div class="panel-header">
+              <h2>Evaporation &amp; Autoxidation Scrubber</h2>
+              <span class="count-badge" id="phaseBadge">Top Note Phase</span>
+            </div>
+            <div class="timeline-controls">
+              <button type="button" class="btn-primary btn-sm" id="playBtn">
+                <span id="playIcon">▶</span>
+                <span id="playLabel">Play Drydown</span>
+              </button>
+              <div class="time-display" id="timeDisplay">t = 0.25 h</div>
+              <div class="scrubber-wrap">
+                <input type="range" id="timeSlider" class="time-slider" min="0" max="8" step="1" value="1">
+                <div class="time-ticks" id="scrubberTimeTicks">
+                  <span>0h</span><span>Top</span><span>Heart</span><span>Base</span><span>24h</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="panel-header">
+              <h2>Olfactory Mucosa Vapor Occupancy</h2>
+            </div>
+            <div class="headspace-bars" id="headspaceBars"></div>
+            <div class="telemetry-row">
+              <div class="telemetry-box">
+                <div class="telemetry-val" id="mucusConcVal">—</div>
+                <div class="telemetry-lbl">log₁₀ C_mucus (M)</div>
+              </div>
+              <div class="telemetry-box">
+                <div class="telemetry-val" id="emissionVal">—</div>
+                <div class="telemetry-lbl">Headspace Flux</div>
+              </div>
+              <div class="telemetry-box">
+                <div class="telemetry-val" id="autoxVal">—</div>
+                <div class="telemetry-lbl">Autoxidation (M_ox)</div>
+              </div>
+              <div class="telemetry-box">
+                <div class="telemetry-val" id="dominantVal">—</div>
+                <div class="telemetry-lbl">Dominant Vapor</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="panel-header">
+              <h2>Drydown Timeline (<span id="timelineObserverName">Universal Ensemble</span>)</h2>
+              <span class="count-badge" id="timelineCountBadge">0 Snapshots</span>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table" id="drydownTimelineTable">
+                <thead>
+                  <tr>
+                    <th style="width: 80px;">Time</th>
+                    <th style="width: 170px;">Dominant Vapor</th>
+                    <th>Active Descriptors (90% Set)</th>
+                    <th style="width: 90px; text-align: right;">Max OAV</th>
+                  </tr>
+                </thead>
+                <tbody id="drydownTimelineTbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANEL 4: SEMANTIC DESCRIPTORS & TELEMETRY -->
+        <div class="canvas-section" id="panelSemantics" data-panel="semantics">
+          <div class="pane-header">
+            <div class="pane-header-left">
+              <span class="pane-drag-grip" title="Drag pane to rearrange">⋮⋮</span>
+              <span class="pane-title">Semantic Descriptors &amp; Telemetry</span>
+            </div>
+            <div class="pane-header-actions">
+              <button type="button" class="pane-act-btn pane-focus-btn" data-panel="semantics" title="Focus single view">⤢</button>
+              <button type="button" class="pane-act-btn pane-close-btn" data-panel="semantics" title="Remove from screen">&times;</button>
+            </div>
+          </div>
+          <div class="card">
+            <div class="panel-header">
+              <h2>Evaluated Sensory Descriptors</h2>
+              <div class="panel-header-right">
+                <label class="checkbox-inline">
+                  <input type="checkbox" id="showAllTagsToggle" checked>
+                  <span>Show inactive &amp; faded</span>
+                </label>
+                <span class="count-badge" id="allTagsCountBadge">0 Evaluated</span>
+              </div>
+            </div>
+            <div id="anosmiaAlert" class="info-banner" style="display: none;"></div>
+            <div class="tags-container" id="tagsContainer"></div>
+          </div>
+
+          <div class="card">
+            <div class="panel-header">
+              <h2>Multi-Descriptor Telemetry</h2>
+              <div class="evolution-filter-bar" id="evolutionFilterBar" style="margin-bottom: 0;">
+                <button type="button" class="filter-pill" id="filterConformalBtn">In 90% Confidence Set</button>
+                <button type="button" class="filter-pill" id="filterExperiencedBtn">Perceptible (OAV ≥ 1×)</button>
+                <button type="button" class="filter-pill active" id="curveLensBtn">Relative Dominance</button>
+                <button type="button" class="filter-reset-btn" id="filterResetBtn" style="display: none;">Reset</button>
+              </div>
+            </div>
+            <div class="evolution-legend" id="telemetryLegend"></div>
+            <div class="evolution-svg-container">
+              <svg id="telemetrySvg" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMid meet"></svg>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="panel-header">
+              <h2>64-D Perceptual Manifold Vector Z(t)</h2>
+            </div>
+            <div class="manifold-canvas-wrap">
+              <canvas id="manifoldCanvas" width="760" height="54"></canvas>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div id="hiddenPanelsDock" hidden aria-hidden="true"></div>
+      </main>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       VIEW 3: LAB MATERIAL LIBRARY (OPENED FROM DASHBOARD)
+       ========================================================= -->
+  <section class="app-view" id="viewLibrary">
+    <div class="subview-topbar">
+      <div class="subview-title-group">
+        <button type="button" class="btn-secondary btn-sm" id="libBackToDashBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+          </svg>
+          <span>Dashboard</span>
+        </button>
+        <div>
+          <h1>Lab Material Library</h1>
+          <p class="view-subtitle">Register proprietary materials, hydrosols, extracts, and specialty chemicals under custom lab names.</p>
+        </div>
+      </div>
+      <div class="view-actions">
+        <button type="button" class="btn-primary" id="libNewMaterialBtn">+ Register Lab Material</button>
+      </div>
+    </div>
+
+    <div class="view-container-full">
+      <div class="card filter-toolbar-2">
+        <div class="search-input-wrap">
+          <svg class="search-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+          </svg>
+          <input type="text" id="libSearchInput" class="input-field search-input-padded" placeholder="Search materials by name, SMILES, CAS, supplier, or category...">
+        </div>
+        <div class="lib-tier-filters" id="libTierFilters" role="group" aria-label="Filter by volatility tier">
+          <button type="button" class="lib-tier-pill active" data-tier="all">All</button>
+          <button type="button" class="lib-tier-pill" data-tier="top">Top</button>
+          <button type="button" class="lib-tier-pill" data-tier="heart">Heart</button>
+          <button type="button" class="lib-tier-pill" data-tier="base">Base</button>
+        </div>
+        <span class="tiles-count-meta" id="libCountMeta">0 materials</span>
+      </div>
+
+      <div class="bulk-action-bar" id="libBulkBar" style="display: none;">
+        <span class="bulk-count" id="libSelectedCount">0 materials selected</span>
+        <div class="bulk-buttons">
+          <button type="button" class="btn-danger btn-sm" id="libBulkDeleteBtn">Bulk Delete Materials</button>
+        </div>
+      </div>
+
+      <div class="card table-card">
+        <div class="table-scroll">
+          <table class="data-table lib-data-table">
+            <thead>
+              <tr>
+                <th style="width: 40px;"><input type="checkbox" id="libSelectAll"></th>
+                <th>Material Name</th>
+                <th>Category &amp; Tier</th>
+                <th>SMILES</th>
+                <th>MW</th>
+                <th>CAS / Supplier</th>
+                <th style="width: 220px; text-align: right;">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="libTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       VIEW 4: BATCH MULTI-SCENT SUITE (OPENED FROM DASHBOARD)
+       ========================================================= -->
+  <section class="app-view" id="viewBatch">
+    <div class="subview-topbar">
+      <div class="subview-title-group">
+        <button type="button" class="btn-secondary btn-sm" id="batchBackToDashBtn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+          </svg>
+          <span>Dashboard</span>
+        </button>
+        <div>
+          <h1>Multi-Scent Batch Suite</h1>
+          <p class="view-subtitle">Load and evaluate multiple formulations simultaneously across calibration panels and substrates.</p>
+        </div>
+      </div>
+      <div class="view-actions">
+        <button type="button" class="btn-secondary" id="batchSaveAllBtn" style="display: none;">Save All to Dashboard</button>
+      </div>
+    </div>
+
+    <div class="view-container-full">
+      <div class="batch-layout">
+        <div class="card">
+          <div class="panel-header">
+            <h2>Formulation Suite Input (JSON)</h2>
+            <div class="sample-btn-group">
+              <button type="button" class="btn-secondary btn-sm batch-sample-btn" data-sample="chypre">Chypre Sample</button>
+              <button type="button" class="btn-secondary btn-sm batch-sample-btn" data-sample="suite5">Multi-Scent Suite</button>
+              <label class="btn-secondary btn-sm file-btn">
+                Upload .json
+                <input type="file" id="batchFileInput" accept=".json,application/json" style="display: none;">
+              </label>
+            </div>
+          </div>
+
+          <textarea id="batchJsonInput" class="code-textarea" rows="12" spellcheck="false" placeholder="Paste single formula array or multi-scent JSON suite..."></textarea>
+
+          <div class="batch-controls-row">
+            <div class="form-group-inline">
+              <label for="batchSubstrateSelect">Default Substrate</label>
+              <select id="batchSubstrateSelect" class="select-field">
+                <option value="blotter" selected>Blotter (25°C)</option>
+                <option value="skin">Skin (32°C)</option>
+                <option value="glass">Glass</option>
+              </select>
+            </div>
+            <button type="button" class="btn-primary" id="runBatchEvalBtn">Run Batch Evaluation</button>
+          </div>
+
+          <div class="batch-observers-section">
+            <div class="observers-header-row">
+              <span class="field-label-inline">Evaluation Observers (<span id="selectedObsCount">0</span> selected)</span>
+              <div class="observer-filter-buttons">
+                <button type="button" class="btn-obs-filter active" data-filter="all">All</button>
+                <button type="button" class="btn-obs-filter" data-filter="perfumers">Perfumers</button>
+                <button type="button" class="btn-obs-filter" data-filter="dream">Human Panel</button>
+                <button type="button" class="btn-obs-filter" data-filter="anosmic">Specific Anosmia</button>
+                <button type="button" class="btn-obs-filter" data-filter="clear">Clear</button>
+              </div>
+            </div>
+            <div class="batch-observer-list" id="batchObserverList"></div>
+          </div>
+        </div>
+
+        <div class="card" id="batchResultsWrap" style="display: none;">
+          <div class="batch-suite-nav" id="batchSuiteNav" style="display: none;">
+            <span class="count-badge" id="suiteCountBadge">0 Scents</span>
+            <div class="suite-pills" id="suitePillsWrap"></div>
+          </div>
+
+          <div class="batch-results-tabs">
+            <button type="button" class="batch-tab active" data-tab="matrix">Observer Matrix</button>
+            <button type="button" class="batch-tab" data-tab="biophysics">Biophysics Telemetry</button>
+            <button type="button" class="batch-tab" data-tab="raw-json">Raw JSON</button>
+            <div style="flex: 1;"></div>
+            <button type="button" class="btn-secondary btn-sm" id="applyToStudioBtn">Open in Studio</button>
+            <button type="button" class="btn-secondary btn-sm" id="downloadBatchJsonBtn">Download JSON</button>
+          </div>
+
+          <div class="batch-tab-content active" id="tabMatrixContent">
+            <div class="table-scroll" id="matrixTableWrap"></div>
+          </div>
+          <div class="batch-tab-content" id="tabBiophysicsContent">
+            <div class="table-scroll" id="biophysicsTableWrap"></div>
+          </div>
+          <div class="batch-tab-content" id="tabRawJsonContent">
+            <pre class="raw-json-viewer" id="rawJsonViewer"></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MODALS
+       ========================================================= -->
+
+  <!-- Formulation Configuration Popup Modal -->
+  <div class="modal-overlay" id="scentConfigModal">
+    <div class="modal-content" style="max-width: 620px;">
+      <div class="modal-header-row">
+        <h3>Formulation Configuration</h3>
+        <button type="button" class="modal-close-icon" id="closeConfigModalBtn">&times;</button>
+      </div>
+      <div class="form-grid-2">
+        <div class="form-group">
+          <label for="scentAppType">Application Category</label>
+          <select id="scentAppType" class="select-field">
+            <option value="fine_fragrance">Fine Fragrance (Perfume)</option>
+            <option value="personal_care">Personal Care &amp; Cosmetics</option>
+            <option value="home_care">Home &amp; Air Care</option>
+            <option value="industrial_odorant">Industrial / Safety Odorant (e.g., LPG)</option>
+            <option value="aroma_chemical">Aroma Chemical / Raw Material</option>
+            <option value="custom">Custom Application</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="scentGender">Target Gender (Optional)</label>
+          <select id="scentGender" class="select-field">
+            <option value="unspecified">Not Specified</option>
+            <option value="unisex">Unisex</option>
+            <option value="feminine">Feminine</option>
+            <option value="masculine">Masculine</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="scentAgeGroup">Target Age Group (Optional)</label>
+          <select id="scentAgeGroup" class="select-field">
+            <option value="unspecified">Not Specified</option>
+            <option value="youth">Youth (13–24)</option>
+            <option value="adult">Adult (25–44)</option>
+            <option value="mature">Mature (45+)</option>
+            <option value="all">All Age Groups</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="observerSelect">Calibration Lexicon</label>
+          <select id="observerSelect" class="select-field">
+            <option value="multi_source" selected>Universal Multi-Source Ensemble</option>
+            <option value="tgsc_substantivity">Perfumer Substantivity Pyramid</option>
+            <option value="dream_consensus">Human Consensus Panel</option>
+            <option value="attar_natural">Traditional Natural Distillation</option>
+          </select>
+        </div>
+        <div class="form-group form-span-2">
+          <label for="scentDescInput">Formulation Notes / Brief (Optional)</label>
+          <input type="text" id="scentDescInput" class="input-field" placeholder="Project brief, safety notes, or target olfactory direction...">
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-primary" id="doneConfigModalBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dashboard Formulation Details Popup Modal (via 3-dots) -->
+  <div class="modal-overlay" id="scentDetailsModal">
+    <div class="modal-content" style="max-width: 560px;">
+      <div class="modal-header-row">
+        <h3 id="scentDetailsTitle">Formulation Details</h3>
+        <button type="button" class="modal-close-icon" id="closeDetailsModalBtn">&times;</button>
+      </div>
+      <div id="scentDetailsBody" class="details-modal-body"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="detailsCloseBtn">Close</button>
+        <button type="button" class="btn-primary" id="detailsOpenStudioBtn">Open in Studio</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add / Edit Lab Material Modal -->
+  <div class="modal-overlay" id="labMaterialModal">
+    <div class="modal-content" style="max-width: 540px;">
+      <div class="modal-header-row">
+        <h3 id="labModalTitle">Register Lab Material</h3>
+        <button type="button" class="modal-close-icon" id="closeLabModalBtn">&times;</button>
+      </div>
+      <div class="form-grid-2">
+        <div class="form-group">
+          <label for="labMatName">Custom Lab Name *</label>
+          <input type="text" id="labMatName" class="input-field" placeholder="e.g. Rose Water Batch #4">
+        </div>
+        <div class="form-group">
+          <label for="labMatTier">Volatility Tier</label>
+          <select id="labMatTier" class="select-field">
+            <option value="top">Top Note</option>
+            <option value="heart" selected>Heart Note</option>
+            <option value="base">Base Note</option>
+          </select>
+        </div>
+        <div class="form-group form-span-2">
+          <label for="labMatSmiles">SMILES Structure *</label>
+          <div class="input-with-btn">
+            <input type="text" id="labMatSmiles" class="input-field mono" placeholder="e.g. OCCc1ccccc1">
+            <button type="button" class="btn-secondary btn-sm" id="validateSmilesBtn">Validate</button>
+          </div>
+          <div id="smilesValidationInfo" class="field-hint"></div>
+        </div>
+        <div class="form-group">
+          <label for="labMatCategory">Category</label>
+          <input type="text" id="labMatCategory" class="input-field" placeholder="e.g. Natural Hydrosol, Ester, LPG">
+        </div>
+        <div class="form-group">
+          <label for="labMatCas">CAS Number</label>
+          <input type="text" id="labMatCas" class="input-field" placeholder="e.g. 60-12-8">
+        </div>
+        <div class="form-group">
+          <label for="labMatSupplier">Supplier / Lab Source</label>
+          <input type="text" id="labMatSupplier" class="input-field" placeholder="e.g. Internal Synthesis">
+        </div>
+        <div class="form-group">
+          <label for="labMatCost">Cost ($ / kg)</label>
+          <input type="number" step="0.01" id="labMatCost" class="input-field" placeholder="Optional">
+        </div>
+        <div class="form-group form-span-2">
+          <label for="labMatNotes">Olfactory / Handling Notes</label>
+          <input type="text" id="labMatNotes" class="input-field" placeholder="Dilution, stability, or safety notes...">
+        </div>
+      </div>
+      <div id="labModalError" class="inline-error" style="display: none;"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="cancelLabModalBtn">Cancel</button>
+        <button type="button" class="btn-primary" id="saveLabModalBtn">Save Material</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Use Material in Scent Picker Modal -->
+  <div class="modal-overlay" id="useMaterialModal">
+    <div class="modal-content" style="max-width: 500px;">
+      <div class="modal-header-row">
+        <h3>Use Material in Formulation</h3>
+        <button type="button" class="modal-close-icon" id="closeUseMatModalBtn">&times;</button>
+      </div>
+      <div id="useMatPreview" class="use-mat-preview"></div>
+      <div class="form-group" style="margin-top: 0.75rem;">
+        <label for="useMatScentSearch">Choose a target formulation</label>
+        <div class="search-input-wrap">
+          <svg class="search-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+          </svg>
+          <input type="text" id="useMatScentSearch" class="input-field search-input-padded" placeholder="Filter saved formulations...">
+        </div>
+      </div>
+      <div id="useMatScentList" class="use-mat-scent-list"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="cancelUseMatModalBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Ingredient to Formula Modal -->
+  <div class="modal-overlay" id="addMoleculeModal">
+    <div class="modal-content" style="max-width: 480px;">
+      <div class="modal-header-row">
+        <h3>Add Ingredient to Formulation</h3>
+        <button type="button" class="modal-close-icon" id="closeAddModalBtn">&times;</button>
+      </div>
+      <div class="form-group">
+        <label for="customMolName">Material Name *</label>
+        <input type="text" id="customMolName" class="input-field" placeholder="e.g. Lab Rose Water">
+      </div>
+      <div class="form-group">
+        <label for="customMolSmiles">SMILES String *</label>
+        <input type="text" id="customMolSmiles" class="input-field mono" placeholder="e.g. OCCc1ccccc1">
+      </div>
+      <div class="form-group">
+        <label for="customMolTier">Volatility Tier</label>
+        <select id="customMolTier" class="select-field">
+          <option value="top">Top Note</option>
+          <option value="heart" selected>Heart Note</option>
+          <option value="base">Base Note</option>
+        </select>
+      </div>
+      <label class="checkbox-inline" style="margin-top: 0.4rem;">
+        <input type="checkbox" id="saveToLabLibCheck" checked>
+        <span>Also save to Lab Material Library for future formulations</span>
+      </label>
+      <div id="addModalError" class="inline-error" style="display: none; margin-top: 0.6rem;"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="cancelAddModalBtn">Cancel</button>
+        <button type="button" class="btn-primary" id="confirmAddMolBtn">Add to Formula</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Import Custom Formula JSON Modal -->
+  <div class="modal-overlay" id="loadFormulaModal">
+    <div class="modal-content" style="max-width: 540px;">
+      <div class="modal-header-row">
+        <h3>Import Formula JSON</h3>
+        <button type="button" class="modal-close-icon" id="closeLoadFormulaBtn">&times;</button>
+      </div>
+      <div class="form-group">
+        <label for="loadFormulaFileInput">Upload .json File (Optional)</label>
+        <input type="file" id="loadFormulaFileInput" accept=".json,application/json">
+      </div>
+      <div class="form-group">
+        <label for="loadFormulaJsonInput">Formula JSON Array</label>
+        <textarea id="loadFormulaJsonInput" class="code-textarea" rows="9" spellcheck="false" placeholder='[{"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 50}, {"name": "Coumarin", "smiles": "O=C1OC2=CC=CC=C2C=C1", "quantity_pct": 50}]'></textarea>
+      </div>
+      <div id="loadFormulaError" class="inline-error" style="display: none;"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="cancelLoadFormulaBtn">Cancel</button>
+        <button type="button" class="btn-primary" id="confirmLoadFormulaBtn">Import Formula</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/assets/chart.js"></script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

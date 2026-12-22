@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Rust / AuraSense Studio build artifacts
+aurasense_studio/target/
+
+# Model checkpoints & large data caches (host on Hugging Face / Git LFS)
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.onnx
+*.bak
+*_bak
+*_backup
+*.backup
+*.zip
+*.tar.gz
+*.mp4
+*.so
+
+# Local databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Raw datasets & copyrighted PDFs
+*.pdf
+*.sdf
+*.csv
+olfactory_data_extracted/formulas.json
+olfactory_data_extracted/formulas.jsonl
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

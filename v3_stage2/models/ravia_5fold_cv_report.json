@@ -1,0 +1,38 @@
+{
+  "n_oof_pairs": 195,
+  "oof_pearson_r": 0.2871,
+  "oof_spearman_rho": 0.3111,
+  "oof_mae": 0.4123,
+  "folds": [
+    {
+      "fold": 0,
+      "n_pairs": 75,
+      "pearson_r": 0.5352072188498941,
+      "spearman_rho": 0.47940256045519203
+    },
+    {
+      "fold": 1,
+      "n_pairs": 50,
+      "pearson_r": 0.29738070690863316,
+      "spearman_rho": 0.2599342121808575
+    },
+    {
+      "fold": 2,
+      "n_pairs": 42,
+      "pearson_r": 0.2237091018002837,
+      "spearman_rho": 0.18272425249169436
+    },
+    {
+      "fold": 3,
+      "n_pairs": 19,
+      "pearson_r": 0.6003236166981867,
+      "spearman_rho": 0.5105263157894736
+    },
+    {
+      "fold": 4,
+      "n_pairs": 9,
+      "pearson_r": 0.6595114585276085,
+      "spearman_rho": 0.45
+    }
+  ]
+}

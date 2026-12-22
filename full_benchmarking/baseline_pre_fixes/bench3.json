@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "suite3_case_01",
+    "title": "Zesty Orange Terpene to Sweet Vanilla Base Crossover",
+    "crossover_type": "sharp_top_to_base",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "d-Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 60
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 40
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "d-Limonene",
+      "broad": ["Citrus Top Note"],
+      "precise": ["freshly peeled orange rind", "sparkling terpene"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 8.0,
+      "dominant_molecule": "Vanillin",
+      "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"],
+      "precise": ["creamy vanilla pod", "powdery sweet confection"]
+    },
+    "expected_crossover_window_hours": [0.5, 2.0],
+    "physical_rationale": "d-Limonene exhibits a high vapor pressure (~1.5 mmHg at 25°C) that floods the initial headspace before rapidly evaporating, leaving the low-volatility, low-threshold Vanillin (~0.0001 mmHg) to dominate the drydown."
+  },
+  {
+    "id": "suite3_case_02",
+    "title": "Juicy Pineapple Ester to Warm Coumarin Hay Crossover",
+    "crossover_type": "sharp_top_to_base",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Ethyl Butyrate",
+        "smiles": "CCCC(=O)OCC",
+        "quantity_pct": 50
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+        "quantity_pct": 50
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Ethyl Butyrate",
+      "broad": ["Fruity Fresh Note"],
+      "precise": ["overripe juicy pineapple", "ethereal tuttifrutti ester"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 6.0,
+      "dominant_molecule": "Coumarin",
+      "broad": ["Tonka / Coumarin Note", "Gourmand / Sweet Note"],
+      "precise": ["new-mown hay", "roasted almond tonka bean"]
+    },
+    "expected_crossover_window_hours": [0.25, 1.0],
+    "physical_rationale": "Ethyl Butyrate's extreme volatility (~15 mmHg) creates an immediate explosive fruity burst that depletes from the blotter within minutes, uncovering the crystalline tenacity of Coumarin."
+  },
+  {
+    "id": "suite3_case_03",
+    "title": "Crisp Cut Grass to Velvety Macrocyclic Musk Crossover",
+    "crossover_type": "sharp_top_to_base",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 55
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "cis-3-Hexenol",
+      "broad": ["Green / Herbal Note"],
+      "precise": ["freshly crushed green leaves", "sharp wet grass"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 10.0,
+      "dominant_molecule": "Ethylene Brassylate",
+      "broad": ["Musky / Animalic Note"],
+      "precise": ["clean powdery laundry musk", "sweet ambrette-like warmth"]
+    },
+    "expected_crossover_window_hours": [0.5, 2.5],
+    "physical_rationale": "Small six-carbon cis-3-Hexenol volatilizes rapidly due to low molecular weight (100.16 g/mol), whereas the 17-membered macrocycle Ethylene Brassylate (270.36 g/mol) persists for days with minimal mass loss."
+  },
+  {
+    "id": "suite3_case_04",
+    "title": "Sparkling Bergamot Acetate to Dry Ambergris Ambroxan Crossover",
+    "crossover_type": "sharp_top_to_base",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 65
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)C)C)C)C",
+        "quantity_pct": 35
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Linalyl Acetate",
+      "broad": ["Citrus Top Note", "Green / Herbal Note"],
+      "precise": ["fresh bergamot peel", "petitgrain lavender ester"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 12.0,
+      "dominant_molecule": "Ambroxan",
+      "broad": ["Woody Base Note", "Balsamic / Amber Note"],
+      "precise": ["dry mineral ambergris", "warm velvety cedarwood"]
+    },
+    "expected_crossover_window_hours": [1.5, 4.0],
+    "physical_rationale": "Linalyl Acetate dominates the initial evaporation flux via higher vapor pressure, then yields to tricyclic ether Ambroxan as the monoterpene ester depletes below its odor activity threshold."
+  },
+  {
+    "id": "suite3_case_05",
+    "title": "Metallic Citrus Aldehyde to Creamy Sandalwood Alcohol Crossover",
+    "crossover_type": "sharp_top_to_base",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Octanal",
+        "smiles": "CCCCCCCC=O",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Santalol",
+        "smiles": "CC(=CCC1C2(CC1C(C2)C=C(C)CO)C)C",
+        "quantity_pct": 60
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Octanal",
+      "broad": ["Aldehydic / Sparkling Note", "Citrus Top Note"],
+      "precise": ["waxy orange rind", "effervescent soapy aldehyde"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 12.0,
+      "dominant_molecule": "Santalol",
+      "broad": ["Woody Base Note"],
+      "precise": ["milky Mysore sandalwood", "smooth balsamic heartwood"]
+    },
+    "expected_crossover_window_hours": [1.0, 3.0],
+    "physical_rationale": "Aliphatic C8 aldehyde Octanal has a four-order-of-magnitude higher vapor pressure than sesquiterpenoid Santalol, driving complete headspace inversion within 3 hours."
+  },
+  {
+    "id": "suite3_case_06",
+    "title": "Eucalyptus Camphoraceous Top to Dark Earthy Patchouli Crossover",
+    "crossover_type": "sharp_top_to_base",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC1(C2CCC(O1)(CC2)C)C",
+        "quantity_pct": 55
+      },
+      {
+        "name": "Patchoulol",
+        "smiles": "CC1CCC2(C1C3C(CC2)(C(CC3)(C)C)O)C",
+        "quantity_pct": 45
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Eucalyptol",
+      "broad": ["Green / Herbal Note"],
+      "precise": ["cooling eucalyptus leaf", "diffusive medicinal rosemary"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 8.0,
+      "dominant_molecule": "Patchoulol",
+      "broad": ["Earthy / Patchouli Note", "Woody Base Note"],
+      "precise": ["damp forest floor", "rich aged patchouli leaf"]
+    },
+    "expected_crossover_window_hours": [0.5, 2.0],
+    "physical_rationale": "Bicyclic monoterpene ether Eucalyptol (~1.9 mmHg) flashes off rapidly due to lack of hydrogen bonding, leaving tricyclic sesquiterpene alcohol Patchoulol to anchor the late drydown."
+  },
+  {
+    "id": "suite3_case_07",
+    "title": "Crisp Banana-Pear Ester to Smoked Birch Tar Phenol Crossover",
+    "crossover_type": "sharp_top_to_base",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 70
+      },
+      {
+        "name": "Guaiacol",
+        "smiles": "COC1=CC=CC=C1O",
+        "quantity_pct": 30
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Isoamyl Acetate",
+      "broad": ["Fruity Fresh Note"],
+      "precise": ["sweet banana candy", "juicy Bartlett pear drop"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 6.0,
+      "dominant_molecule": "Guaiacol",
+      "broad": ["Leather / Smoky Note", "Spicy Warm Note"],
+      "precise": ["smoky campfire wood", "phenolic Russian leather"]
+    },
+    "expected_crossover_window_hours": [0.3, 1.2],
+    "physical_rationale": "Isoamyl Acetate's high vapor pressure (~5.6 mmHg) masks the phenolic base initially before evaporating completely, allowing Guaiacol's low odor detection threshold and higher boiling point to take over."
+  },
+  {
+    "id": "suite3_case_08",
+    "title": "Resinous Pine Terpene to Cotton Candy Maltol Crossover",
+    "crossover_type": "sharp_top_to_base",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "alpha-Pinene",
+        "smiles": "CC1=CCC2CC1C2(C)C",
+        "quantity_pct": 60
+      },
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCC1=C(C(=O)C=CO1)O",
+        "quantity_pct": 40
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "alpha-Pinene",
+      "broad": ["Green / Herbal Note", "Woody Base Note"],
+      "precise": ["crushed pine needles", "sharp turpentine resin"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 8.0,
+      "dominant_molecule": "Ethyl Maltol",
+      "broad": ["Gourmand / Sweet Note"],
+      "precise": ["spun cotton candy", "caramelized burnt sugar"]
+    },
+    "expected_crossover_window_hours": [0.4, 1.5],
+    "physical_rationale": "Non-polar hydrocarbon alpha-Pinene (~4.75 mmHg) escapes the substrate within an hour, transitioning smoothly into the polar, hydrogen-bonded pyrone Ethyl Maltol."
+  },
+  {
+    "id": "suite3_case_09",
+    "title": "Floral-Woody Linalool Top-Heart to Deep Rose Geraniol Heart Crossover",
+    "crossover_type": "subtle_adjacent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 55
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCCC(=CCO)C)C",
+        "quantity_pct": 45
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Linalool",
+      "broad": ["Floral Heart Note", "Citrus Top Note"],
+      "precise": ["fresh lavender-bergamot", "light coriander floral"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 5.0,
+      "dominant_molecule": "Geraniol",
+      "broad": ["Rose / Rosy Note", "Floral Heart Note"],
+      "precise": ["sweet red rose petal", "warm palmarosa geranium"]
+    },
+    "expected_crossover_window_hours": [1.5, 3.5],
+    "physical_rationale": "Although both are structural isomers (C10H18O), tertiary alcohol Linalool is sterically hindered in hydrogen bonding and boils ~30°C lower than primary alcohol Geraniol, causing a gradual top-heart to deep-heart transition."
+  },
+  {
+    "id": "suite3_case_10",
+    "title": "Leafy Green Hexenol to Radiant Jasmine Hedione Crossover",
+    "crossover_type": "subtle_adjacent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 60
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "cis-3-Hexenol",
+      "broad": ["Green / Herbal Note"],
+      "precise": ["dewy cut grass stem", "crisp green tomato leaf"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 4.0,
+      "dominant_molecule": "Hedione",
+      "broad": ["Floral Heart Note"],
+      "precise": ["transparent airy jasmine", "luminous magnolia blossom"]
+    },
+    "expected_crossover_window_hours": [0.75, 2.0],
+    "physical_rationale": "Top-note cis-3-Hexenol provides high initial vapor concentration before exhausting its reservoir, passing dominance to the mid-volatility cyclopentanone ester Hedione in the heart phase."
+  },
+  {
+    "id": "suite3_case_11",
+    "title": "Zesty Lemon Citral to Warm Clove Eugenol Crossover",
+    "crossover_type": "subtle_adjacent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Geranial",
+        "smiles": "CC(=CCCC(=CC=O)C)C",
+        "quantity_pct": 60
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 40
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Geranial",
+      "broad": ["Citrus Top Note", "Green / Herbal Note"],
+      "precise": ["crushed lemongrass stalk", "sharp lemon verbena"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 6.0,
+      "dominant_molecule": "Eugenol",
+      "broad": ["Spicy Warm Note"],
+      "precise": ["warm dried clove bud", "spicy carnation petal"]
+    },
+    "expected_crossover_window_hours": [1.5, 3.5],
+    "physical_rationale": "Monoterpene aldehyde Geranial (~0.09 mmHg) evaporates roughly four times faster than aromatic methoxyphenol Eugenol (~0.02 mmHg), shifting the profile from citrus heart to spicy heart-base."
+  },
+  {
+    "id": "suite3_case_12",
+    "title": "Honeyed Rose Phenethyl Alcohol to Violet-Woody Beta-Ionone Crossover",
+    "crossover_type": "subtle_adjacent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Phenethyl Alcohol",
+        "smiles": "C1=CC=C(C=C1)CCO",
+        "quantity_pct": 65
+      },
+      {
+        "name": "beta-Ionone",
+        "smiles": "CC1=C(CCCC1(C)C)/C=C/C(=O)C",
+        "quantity_pct": 35
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Phenethyl Alcohol",
+      "broad": ["Rose / Rosy Note", "Floral Heart Note"],
+      "precise": ["dewy rose water", "soft honeyed hyacinth"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 6.0,
+      "dominant_molecule": "beta-Ionone",
+      "broad": ["Floral Heart Note", "Woody Base Note"],
+      "precise": ["powdery sweet violet", "warm cedar-raspberry wood"]
+    },
+    "expected_crossover_window_hours": [2.0, 4.5],
+    "physical_rationale": "Phenethyl Alcohol has higher vapor pressure (~0.087 mmHg) than norisoprenoid beta-Ionone (~0.017 mmHg), allowing the rosy alcohol to lead early before beta-Ionone's ultra-low odor threshold prevails."
+  },
+  {
+    "id": "suite3_case_13",
+    "title": "Grape Blossom Methyl Anthranilate to Creamy Heliotropin Crossover",
+    "crossover_type": "subtle_adjacent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Methyl Anthranilate",
+        "smiles": "COC(=O)C1=CC=CC=C1N",
+        "quantity_pct": 50
+      },
+      {
+        "name": "Heliotropin",
+        "smiles": "C1OC2=C(O1)C=C(C=C2)C=O",
+        "quantity_pct": 50
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Methyl Anthranilate",
+      "broad": ["Floral Heart Note", "Fruity Fresh Note"],
+      "precise": ["Concord grape skin", "heavy orange blossom absolute"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 8.0,
+      "dominant_molecule": "Heliotropin",
+      "broad": ["Floral Heart Note", "Gourmand / Sweet Note"],
+      "precise": ["powdery almond marzipan", "cherry pie heliotrope flower"]
+    },
+    "expected_crossover_window_hours": [2.5, 5.5],
+    "physical_rationale": "Intramolecular hydrogen bonding in Methyl Anthranilate increases its relative volatility compared to intermolecularly associated crystalline Heliotropin, yielding a heart-to-late-heart crossover."
+  },
+  {
+    "id": "suite3_case_14",
+    "title": "Green Apple-Rose Damascone to Velvety Cashmeran Wood Crossover",
+    "crossover_type": "subtle_adjacent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "alpha-Damascone",
+        "smiles": "CC1=CCCC(C1C(=O)/C=C/C)(C)C",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Cashmeran",
+        "smiles": "CC1CC(C2=C1C(=O)CCC2(C)C)(C)C",
+        "quantity_pct": 60
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "alpha-Damascone",
+      "broad": ["Fruity Fresh Note", "Rose / Rosy Note"],
+      "precise": ["baked green apple", "jammy plum rose"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 10.0,
+      "dominant_molecule": "Cashmeran",
+      "broad": ["Woody Base Note", "Musky / Animalic Note"],
+      "precise": ["warm cashmere sweater", "spicy resinous pine-musk"]
+    },
+    "expected_crossover_window_hours": [3.0, 6.0],
+    "physical_rationale": "Both molecules occupy the heart-to-base boundary, but alpha-Damascone evaporates faster from cellulose fibers than the bicyclic indanone Cashmeran, shifting from fruity-rose to musky-wood."
+  },
+  {
+    "id": "suite3_case_15",
+    "title": "Soapy Aldehyde C12 MNA to Creamy Peach C14 Lactone Crossover",
+    "crossover_type": "subtle_adjacent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "2-Methylundecanal",
+        "smiles": "CCCCCCCCCC(C)C=O",
+        "quantity_pct": 45
+      },
+      {
+        "name": "gamma-Undecalactone",
+        "smiles": "CCCCCCCC1CCC(=O)O1",
+        "quantity_pct": 55
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "2-Methylundecanal",
+      "broad": ["Aldehydic / Sparkling Note", "Citrus Top Note"],
+      "precise": ["metallic cold incense", "waxy amber-tangerine peel"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 8.0,
+      "dominant_molecule": "gamma-Undecalactone",
+      "broad": ["Fruity Fresh Note", "Gourmand / Sweet Note"],
+      "precise": ["lactonic fuzzy peach skin", "creamy coconut-apricot"]
+    },
+    "expected_crossover_window_hours": [2.0, 4.5],
+    "physical_rationale": "Branched C12 aldehyde 2-Methylundecanal has a lower dipole moment and higher volatility than cyclic ester gamma-Undecalactone, creating a clean transition from sparkling aldehyde to lactonic peach."
+  },
+  {
+    "id": "suite3_case_16",
+    "title": "Trace Roasted Popcorn Pyrazine to Smooth Cedar-Sandalwood Crossover",
+    "crossover_type": "ratio_driven",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "2-Acetylpyrazine",
+        "smiles": "CC(=O)C1=NC=CN=C1",
+        "quantity_pct": 2
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CC(C(C2)(C)C)(CC3)O",
+        "quantity_pct": 98
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "2-Acetylpyrazine",
+      "broad": ["Nutty / Pyrazine Note", "Gourmand / Sweet Note"],
+      "precise": ["buttered roasted popcorn", "toasted hazelnut crust"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 6.0,
+      "dominant_molecule": "Cedrol",
+      "broad": ["Woody Base Note"],
+      "precise": ["dry pencil-shaving Virginia cedar", "austere library wood"]
+    },
+    "expected_crossover_window_hours": [0.8, 2.5],
+    "physical_rationale": "Despite comprising only 2% of the formula, 2-Acetylpyrazine's sub-ppb odor threshold and higher volatility give it an overwhelming initial Odor Activity Value before its tiny mass reservoir is exhausted, revealing the 98% Cedrol bulk."
+  },
+  {
+    "id": "suite3_case_17",
+    "title": "Bulk Citronellol Rose to Potent Raspberry Ketone Base Crossover",
+    "crossover_type": "ratio_driven",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Citronellol",
+        "smiles": "CC(CCC=C(C)C)CCO",
+        "quantity_pct": 85
+      },
+      {
+        "name": "Raspberry Ketone",
+        "smiles": "CC(=O)CCC1=CC=C(C=C1)O",
+        "quantity_pct": 15
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Citronellol",
+      "broad": ["Rose / Rosy Note", "Citrus Top Note"],
+      "precise": ["fresh geranium rose leaf", "clean citronella floral"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 10.0,
+      "dominant_molecule": "Raspberry Ketone",
+      "broad": ["Fruity Fresh Note", "Gourmand / Sweet Note"],
+      "precise": ["sweet raspberry jam", "crystallized red berry sugar"]
+    },
+    "expected_crossover_window_hours": [3.0, 6.0],
+    "physical_rationale": "An 85% mole-fraction advantage allows mid-volatility Citronellol to dominate early headspace, while the 15% phenolic Raspberry Ketone outlasts it due to near-zero vapor pressure and potent base tenacity."
+  },
+  {
+    "id": "suite3_case_18",
+    "title": "Trace Marine Calone Breeze to Heavy Benzoin-Vanilla Crossover",
+    "crossover_type": "ratio_driven",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Calone",
+        "smiles": "CC1=CC2=C(C=C1)OCC(=O)CO2",
+        "quantity_pct": 3
+      },
+      {
+        "name": "Ethyl Vanillin",
+        "smiles": "CCOC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 97
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Calone",
+      "broad": ["Marine / Aquatic Note"],
+      "precise": ["ozonic sea spray", "fresh watermelon rind"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 8.0,
+      "dominant_molecule": "Ethyl Vanillin",
+      "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"],
+      "precise": ["rich dark chocolate vanilla", "intense benzoin custard"]
+    },
+    "expected_crossover_window_hours": [1.5, 4.0],
+    "physical_rationale": "At 3%, Calone's ultra-low threshold (0.03 ng/L) and higher vapor pressure project a crisp marine top-heart, but its small absolute mass depletes within a few hours, ceding the headspace to the 97% Ethyl Vanillin reservoir."
+  },
+  {
+    "id": "suite3_case_19",
+    "title": "High-Load Lavender Terpene to Potent Oakmoss Phenolic Crossover",
+    "crossover_type": "ratio_driven",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Beta-Caryophyllene",
+        "smiles": "CC1=CCCC(=C)C2CC(C2CC1)(C)C",
+        "quantity_pct": 90
+      },
+      {
+        "name": "Evernyl",
+        "smiles": "CC1=CC(=C(C(=C1C(=O)OC)O)C)OC",
+        "quantity_pct": 10
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Beta-Caryophyllene",
+      "broad": ["Spicy Warm Note", "Woody Base Note"],
+      "precise": ["dry cracked black pepper", "terpenic clove stem"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 10.0,
+      "dominant_molecule": "Evernyl",
+      "broad": ["Earthy / Patchouli Note", "Woody Base Note"],
+      "precise": ["dry lichen oakmoss", "inky forest bark"]
+    },
+    "expected_crossover_window_hours": [2.0, 5.0],
+    "physical_rationale": "90% sesquiterpene hydrocarbon Beta-Caryophyllene saturates the early air phase via Raoult's Law before evaporating, leaving the 10% low-volatility phenolic ester Evernyl to dominate the late drydown."
+  },
+  {
+    "id": "suite3_case_20",
+    "title": "Trace Green Galbanum Ketone to Creamy Lactonic Sandalwood Crossover",
+    "crossover_type": "ratio_driven",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "1-Octen-3-one",
+        "smiles": "CCCCCC(=O)C=C",
+        "quantity_pct": 1
+      },
+      {
+        "name": "Javanol",
+        "smiles": "CC1CC(C2C1C2(C)C)C(C)CC3CC(CO3)(C)O",
+        "quantity_pct": 99
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "1-Octen-3-one",
+      "broad": ["Earthy / Patchouli Note", "Green / Herbal Note"],
+      "precise": ["freshly sliced button mushroom", "metallic damp forest soil"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 4.0,
+      "dominant_molecule": "Javanol",
+      "broad": ["Woody Base Note"],
+      "precise": ["radiant creamy sandalwood", "modern milky cedar-rose"]
+    },
+    "expected_crossover_window_hours": [0.3, 1.0],
+    "physical_rationale": "1-Octen-3-one has a picogram-level odor threshold and high volatility that overwhelms the headspace at 1% concentration until its trace mass vanishes, unveiling the tenacious 99% Javanol base."
+  },
+  {
+    "id": "suite3_case_21",
+    "title": "Cold-Delayed Sweet Orange to Cinnamon Spice Crossover at 15°C",
+    "crossover_type": "temp_shifted",
+    "crossover_expected": true,
+    "temp_celsius": 15.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Myrcene",
+        "smiles": "CC(=CCCC(=C)C=C)C",
+        "quantity_pct": 50
+      },
+      {
+        "name": "Cinnamaldehyde",
+        "smiles": "C1=CC=C(C=C1)/C=C/C=O",
+        "quantity_pct": 50
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Myrcene",
+      "broad": ["Citrus Top Note", "Green / Herbal Note"],
+      "precise": ["herbaceous mango-citrus peel", "resinous hops leaf"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 8.0,
+      "dominant_molecule": "Cinnamaldehyde",
+      "broad": ["Spicy Warm Note"],
+      "precise": ["warm Ceylon cinnamon bark", "sweet red-hot cassia spice"]
+    },
+    "expected_crossover_window_hours": [2.5, 5.0],
+    "physical_rationale": "At 15.0°C, the Clausius-Clapeyron depression of vapor pressure slows Myrcene evaporation by more than half compared to room temperature, delaying the crossover to Cinnamaldehyde into the 2.5–5.0 hour window."
+  },
+  {
+    "id": "suite3_case_22",
+    "title": "Cold-Delayed Green Pear Ester to Floral Jasmine Indole Crossover at 15°C",
+    "crossover_type": "temp_shifted",
+    "crossover_expected": true,
+    "temp_celsius": 15.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Hexyl Acetate",
+        "smiles": "CCCCCCOC(=O)C",
+        "quantity_pct": 60
+      },
+      {
+        "name": "Indole",
+        "smiles": "C1=CC=C2C(=C1)C=CN2",
+        "quantity_pct": 40
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Hexyl Acetate",
+      "broad": ["Fruity Fresh Note", "Green / Herbal Note"],
+      "precise": ["crisp green Anjou pear", "fruity apple blossom"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 10.0,
+      "dominant_molecule": "Indole",
+      "broad": ["Floral Heart Note", "Musky / Animalic Note"],
+      "precise": ["narcotic night-blooming jasmine", "heady animalic white floral"]
+    },
+    "expected_crossover_window_hours": [3.0, 6.0],
+    "physical_rationale": "Chilled ambient temperature (15.0°C) suppresses the sublimation of crystalline Indole and extends the lifetime of liquid Hexyl Acetate, shifting crossover significantly later than at standard 22°C."
+  },
+  {
+    "id": "suite3_case_23",
+    "title": "Skin-Warmth Accelerated Lavender to Tonka Crossover at 32°C",
+    "crossover_type": "temp_shifted",
+    "crossover_expected": true,
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 50
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+        "quantity_pct": 50
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Linalool",
+      "broad": ["Floral Heart Note", "Green / Herbal Note"],
+      "precise": ["aromatic French lavender", "fresh bergamot-rosewood"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 3.0,
+      "dominant_molecule": "Coumarin",
+      "broad": ["Tonka / Coumarin Note"],
+      "precise": ["warm skin-heated tonka", "sweet almond fougere base"]
+    },
+    "expected_crossover_window_hours": [0.4, 1.2],
+    "physical_rationale": "At physiological skin temperature (32.0°C), Linalool's evaporation rate more than doubles while skin lipids weakly retain lipophilic Coumarin, accelerating the classic fougère top-to-base crossover to under 1.2 hours."
+  },
+  {
+    "id": "suite3_case_24",
+    "title": "Skin-Warmth Accelerated Grapefruit to Vetiver-Woody Crossover at 32°C",
+    "crossover_type": "temp_shifted",
+    "crossover_expected": true,
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Octanal",
+        "smiles": "CCCCCCCC=O",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Nootkatone",
+        "smiles": "CC1CC(=O)C=C2C1(CC(CC2)C(=C)C)C",
+        "quantity_pct": 55
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Octanal",
+      "broad": ["Citrus Top Note", "Aldehydic / Sparkling Note"],
+      "precise": ["zesty mandarin-orange juice", "sharp aldehydic citrus"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 4.0,
+      "dominant_molecule": "Nootkatone",
+      "broad": ["Woody Base Note", "Citrus Top Note"],
+      "precise": ["bitter dry pomelo pith", "woody vetiver-grapefruit base"]
+    },
+    "expected_crossover_window_hours": [0.3, 0.9],
+    "physical_rationale": "Warm skin at 32.0°C rapidly flashes off C8 aldehyde Octanal while simultaneously boosting the vapor pressure of sesquiterpene ketone Nootkatone above its perception threshold."
+  },
+  {
+    "id": "suite3_case_25",
+    "title": "Thermal-Flash Rose Oxide to Dark Oud-Leather Crossover at 40°C",
+    "crossover_type": "temp_shifted",
+    "crossover_expected": true,
+    "temp_celsius": 40.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Rose Oxide",
+        "smiles": "CC1CCOC(C1)C=C(C)C",
+        "quantity_pct": 50
+      },
+      {
+        "name": "p-Cresol",
+        "smiles": "CC1=CC=C(C=C1)O",
+        "quantity_pct": 50
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Rose Oxide",
+      "broad": ["Rose / Rosy Note", "Green / Herbal Note"],
+      "precise": ["metallic lychee rose", "piercing green geranium"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 2.0,
+      "dominant_molecule": "p-Cresol",
+      "broad": ["Leather / Smoky Note", "Musky / Animalic Note"],
+      "precise": ["smoky equine saddle leather", "barnyard animalic oud"]
+    },
+    "expected_crossover_window_hours": [0.15, 0.5],
+    "physical_rationale": "Elevated desert/heated conditions (40.0°C) drive an ultra-rapid volatilization of cyclic monoterpene ether Rose Oxide within 30 minutes, leaving hydrogen-bonded p-Cresol to dominate the heated headspace."
+  },
+  {
+    "id": "suite3_case_26",
+    "title": "Co-Dominant Rose Alcohols Parallel Evaporation Control",
+    "crossover_type": "control_no_crossover",
+    "crossover_expected": false,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCCC(=CCO)C)C",
+        "quantity_pct": 50
+      },
+      {
+        "name": "Citronellol",
+        "smiles": "CC(CCC=C(C)C)CCO",
+        "quantity_pct": 50
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Co-dominant (Geraniol + Citronellol)",
+      "broad": ["Rose / Rosy Note", "Floral Heart Note"],
+      "precise": ["balanced fresh Bulgarian rose", "sweet floral geranium petal"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 24.0,
+      "dominant_molecule": "Co-dominant (Geraniol + Citronellol)",
+      "broad": ["Rose / Rosy Note", "Floral Heart Note"],
+      "precise": ["soft dried rose petal", "warm rosy floral accord"]
+    },
+    "expected_crossover_window_hours": [],
+    "physical_rationale": "Geraniol and Citronellol have nearly identical molecular weights (154 vs 156 g/mol), boiling points (~225–230°C), and odor thresholds, causing them to co-evaporate at an unchanging headspace ratio without crossing over."
+  },
+  {
+    "id": "suite3_case_27",
+    "title": "Overwhelming Ambroxan Base Dominance Control",
+    "crossover_type": "control_no_crossover",
+    "crossover_expected": false,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)C)C)C)C",
+        "quantity_pct": 98
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 2
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Ambroxan",
+      "broad": ["Woody Base Note", "Balsamic / Amber Note"],
+      "precise": ["radiant mineral ambergris", "dry velvety cedarwood"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 24.0,
+      "dominant_molecule": "Ambroxan",
+      "broad": ["Woody Base Note", "Balsamic / Amber Note"],
+      "precise": ["tenacious dry ambergris", "warm woody skin-scent"]
+    },
+    "expected_crossover_window_hours": [],
+    "physical_rationale": "Ambroxan is present at 98% mass concentration and possesses both a higher vapor pressure and a far lower odor detection threshold than the 2% Ethylene Brassylate, maintaining uninterrupted dominance from 0.1h through 24h."
+  },
+  {
+    "id": "suite3_case_28",
+    "title": "Iso-Volatile Citrus Monoterpenes Co-Evaporation Control",
+    "crossover_type": "control_no_crossover",
+    "crossover_expected": false,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "d-Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 50
+      },
+      {
+        "name": "gamma-Terpinene",
+        "smiles": "CC1=CCC(=CC1)C(C)C",
+        "quantity_pct": 50
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Co-dominant (d-Limonene + gamma-Terpinene)",
+      "broad": ["Citrus Top Note", "Green / Herbal Note"],
+      "precise": ["freshly expressed lemon-lime oil", "zesty herbaceous terpene"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 24.0,
+      "dominant_molecule": "Co-dominant (d-Limonene + gamma-Terpinene)",
+      "broad": ["Citrus Top Note", "Oxidized Byproduct"],
+      "precise": ["faint residual terpene trace", "flat weathered citrus rind"]
+    },
+    "expected_crossover_window_hours": [],
+    "physical_rationale": "Isomeric C10H16 monoterpenes d-Limonene (BP 176°C) and gamma-Terpinene (BP 182°C) exhibit near-identical vapor pressures and activity coefficients, depleting in lockstep without an olfactory flip."
+  },
+  {
+    "id": "suite3_case_29",
+    "title": "Persistent Maltol Gourmand Monopoly Over Trace Benzyl Alcohol Control",
+    "crossover_type": "control_no_crossover",
+    "crossover_expected": false,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCC1=C(C(=O)C=CO1)O",
+        "quantity_pct": 95
+      },
+      {
+        "name": "Benzyl Alcohol",
+        "smiles": "C1=CC=C(C=C1)CO",
+        "quantity_pct": 5
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Ethyl Maltol",
+      "broad": ["Gourmand / Sweet Note"],
+      "precise": ["intense caramelized praline", "warm strawberry cotton candy"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 24.0,
+      "dominant_molecule": "Ethyl Maltol",
+      "broad": ["Gourmand / Sweet Note"],
+      "precise": ["lingering burnt sugar", "sweet toasted marshmallow"]
+    },
+    "expected_crossover_window_hours": [],
+    "physical_rationale": "Benzyl Alcohol has a very weak odor potency (threshold ~10,000 ppb) and is present at only 5%, so the ultra-potent 95% Ethyl Maltol (threshold ~1 ppb) dominates the headspace continuously from initial application through 24 hours."
+  },
+  {
+    "id": "suite3_case_30",
+    "title": "Co-Dominant Vanillic Base Aldehydes Equilibrium Control",
+    "crossover_type": "control_no_crossover",
+    "crossover_expected": false,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 55
+      },
+      {
+        "name": "Ethyl Vanillin",
+        "smiles": "CCOC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 45
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Co-dominant (Vanillin + Ethyl Vanillin)",
+      "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"],
+      "precise": ["rich Madagascar vanilla bean", "creamy white chocolate"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 24.0,
+      "dominant_molecule": "Co-dominant (Vanillin + Ethyl Vanillin)",
+      "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"],
+      "precise": ["deep powdery vanilla", "sweet balsamic benzoin"]
+    },
+    "expected_crossover_window_hours": [],
+    "physical_rationale": "Homologous phenolic aldehydes Vanillin and Ethyl Vanillin share ultra-low vapor pressures (<0.0002 mmHg) and sublimate at virtually identical rates, fusing into a single stable vanillic accord across the entire 24-hour timeline."
+  },
+  {
+    "id": "suite3_case_31",
+    "title": "EDP Citrus-Floral-Ambergris Accord in 80% Ethanol",
+    "crossover_type": "multi_component_solvent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Ethanol",
+        "smiles": "CCO",
+        "quantity_pct": 80
+      },
+      {
+        "name": "d-Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 6
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)C)C)C)C",
+        "quantity_pct": 6
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "d-Limonene",
+      "broad": ["Citrus Top Note"],
+      "precise": ["fresh orange peel", "bright terpene lift"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 12.0,
+      "dominant_molecule": "Ambroxan",
+      "broad": ["Woody Base Note", "Balsamic / Amber Note"],
+      "precise": ["dry mineral ambergris", "warm woody drydown"]
+    },
+    "expected_crossover_window_hours": [0.5, 4.0],
+    "physical_rationale": "In 80% Ethanol Eau de Parfum, Ethanol flashes off rapidly while d-Limonene leads the initial citrus burst before evaporating and yielding drydown dominance to Ambroxan."
+  },
+  {
+    "id": "suite3_case_32",
+    "title": "DPG-Diluted Green-Jasmine-Musk Accord",
+    "crossover_type": "multi_component_solvent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Dipropylene Glycol",
+        "smiles": "CC(O)COCC(C)O",
+        "quantity_pct": 70
+      },
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 12
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 8
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "cis-3-Hexenol",
+      "broad": ["Green / Herbal Note"],
+      "precise": ["crisp cut grass", "fresh green leaf"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 12.0,
+      "dominant_molecule": "Ethylene Brassylate",
+      "broad": ["Musky / Animalic Note"],
+      "precise": ["clean macrocyclic musk", "soft powdery trail"]
+    },
+    "expected_crossover_window_hours": [1.0, 6.0],
+    "physical_rationale": "Odorless Dipropylene Glycol reduces activity slightly while cis-3-Hexenol dominates early, transitioning through Hedione to tenacious Ethylene Brassylate."
+  },
+  {
+    "id": "suite3_case_33",
+    "title": "IPM Skin-Applied Spicy Clove to Vanilla Accord at 32C",
+    "crossover_type": "multi_component_solvent",
+    "crossover_expected": true,
+    "temp_celsius": 32.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Isopropyl Myristate",
+        "smiles": "CCCCCCCCCCCCCC(=O)OC(C)C",
+        "quantity_pct": 75
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 10
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Eugenol",
+      "broad": ["Spicy Warm Note"],
+      "precise": ["warm clove bud", "spicy eugenol"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 12.0,
+      "dominant_molecule": "Vanillin",
+      "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"],
+      "precise": ["creamy vanilla pod", "sweet balsamic skin scent"]
+    },
+    "expected_crossover_window_hours": [2.0, 8.0],
+    "physical_rationale": "Dissolved in non-volatile Isopropyl Myristate on 32C skin, volatile Eugenol projects early spice before partitioning slows and Vanillin anchors the drydown."
+  },
+  {
+    "id": "suite3_case_34",
+    "title": "Triethyl Citrate Fruity-Rose-Cedar Pyramid",
+    "crossover_type": "multi_component_solvent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Triethyl Citrate",
+        "smiles": "CCOC(=O)CC(O)(C(=O)OCC)CC(=O)OCC",
+        "quantity_pct": 70
+      },
+      {
+        "name": "Ethyl Butyrate",
+        "smiles": "CCCC(=O)OCC",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCCC(=CCO)C)C",
+        "quantity_pct": 12
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 8
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Ethyl Butyrate",
+      "broad": ["Fruity Fresh Note"],
+      "precise": ["juicy pineapple ester", "bright fruity top"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 12.0,
+      "dominant_molecule": "Cedrol",
+      "broad": ["Woody Base Note"],
+      "precise": ["dry Virginia cedarwood", "pencil shaving wood"]
+    },
+    "expected_crossover_window_hours": [1.0, 6.0],
+    "physical_rationale": "Ethyl Butyrate escapes the Triethyl Citrate matrix rapidly, shifting through rosy Geraniol into dry Cedrol wood."
+  },
+  {
+    "id": "suite3_case_35",
+    "title": "5-Component Classic Fougere in 75% Ethanol",
+    "crossover_type": "multi_component_solvent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Ethanol",
+        "smiles": "CCO",
+        "quantity_pct": 75
+      },
+      {
+        "name": "alpha-Pinene",
+        "smiles": "CC1=CCC2CC1C2(C)C",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2",
+        "quantity_pct": 5
+      },
+      {
+        "name": "Patchoulol",
+        "smiles": "CC1CCC2(C1C3C(CC2)(C(CC3)(C)C)O)C",
+        "quantity_pct": 4
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "alpha-Pinene",
+      "broad": ["Green / Herbal Note", "Woody Base Note"],
+      "precise": ["pine resin", "fresh conifer top"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 12.0,
+      "dominant_molecule": "Patchoulol",
+      "broad": ["Earthy / Patchouli Note", "Woody Base Note", "Tonka / Coumarin Note"],
+      "precise": ["earthy aged patchouli", "warm coumarin base"]
+    },
+    "expected_crossover_window_hours": [0.5, 4.0],
+    "physical_rationale": "A 5-component Fougere where volatile alpha-Pinene opens above Linalool before Coumarin and sesquiterpene Patchoulol take over."
+  },
+  {
+    "id": "suite3_case_36",
+    "title": "Trace Popcorn Pyrazine vs Heavy Musk in 80% DPG",
+    "crossover_type": "multi_component_solvent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Dipropylene Glycol",
+        "smiles": "CC(O)COCC(C)O",
+        "quantity_pct": 80
+      },
+      {
+        "name": "2-Acetylpyrazine",
+        "smiles": "CC(=O)C1=NC=CN=C1",
+        "quantity_pct": 1
+      },
+      {
+        "name": "Galaxolide",
+        "smiles": "CC1COc2cc3c(cc21)C(C(C3(C)C)C)(C)C",
+        "quantity_pct": 19
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "2-Acetylpyrazine",
+      "broad": ["Nutty / Pyrazine Note"],
+      "precise": ["roasted popcorn", "toasted nutty crust"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 8.0,
+      "dominant_molecule": "Galaxolide",
+      "broad": ["Musky / Animalic Note"],
+      "precise": ["clean white musk", "soft laundry musk"]
+    },
+    "expected_crossover_window_hours": [0.5, 4.0],
+    "physical_rationale": "Even diluted 5x in DPG, 1% 2-Acetylpyrazine drives the opening until depleted, revealing 19% Galaxolide."
+  },
+  {
+    "id": "suite3_case_37",
+    "title": "Warm 37C Skin Ozonic-Citrus-Cedar EDP",
+    "crossover_type": "multi_component_solvent",
+    "crossover_expected": true,
+    "temp_celsius": 37.0,
+    "substrate": "skin",
+    "formula": [
+      {
+        "name": "Ethanol",
+        "smiles": "CCO",
+        "quantity_pct": 78
+      },
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(=O)OCCC(C)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Calone",
+        "smiles": "CC1=CC2=C(C=C1)OCC(=O)CO2",
+        "quantity_pct": 2
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC1=CCCC(C1C(=O)C)(C)C",
+        "quantity_pct": 10
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Isoamyl Acetate",
+      "broad": ["Fruity Fresh Note"],
+      "precise": ["pear ester opening", "fruity lift"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 8.0,
+      "dominant_molecule": "Iso E Super",
+      "broad": ["Woody Base Note"],
+      "precise": ["velvety cedarwood", "smooth amber-woody skin scent"]
+    },
+    "expected_crossover_window_hours": [0.25, 2.5],
+    "physical_rationale": "At 37C skin temperature, Ethanol and Isoamyl Acetate flash off rapidly, handing over through trace Calone to Iso E Super."
+  },
+  {
+    "id": "suite3_case_38",
+    "title": "Cold 15C Aldehydic-Gourmand Accord in TEC",
+    "crossover_type": "multi_component_solvent",
+    "crossover_expected": true,
+    "temp_celsius": 15.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Triethyl Citrate",
+        "smiles": "CCOC(=O)CC(O)(C(=O)OCC)CC(=O)OCC",
+        "quantity_pct": 75
+      },
+      {
+        "name": "Octanal",
+        "smiles": "CCCCCCCC=O",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCC1=C(C(=O)C=CO1)O",
+        "quantity_pct": 15
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Octanal",
+      "broad": ["Aldehydic / Sparkling Note", "Citrus Top Note"],
+      "precise": ["waxy orange aldehyde", "soapy citrus peel"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 12.0,
+      "dominant_molecule": "Ethyl Maltol",
+      "broad": ["Gourmand / Sweet Note"],
+      "precise": ["cotton candy caramel", "sweet spun sugar"]
+    },
+    "expected_crossover_window_hours": [1.0, 6.0],
+    "physical_rationale": "Cold 15C air and TEC carrier retard Octanal evaporation slightly before Ethyl Maltol emerges in the drydown."
+  },
+  {
+    "id": "suite3_case_39",
+    "title": "5-Component Bergamot-Rose-Clove-Patchouli Chypre in Ethanol",
+    "crossover_type": "multi_component_solvent",
+    "crossover_expected": true,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Ethanol",
+        "smiles": "CCO",
+        "quantity_pct": 70
+      },
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 12
+      },
+      {
+        "name": "Phenethyl Alcohol",
+        "smiles": "C1=CC=C(C=C1)CCO",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 5
+      },
+      {
+        "name": "Patchoulol",
+        "smiles": "CC1CCC2(C1C3C(CC2)(C(CC3)(C)C)O)C",
+        "quantity_pct": 5
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Linalyl Acetate",
+      "broad": ["Citrus Top Note", "Green / Herbal Note"],
+      "precise": ["fresh bergamot ester", "herbal lavender top"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 18.0,
+      "dominant_molecule": "Patchoulol",
+      "broad": ["Earthy / Patchouli Note", "Woody Base Note"],
+      "precise": ["dark aged patchouli", "earthy mossy chypre base"]
+    },
+    "expected_crossover_window_hours": [1.5, 8.0],
+    "physical_rationale": "Full 5-component Chypre pyramid transitioning from bergamot ester across rose/clove heart into patchouli drydown."
+  },
+  {
+    "id": "suite3_case_40",
+    "title": "DPG-Diluted Co-Dominant Vanillin + Ethyl Vanillin Control",
+    "crossover_type": "control_no_crossover",
+    "crossover_expected": false,
+    "temp_celsius": 22.0,
+    "substrate": "blotter",
+    "formula": [
+      {
+        "name": "Dipropylene Glycol",
+        "smiles": "CC(O)COCC(C)O",
+        "quantity_pct": 70
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Ethyl Vanillin",
+        "smiles": "CCOC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 15
+      }
+    ],
+    "phase_a_initial": {
+      "time_hours": 0.1,
+      "dominant_molecule": "Co-dominant (Vanillin + Ethyl Vanillin)",
+      "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"],
+      "precise": ["creamy vanilla bean", "sweet balsamic accord"]
+    },
+    "phase_b_after_crossover": {
+      "time_hours": 24.0,
+      "dominant_molecule": "Co-dominant (Vanillin + Ethyl Vanillin)",
+      "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"],
+      "precise": ["powdery vanilla", "warm sweet drydown"]
+    },
+    "expected_crossover_window_hours": [],
+    "physical_rationale": "70% Dipropylene Glycol acts strictly as an odorless carrier; Vanillin and Ethyl Vanillin remain co-dominant without crossing over."
+  }
+]

@@ -1,0 +1,863 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-title-group><journal-title>Environmental Science &amp; Technology</journal-title><abbrev-journal-title>Environ Sci Technol</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10976898</article-id><article-id pub-id-type="pmcaid">10976898</article-id><article-id pub-id-type="pmcaiid">10976898</article-id><article-id pub-id-type="pmid">38466636</article-id><article-id pub-id-type="doi">10.1021/acs.est.4c00840</article-id><title-group><article-title>Assessing Contributions
+of Synthetic Musk Compounds
+from Wastewater Treatment Plants to Atmospheric and Aquatic Environments</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Li</surname><given-names initials="WL">Wen-Long</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff4">∥</xref></contrib><contrib><name name-style="western"><surname>Shunthirasingham</surname><given-names initials="C">Chubashini</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Wong</surname><given-names initials="F">Fiona</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Smyth</surname><given-names initials="SA">Shirley Anne</given-names></name><xref ref-type="aff" rid="aff2">‡</xref></contrib><contrib><name name-style="western"><surname>Pajda</surname><given-names initials="A">Artur</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Alexandrou</surname><given-names initials="N">Nick</given-names></name><xref ref-type="aff" rid="aff1">†</xref></contrib><contrib><name name-style="western"><surname>Hung</surname><given-names initials="H">Hayley</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib><contrib><name name-style="western"><surname>Huo</surname><given-names initials="CY">Chun-Yan</given-names></name><xref ref-type="aff" rid="aff1">†</xref><xref ref-type="aff" rid="aff4">∥</xref></contrib><contrib><name name-style="western"><surname>Bisbicos</surname><given-names initials="T">Tommy</given-names></name><xref ref-type="aff" rid="aff3">§</xref></contrib><contrib><name name-style="western"><surname>Alaee</surname><given-names initials="M">Mehran</given-names></name><xref ref-type="aff" rid="aff3">§</xref></contrib><contrib><name name-style="western"><surname>Pacepavicius</surname><given-names initials="G">Grazina</given-names></name><xref ref-type="aff" rid="aff3">§</xref></contrib><contrib><name name-style="western"><surname>Marvin</surname><given-names initials="C">Chris</given-names></name><xref ref-type="aff" rid="aff3">§</xref></contrib></contrib-group><aff id="aff1"><label>†</label>Air
+Quality Processes Research Section, Environment and Climate Change
+Canada, 4905 Dufferin St, Toronto, ON M3H 5T4, Canada</aff><aff id="aff2"><label>‡</label>Science
+and Risk Assessment Directorate, Environment and Climate Change Canada, Burlington, ON L7S 1A1, Canada</aff><aff id="aff3"><label>§</label>Water
+Science and Technology Directorate, Environment and Climate Change
+Canada, Burlington, ON L7S 1A1, Canada</aff><aff id="aff4"><label>∥</label>College
+of the Environment and Ecology, Xiamen University, Xiamen 361005, China</aff><author-notes><fn id="cor1"><label>*</label><p>Email: <email>Hayley.Hung@ec.gc.ca</email>. Tel.: +1-416-739-5944.</p></fn></author-notes><pub-date><day>11</day><month>3</month><year>2024</year></pub-date><volume>58</volume><issue>12</issue><fpage>5524</fpage><page-range>5524–5533</page-range><pub-history><event event-type="pmc-release"><date><day>29</day><month>3</month><year>2024</year></date></event></pub-history><permissions><copyright-statement>Crown © 2024. Published by American Chemical Society</copyright-statement><license><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="es4c00840.pdf" content-type="pmc-pdf"><?cloudpmc-path 2bc6/10976898/ad1c8ce8827a/es4c00840.pdf?><?cloudpmc-bucket app?><?size 2302218?></self-uri><abstract id="abstract1"><title>Abstract</title><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="ab-tgr1" xlink:href="es4c00840_0005.jpg"><?cloudpmc-path blobs/2bc6/10976898/a10987040084/es4c00840_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 530?><?original-width 1000?><?scaled-height 353?><?scaled-width 666?></graphic><p>The high environmental concentrations, persistence, and
+toxicity
+of synthetic musk compounds (SMCs) necessitate a better grasp of their
+fate in wastewater treatment plants (WWTPs). To investigate the importance
+of WWTPs as pathways of SMCs to the environment, air and wastewater
+samples were collected at four WWTPs in Ontario, Canada. Polycyclic
+musks (PCMs) were present at higher concentrations than nitro musks
+(NMs) and macrocyclic musks (MCMs). Three PCMs [galaxolide (HHCB),
+tonalide (AHTN), and iso-E super (OTNE)] were the most abundant compounds
+(0.30–680 ng/m<sup>3</sup> in air, 0.40–15 μg/L
+in influent, and 0.007–6.0 μg/L in effluent). Analyses
+of multiyear data suggest that risk management measures put in place
+have been effective in reducing the release of many SMCs into the
+environment. The highest removal efficiency, up to almost 100% of
+some SMCs, was observed for the plant with the longest solid retention
+time. A fugacity-based model was established to simulate the transport
+and fate of SMCs in the WWTP, and good agreement was obtained between
+the measured and modeled values. These findings indicate that the
+levels of certain SMCs discharged into the atmospheric and aquatic
+environments were substantial, potentially resulting in exposure to
+both humans and wildlife.</p><sec id="kwd-group1" sec-type="kwd-group" disp-level="2"><p><bold>Keywords:</bold> synthetic musk compounds, wastewater, emission, chemical fate, modeling</p></sec></abstract><abstract id="abstract2" abstract-type="short"><title>Short abstract</title><p>While effective
+risk management measures have reduced SMC
+releases, our study highlights the specific environmental discharge
+of certain SMCs from WWTPs, which could potentially pose exposure
+risks to humans and wildlife.</p></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2024 Jan 23; Accepted 2024 Feb 26; Revised 2024 Feb 26; Collection date 2024 Mar 26.</p></sec></notes></front><body><sec id="sec1" disp-level="1"><title>Introduction</title><p>Synthetic musk compounds (SMCs) are widely
+used as fragrances in
+personal care products such as body lotions, deodorants, and hair
+products and in household products such as laundry detergent and fabric
+softener.<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref3" ref-type="bibr">3</xref></sup> As a result, SMCs are ubiquitous in the environment
+and have been found in various environmental media such as ambient
+air,<sup><xref rid="ref4" ref-type="bibr">4</xref>,<xref rid="ref5" ref-type="bibr">5</xref></sup> water,<sup><xref rid="ref6" ref-type="bibr">6</xref>,<xref rid="ref7" ref-type="bibr">7</xref></sup> sediments,<sup><xref rid="ref8" ref-type="bibr">8</xref></sup> wastewater,<sup><xref rid="ref9" ref-type="bibr">9</xref></sup> sludge,<sup><xref rid="ref10" ref-type="bibr">10</xref></sup> aquatic biota,<sup><xref rid="ref11" ref-type="bibr">11</xref></sup> and
+humans.<sup><xref rid="ref12" ref-type="bibr">12</xref>,<xref rid="ref13" ref-type="bibr">13</xref></sup> While SMCs are produced to replace the expensive
+natural musks, SMCs are not structurally or chemically similar to
+the natural ones.<sup><xref rid="ref14" ref-type="bibr">14</xref></sup> SMCs are semivolatile
+chemicals with physical-chemical properties similar to some persistent
+organic pollutants (POPs).<sup><xref rid="ref14" ref-type="bibr">14</xref></sup></p><p>Three
+major classes of SMCs were investigated in this study: nitro
+musks (NMs), polycyclic musks (PCMs), and macrocyclic musks (MCMs).
+As the most widely used NMs,<sup><xref rid="ref2" ref-type="bibr">2</xref></sup> musk ketone
+(MK) and musk xylene (MX) were first detected in the aquatic environment
+and biota in the Tama River, Tokyo, Japan in 1981.<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> NMs have shown to be weakly estrogenic and are not genotoxic
+by themselves, but they may increase the genotoxicity of other chemicals.<sup><xref rid="ref16" ref-type="bibr">16</xref></sup> The use of MX has been banned since 2011 in
+the European Union because of its persistent, bioaccumulation, and
+toxic (PBT) properties.<sup><xref rid="ref16" ref-type="bibr">16</xref></sup> Musk ambrette
+(MA) was also used for many years in consumer products, but it was
+discontinued due to its neurotoxic effects on organisms.<sup><xref rid="ref17" ref-type="bibr">17</xref></sup> PCMs were first identified in water and fish
+in the Ruhr River and wastewater treatment plants (WWTPs) in 1994.<sup><xref rid="ref18" ref-type="bibr">18</xref></sup> As a major PCM, HHCB continues to be a prevalent
+ingredient in numerous cosmetic products with annual production of
+several thousand tons.<sup><xref rid="ref19" ref-type="bibr">19</xref></sup> A study demonstrated
+that concentrations of HHCB and AHTN similar to those measured in
+the environment can result in oxidative and genetic damage in certain
+aquatic organisms.<sup><xref rid="ref20" ref-type="bibr">20</xref></sup> PCMs have weak estrogenic
+activity in humans and weak antiestrogenic activity in fish.<sup><xref rid="ref21" ref-type="bibr">21</xref></sup> MCMs are chemically similar to natural musks
+and are biodegradable;<sup><xref rid="ref22" ref-type="bibr">22</xref></sup> therefore, they
+are considered to have less potential for environmental impact than
+the PCMs and NMs. The MCMs are not as widely used in consumer products
+as PCMs because the cost of their production is very high. Therefore,
+the release of certain SMCs into the environment is a concern due
+to their extensive usage and PBT properties.</p><p>SMCs in the air
+represent an inhalation route for human exposure,
+and analyzing SMCs in the air helps to understand their distribution
+and the potential for deposition in areas far from the source. However,
+a very limited number of studies are available on the measurements
+of SMCs in ambient air,<sup><xref rid="ref23" ref-type="bibr">23</xref></sup> which may result
+in some regulatory gaps due to insufficient relevant studies. Kallenborn
+et al.<sup><xref rid="ref24" ref-type="bibr">24</xref></sup> reported MX, MK, HHCB, and AHTN
+in indoor and outdoor air samples from Norway. Xie et al.<sup><xref rid="ref25" ref-type="bibr">25</xref></sup> reported the occurrence of HHCB and AHTN in
+the Arctic atmosphere, demonstrating that HHCB and AHTN may undergo
+long-range transport. However, Villa et al.<sup><xref rid="ref26" ref-type="bibr">26</xref></sup> used a multimedia model to investigate the atmospheric transport
+of HHCB and AHTN, which can be classified as chemicals with high persistence
+and low long-range atmospheric transport. Ramirez et al.<sup><xref rid="ref27" ref-type="bibr">27</xref></sup> determined 5 PCMs and 3 NMs in urban and suburban
+air in Spain. PCMs and NMs in air in the Great Lakes region were reported
+previously.<sup><xref rid="ref28" ref-type="bibr">28</xref>,<xref rid="ref29" ref-type="bibr">29</xref></sup> Wong et al.<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> is the first study to report MCMs in ambient air samples
+collected during 2007–2014.</p><p>The major pathway for SMCs
+entering the environment is through
+their use in products and, subsequently, through wastewater. SMCs
+entering WWTPs are not completely removed from the effluent. Because
+of the lipophilic nature of SMCs, they partition onto sludge solids
+during the treatment steps.<sup><xref rid="ref30" ref-type="bibr">30</xref></sup> The sewage
+sludge is treated and sometimes used as an agricultural fertilizer.
+Therefore, the pathway of SMCs entering the atmosphere includes volatilization
+from WWTPs, biosolid-amended soils, landfills, and the use of products
+containing musk compounds. Wong et al.<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> and Upadhyay et al.<sup><xref rid="ref31" ref-type="bibr">31</xref></sup> reported high levels
+of some SMCs in the air of WWTPs, indicating that WWTPs can be an
+important pathway of SMCs to the atmosphere. Our previous study investigated
+levels of SMCs in influent and effluent from four WWTPs in Ontario,
+Canada, in 2003–2004,<sup><xref rid="ref32" ref-type="bibr">32</xref></sup> without
+measuring the particle and gas phase emissions of SMCs to the atmosphere
+from the plants. Therefore, the major objectives of this study are
+(i) to assess changes in concentrations of PCMs, NMs, and MCMs in
+air, influent, and effluent samples from the same WWTPs at different
+times to determine how their usage and releases have changed over
+the past decade in Canada and (ii) to assess the contribution of SMCs
+from WWTPs to atmospheric and aquatic environments using a fugacity-based
+mass balance model.</p></sec><sec id="sec2" disp-level="1"><title>Experimental Procedure and Modeling</title><sec id="sec2.1" disp-level="2"><title>WWTP Operation Notes</title><p>In this study, wastewater was
+collected from four different WWTPs consisting of three different
+types of biological treatments [an aerated lagoon, two conventional
+activated sludge plants (CAS 1 and CAS 2), and an oxidation ditch
+(OD)]. WWTPs were operating normally during all sampling periods.
+Plants were operated to achieve partial nitrification (CAS 2 and lagoon
+in the winter sampling period and CAS 1 in the summer) and full nitrification
+(lagoon and CAS 2 in the summer sampling period and OD during both
+sampling periods) using an appropriate dissolved oxygen level and
+solid retention time (SRT). The physical characteristics of the influent
+and effluent water, namely, total suspended solids (TSS), biological
+oxygen demand (BOD), chemical oxygen demand (COD), and total Kjeldahl
+nitrogen (TKN), are reported in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Table S1</ext-link>. Typical levels of BOD and TSS were observed for all four plants
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Table S1</ext-link>). The removal rate for TSS and
+BOD ranged from 79 to 98% and 87–98%, respectively.</p></sec><sec id="sec2.2" disp-level="2"><title>Sample Analyses and QA/QC</title><p>Details on the air and wastewater
+sample collections, analyses, and QA/QC are described in the Supporting
+Information (SI). In general, on-site and off-site air samples were
+collected at four WWTPs with different community sizes and residential
+inputs during the winter and summer of 2017 to study levels and seasonal
+variability of the SMCs in Canadian WWTPs. “On-site”
+samples refer to the samples collected directly within the premises
+of the WWTPs, allowing us to assess the concentrations of SMCs directly
+at the source. In contrast, “off-site” samples refer
+to those collected ∼100–150 m away from the WWTPs, which
+helps in evaluating the dispersion and distribution of SMCs in the
+broader environment. The municipalities served by the four WWTPs included
+rural and small urban areas (lagoon and oxidation ditch) and large
+urban areas (CAS 1 and CAS 2, see <xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>). The vapor-phase and particle-phase air
+samples were separately extracted by Dionex ASE350 and analyzed by
+an Agilent 7000C triple quadrupole mass spectrometer (MS) connected
+to a 7890 gas chromatograph (GC). The 21 SMCs include five NMs [musk
+tibetene (MT), MA, musk moskene (MM), MK, MX], and eight PCMs [1-methyl-alpha-ionone
+(1MAI), Cashmeran (DPMI), Iso E super (OTNE), Celestolide (ADBI),
+Phantolide (AHMI), Traseolide (ATII), HHCB, AHTN], and eight MCMs
+[exaltone (EXN), muscone (MCN), exaltolide (EXL), ambrettolide (AMB),
+16-hexadecanolide (16-H), MUSK MC-4 (MC-4), cervolide (CER], ethylene
+brassylate (EtB)] (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Table S2</ext-link>).</p><table-wrap id="tbl1" position="float"><?disp-level 3?><label>Table 1</label><caption><title>Characteristics of Wastewater Treatment
+Plants where Air and Water Samples Were Collected<xref rid="t1fn1" ref-type="table-fn"><sup>a</sup></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">WWTP type</th><th style="border:none;" align="center" colspan="1" rowspan="1">aerated
+lagoon</th><th style="border:none;" align="center" colspan="1" rowspan="1">oxidation
+ditch</th><th style="border:none;" align="center" colspan="1" rowspan="1">CAS 1</th><th style="border:none;" align="center" colspan="1" rowspan="1">CAS 2</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">served population<xref rid="t1fn2" ref-type="table-fn"><sup>b</sup></xref></td><td style="border:none;" align="left" colspan="1" rowspan="1">1366</td><td style="border:none;" align="left" colspan="1" rowspan="1">1988</td><td style="border:none;" align="left" colspan="1" rowspan="1">105,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">233,000</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">average flow (m<sup>3</sup>/day) Feb/Mar 2017</td><td style="border:none;" align="left" colspan="1" rowspan="1">510</td><td style="border:none;" align="left" colspan="1" rowspan="1">2249</td><td style="border:none;" align="left" colspan="1" rowspan="1">69,803</td><td style="border:none;" align="left" colspan="1" rowspan="1">85,318</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">average flow (m<sup>3</sup>/day) August 2017</td><td style="border:none;" align="left" colspan="1" rowspan="1">510</td><td style="border:none;" align="left" colspan="1" rowspan="1">1037</td><td style="border:none;" align="left" colspan="1" rowspan="1">37,889</td><td style="border:none;" align="left" colspan="1" rowspan="1">58,705</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">% residential inputs</td><td style="border:none;" align="left" colspan="1" rowspan="1">90</td><td style="border:none;" align="left" colspan="1" rowspan="1">90</td><td style="border:none;" align="left" colspan="1" rowspan="1">85</td><td style="border:none;" align="left" colspan="1" rowspan="1">60</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">% industrial–commercial–institutional
+inputs</td><td style="border:none;" align="left" colspan="1" rowspan="1">10</td><td style="border:none;" align="left" colspan="1" rowspan="1">10</td><td style="border:none;" align="left" colspan="1" rowspan="1">15</td><td style="border:none;" align="left" colspan="1" rowspan="1">40</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">influent
+temperature (°C)
+Feb/Mar 2017</td><td style="border:none;" align="left" colspan="1" rowspan="1">10</td><td style="border:none;" align="left" colspan="1" rowspan="1">9–11</td><td style="border:none;" align="left" colspan="1" rowspan="1">9–12</td><td style="border:none;" align="left" colspan="1" rowspan="1">11–14</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">influent temperature (°C)
+August 2017</td><td style="border:none;" align="left" colspan="1" rowspan="1">20–21</td><td style="border:none;" align="left" colspan="1" rowspan="1">17–18</td><td style="border:none;" align="left" colspan="1" rowspan="1">19–20</td><td style="border:none;" align="left" colspan="1" rowspan="1">16–20</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">effluent temperature (°C)
+Feb/Mar 2017</td><td style="border:none;" align="left" colspan="1" rowspan="1">5–6</td><td style="border:none;" align="left" colspan="1" rowspan="1">8–9</td><td style="border:none;" align="left" colspan="1" rowspan="1">9–12</td><td style="border:none;" align="left" colspan="1" rowspan="1">12</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">effluent temperature (°C)
+August 2017</td><td style="border:none;" align="left" colspan="1" rowspan="1">20–21</td><td style="border:none;" align="left" colspan="1" rowspan="1">18</td><td style="border:none;" align="left" colspan="1" rowspan="1">19–20</td><td style="border:none;" align="left" colspan="1" rowspan="1">21</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">HRT</td><td style="border:none;" align="left" colspan="1" rowspan="1">3–6 months</td><td style="border:none;" align="left" colspan="1" rowspan="1">18 days</td><td style="border:none;" align="left" colspan="1" rowspan="1">14 h</td><td style="border:none;" align="left" colspan="1" rowspan="1">23 h</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">SRT</td><td style="border:none;" align="left" colspan="1" rowspan="1">N/A</td><td style="border:none;" align="left" colspan="1" rowspan="1">Weeks</td><td style="border:none;" align="left" colspan="1" rowspan="1">5–7
+days</td><td style="border:none;" align="left" colspan="1" rowspan="1">2–6 days</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>N/A = not available.</p></fn><fn id="t1fn2"><label>b</label><p>Based on the 2016 census.</p></fn></table-wrap-foot></table-wrap><p>The 24 h composite samples of influent and treated
+effluent from
+the same WWTPs were collected concurrently as described previously.<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> Samples were extracted by liquid–liquid
+extraction following the method developed by Lee et al.<sup><xref rid="ref34" ref-type="bibr">34</xref></sup> NMs were analyzed by GC-triple quadrupole MS
+in negative chemical ionization mode, and PCMs and MCMs were analyzed
+by GC-triple quadrupole MS in the EI mode.</p></sec><sec id="sec2.3" disp-level="2"><title>Probability Mass Balance Modeling</title><p>A fugacity-based
+analysis<sup><xref rid="ref35" ref-type="bibr">35</xref>,<xref rid="ref36" ref-type="bibr">36</xref></sup> of the transport and fate of SMCs in WWTPs
+was performed. Air, influent, primary settling tank, aeration tank,
+secondary settling tank, and effluent were compartments included in
+the fugacity model (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S1</ext-link>). The environmental
+processes, including advection, phase partitioning, volatilization,
+and transformation, were considered. Fugacity (<italic>f</italic>,
+in Pa) was used as a surrogate for concentrations of <italic>i</italic>th SMC in the <italic>j</italic>th compartment (<italic>C</italic><sub><italic>ij</italic></sub>, mol/m<sup>3</sup>),</p><disp-formula id="eq1"><label>1</label><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="es4c00840_m001.jpg"><?cloudpmc-path blobs/2bc6/10976898/6efee36164f4/es4c00840_m001.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 19?><?original-width 47?><?scaled-height 19?><?scaled-width 47?></graphic></disp-formula><p>where <italic>Z</italic><sub><italic>ij</italic></sub> is the fugacity capacity (mol m<sup>3</sup>/Pa) and is specific to temperature, the compound, and the phase
+in which the compound resides.</p><p>An important step of the modeling
+is to derive <italic>D</italic> values (mol/(Pa)/h), which are transport
+or transformation parameters. When multiplied by a fugacity, they
+give rates of transport or transformation. They are thus similar in
+principle to fugacity rate constants, with faster processes having
+larger <italic>D</italic> values.</p><p>Using the mass balance approach,
+the input flux (<italic>I</italic>) of each SMC should be equal to
+the output flux (<italic>O</italic>) in each compartment,</p><disp-formula id="eq2"><label>2</label><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" xlink:href="es4c00840_m002.jpg"><?cloudpmc-path blobs/2bc6/10976898/bb8c30e17d1d/es4c00840_m002.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 20?><?original-width 165?><?scaled-height 20?><?scaled-width 165?></graphic></disp-formula><p>where <italic>f</italic><sub><italic>ij</italic></sub> is the fugacity of a compound <italic>i</italic>th in a compartment <italic>j</italic>, and Σ<italic>D</italic><sub><italic>ij</italic></sub> is the sum of the <italic>D</italic> values for all the possible processes in the <italic>j</italic>th
+compartment.</p><p>Probability mass balance (PMB) modeling<sup><xref rid="ref37" ref-type="bibr">37</xref></sup> is a powerful tool to quantify and predict the
+fate and transport
+of contaminants in the WWTP. Monte Carlo simulation was utilized to
+simulate the uncertainty and variability of each input parameter.
+Monte Carlo simulation is a more flexible and powerful method than
+point estimation as it allows for the estimation of the entire probability
+distribution of the parameter, rather than just a point estimate.
+In this study, the model was run 10000 times to simulate the probabilistic
+estimate of model outputs. More details for the model (equations and
+parameters) can be found in the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">SI</ext-link>.</p></sec></sec><sec id="sec3" disp-level="1"><title>Results and Discussion</title><sec id="sec3.1" disp-level="2"><title>Atmospheric SMCs Were Related to Chemical Partitioning, Locations,
+WWTP Type, and Seasonality</title><sec id="sec3.1.1" disp-level="3"><title>Partitioning</title><p>Thirteen of the twenty one musk compounds
+analyzed were detected in the air samples from the four WWTPs. The
+concentrations of the SMCs in gas and particle phase samples collected
+at the WWTP on-site and the off-site locations are reported in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Tables S3–S10</ext-link>. Significant fractions of
+these chemicals were found in the gas phase due to the high vapor
+pressure.<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> Particle-bound fractions were
+generally less than 25%, indicating that SMCs were primarily found
+in the gas phase. ADBI, AHMI, MK, and EtB were the exception with
+the particle-bound fraction ranging from 17 to 67% in the cold season.
+In the winter, SMCs have a higher tendency to sorb to airborne particles
+due to a higher octanol-air partition coefficient at lower temperatures.<sup><xref rid="ref38" ref-type="bibr">38</xref></sup></p></sec><sec id="sec3.1.2" disp-level="3"><title>On-Site vs Off-Site Locations</title><p>The concentrations of
+most SMCs in the off-site air were much lower than those in on-site
+air (<xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">S2</ext-link> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Tables S3–S10</ext-link>). The air concentrations of ΣSMCs in the off-site air ranged
+from 0.66 to 3.9 ng/m<sup>3</sup>. The air concentrations of each
+SMC at the off-site locations were, on average, about 8.7–630
+times lower than those at the corresponding on-site locations at each
+WWTP, indicating emissions of SMCs from WWTPs to the atmosphere. Wong
+et al.<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> also reported higher levels of
+some SMCs in the on-site air, compared to urban and background sites.
+A comparison of HHCB and AHTN concentrations measured in this study
+and previous studies in the USA,<sup><xref rid="ref14" ref-type="bibr">14</xref></sup> Canada,<sup><xref rid="ref28" ref-type="bibr">28</xref></sup> Norway,<sup><xref rid="ref24" ref-type="bibr">24</xref></sup> Spain,<sup><xref rid="ref27" ref-type="bibr">27</xref></sup> Arctic, and over the North Sea<sup><xref rid="ref25" ref-type="bibr">25</xref></sup> is displayed in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S3</ext-link>. Urban
+concentrations of HHCB and AHTN ranged from 1.0 to 11 ng/m<sup>3</sup>,<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> and HHCB and AHTN were found in remote
+areas such as the Arctic at very low levels.<sup><xref rid="ref25" ref-type="bibr">25</xref></sup> The concentrations of HHCB plus AHTN in WWTP on-site air were on
+average 80 times higher than those reported in urban air, suggesting
+that WWTPs were important pathways for SMCs to the atmosphere.</p><fig id="fig1" position="float"><?disp-level 4?><label>Figure 1</label><caption><p>Comparisons
+of the concentrations (ng/m<sup>3</sup>) of NMs, MCMs,
+and PCMs in the on-site and off-site air of four WWTPs. Comparisons
+were performed for the (a) warm season and (b) cold season separately
+considering seasonal fluctuations in SMC concentrations.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="es4c00840_0001.jpg"><?cloudpmc-path blobs/2bc6/10976898/b740c64cd801/es4c00840_0001.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1863?><?original-width 2400?><?scaled-height 605?><?scaled-width 780?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="es4c00840_0001.gif"><?cloudpmc-path blobs/2bc6/10976898/1cdb0f521bb5/es4c00840_0001.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec3.1.3" disp-level="3"><title>WWTP Types</title><p>The concentrations of ΣSMCs in the
+on-site air samples collected from CAS 1 (800 ng/m<sup>3</sup>) and
+CAS 2 (830 ng/m<sup>3</sup>) were about 79–124 times greater
+than those measured at the lagoon (10 ng/m<sup>3</sup>) and oxidation
+ditch (6.6 ng/m<sup>3</sup>). The higher air concentrations of SMCs
+at CAS 2 and CAS 1 could be due to the larger served populations and
+greater influent loading rates by these facilities relative to the
+lagoon and oxidation ditch (<xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>). Therefore, the relationship between the concentrations
+of ΣSMCs in the on-site air and operational parameters such
+as served population and the influent flow rate was examined. A positive
+relationship was observed between the ΣSMC concentrations and
+the served populations or influent flow rate, suggesting that on-site
+air received the majority input of SMCs from emissions from the WWTP.
+Shoeib et al. (2016)<sup><xref rid="ref39" ref-type="bibr">39</xref></sup> also observed this
+positive relationship for poly and perfluoroalkyl substances. The
+concentrations of many chemicals found in WWTP influents were related
+to input from the served population,<sup><xref rid="ref40" ref-type="bibr">40</xref>,<xref rid="ref41" ref-type="bibr">41</xref></sup> suggesting
+that the concentrations of SMCs in on-site air could be directly proportional
+to the served population.</p></sec><sec id="sec3.1.4" disp-level="3"><title>Seasonality</title><p>The concentrations of SMCs in the air varied
+widely during the warm and cold seasons (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Table S3–S10</ext-link>), which could be due to daily variations in the
+composition of wastewater and local sources. Higher concentrations
+of PCMs in on-site air were observed in the warm season compared to
+the cold season, suggesting higher emissions to the atmosphere in
+the warm season (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S4</ext-link>). The higher
+concentrations of SMCs in summer were most likely due to enhanced
+volatilization from WWTPs to the atmosphere as the wastewater temperature
+was higher in the summer.</p></sec></sec><sec id="sec3.2" disp-level="2"><title>Loading and Removal Analyses Suggest that SMCs Were Not Completely
+Removed by the Studied WWTPs</title><p>Concentrations of SMCs in the
+influent and effluent samples (aqueous phase plus particulates) from
+four WWTPs are summarized in <xref rid="tbl2" ref-type="table">Table <xref rid="tbl2" ref-type="table">2</xref></xref>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Table S11</ext-link>, and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S5</ext-link>. The composition profiles of SMCs in
+influent samples were similar despite the different characteristics
+of the WWTPs. The concentrations of the ΣSMCs in influent samples
+ranged from 9.5 to 32 μg/L in the cold season. The highest ΣSMC
+concentration (32 μg/L) was measured in plant CAS 1 (in urban
+area), which is the second largest of the four plants, serving a population
+of about 105,000. The CAS 2 WWTP was the largest plant and served
+a population of 205000; ΣSMC concentration (27 μg/L) was
+lower than that in plant CAS 1 but similar to that in the plant lagoon
+(29 μg/L) with a smaller population of 1366.</p><table-wrap id="tbl2" position="float"><?disp-level 3?><label>Table 2</label><caption><title>Concentrations [Mean, Standard Deviation
+(SD), Minimum (Min), and Maximum (Max)] of SMCs in Air (ng/m<sup>3</sup>) and Wastewater (ng/L) of Four WWTPs<xref rid="t2fn1" ref-type="table-fn"><sup>a</sup></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1"> </th><th style="border:none;" align="center" colspan="1" rowspan="1">mean</th><th style="border:none;" align="center" colspan="1" rowspan="1">SD</th><th style="border:none;" align="center" colspan="1" rowspan="1">min</th><th style="border:none;" align="center" colspan="1" rowspan="1">max</th><th style="border:none;" align="center" colspan="1" rowspan="1">mean</th><th style="border:none;" align="center" colspan="1" rowspan="1">SD</th><th style="border:none;" align="center" colspan="1" rowspan="1">min</th><th style="border:none;" align="center" colspan="1" rowspan="1">max</th><th style="border:none;" align="center" colspan="1" rowspan="1">mean</th><th style="border:none;" align="center" colspan="1" rowspan="1">SD</th><th style="border:none;" align="center" colspan="1" rowspan="1">min</th><th style="border:none;" align="center" colspan="1" rowspan="1">max</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>air</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">ng/m<sup>3</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>influent</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">ng/L</td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>effluent</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">ng/L</td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">MA</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.38</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.75</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.5</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">MK</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.031</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.033</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.096</td><td style="border:none;" align="left" colspan="1" rowspan="1">20</td><td style="border:none;" align="left" colspan="1" rowspan="1">13</td><td style="border:none;" align="left" colspan="1" rowspan="1">2.1</td><td style="border:none;" align="left" colspan="1" rowspan="1">37</td><td style="border:none;" align="left" colspan="1" rowspan="1">8.8</td><td style="border:none;" align="left" colspan="1" rowspan="1">8.2</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">19</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">MM</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.002</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.007</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.028</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.94</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.67</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.5</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">MT</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.64</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.79</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.6</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">MX</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.05</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.08</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.26</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.0</td><td style="border:none;" align="left" colspan="1" rowspan="1">5.4</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">12</td><td style="border:none;" align="left" colspan="1" rowspan="1">4.0</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.2</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">7.1</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ΣNMs</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.079</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.11</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.34</td><td style="border:none;" align="left" colspan="1" rowspan="1">28</td><td style="border:none;" align="left" colspan="1" rowspan="1">19</td><td style="border:none;" align="left" colspan="1" rowspan="1">2.1</td><td style="border:none;" align="left" colspan="1" rowspan="1">50</td><td style="border:none;" align="left" colspan="1" rowspan="1">13</td><td style="border:none;" align="left" colspan="1" rowspan="1">9.7</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.50</td><td style="border:none;" align="left" colspan="1" rowspan="1">22</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">DPMI</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.25</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.43</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.3</td><td style="border:none;" align="left" colspan="1" rowspan="1">95</td><td style="border:none;" align="left" colspan="1" rowspan="1">67</td><td style="border:none;" align="left" colspan="1" rowspan="1">12</td><td style="border:none;" align="left" colspan="1" rowspan="1">170</td><td style="border:none;" align="left" colspan="1" rowspan="1">25</td><td style="border:none;" align="left" colspan="1" rowspan="1">25</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.4</td><td style="border:none;" align="left" colspan="1" rowspan="1">55</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ADBI</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.12</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.18</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.52</td><td style="border:none;" align="left" colspan="1" rowspan="1">32</td><td style="border:none;" align="left" colspan="1" rowspan="1">10</td><td style="border:none;" align="left" colspan="1" rowspan="1">18</td><td style="border:none;" align="left" colspan="1" rowspan="1">39</td><td style="border:none;" align="left" colspan="1" rowspan="1">8.9</td><td style="border:none;" align="left" colspan="1" rowspan="1">7.5</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">16</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">HHCB</td><td style="border:none;" align="left" colspan="1" rowspan="1">86</td><td style="border:none;" align="left" colspan="1" rowspan="1">200</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">680</td><td style="border:none;" align="left" colspan="1" rowspan="1">12,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">63,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">3800</td><td style="border:none;" align="left" colspan="1" rowspan="1">14,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">3200</td><td style="border:none;" align="left" colspan="1" rowspan="1">2500</td><td style="border:none;" align="left" colspan="1" rowspan="1">210</td><td style="border:none;" align="left" colspan="1" rowspan="1">5800</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">OTNE</td><td style="border:none;" align="left" colspan="1" rowspan="1">120</td><td style="border:none;" align="left" colspan="1" rowspan="1">220</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">650</td><td style="border:none;" align="left" colspan="1" rowspan="1">11,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">5531</td><td style="border:none;" align="left" colspan="1" rowspan="1">2700</td><td style="border:none;" align="left" colspan="1" rowspan="1">15,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">2300</td><td style="border:none;" align="left" colspan="1" rowspan="1">2300</td><td style="border:none;" align="left" colspan="1" rowspan="1">26</td><td style="border:none;" align="left" colspan="1" rowspan="1">4600</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">1MAI</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.09</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.25</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.0</td><td style="border:none;" align="left" colspan="1" rowspan="1">1100</td><td style="border:none;" align="left" colspan="1" rowspan="1">690</td><td style="border:none;" align="left" colspan="1" rowspan="1">220</td><td style="border:none;" align="left" colspan="1" rowspan="1">1900</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.2</td><td style="border:none;" align="left" colspan="1" rowspan="1">7.5</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">17</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">AHMI</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.05</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.076</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.19</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">AHTN</td><td style="border:none;" align="left" colspan="1" rowspan="1">2.0</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.4</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">11</td><td style="border:none;" align="left" colspan="1" rowspan="1">573</td><td style="border:none;" align="left" colspan="1" rowspan="1">120</td><td style="border:none;" align="left" colspan="1" rowspan="1">400</td><td style="border:none;" align="left" colspan="1" rowspan="1">680</td><td style="border:none;" align="left" colspan="1" rowspan="1">130</td><td style="border:none;" align="left" colspan="1" rowspan="1">96</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.9</td><td style="border:none;" align="left" colspan="1" rowspan="1">230</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ATII</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">31</td><td style="border:none;" align="left" colspan="1" rowspan="1">12</td><td style="border:none;" align="left" colspan="1" rowspan="1">13</td><td style="border:none;" align="left" colspan="1" rowspan="1">40</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.7</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.4</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.0</td><td style="border:none;" align="left" colspan="1" rowspan="1">14</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ΣPCMs</td><td style="border:none;" align="left" colspan="1" rowspan="1">210</td><td style="border:none;" align="left" colspan="1" rowspan="1">410</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">1200</td><td style="border:none;" align="left" colspan="1" rowspan="1">24,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">10,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">9500</td><td style="border:none;" align="left" colspan="1" rowspan="1">32,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">5600</td><td style="border:none;" align="left" colspan="1" rowspan="1">4900</td><td style="border:none;" align="left" colspan="1" rowspan="1">250</td><td style="border:none;" align="left" colspan="1" rowspan="1">11,000</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">AMB</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">CER</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">EtB</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.09</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.102</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.35</td><td style="border:none;" align="left" colspan="1" rowspan="1">36</td><td style="border:none;" align="left" colspan="1" rowspan="1">50</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.9</td><td style="border:none;" align="left" colspan="1" rowspan="1">110</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.3</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.6</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.2</td><td style="border:none;" align="left" colspan="1" rowspan="1">4.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">EXN</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.03</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.09</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.27</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">EXL</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">16-H</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.051</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.036</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.14</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">MC-4</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.031</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.027</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.10</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">MUS</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ΣMCMs</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.20</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.17</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.57</td><td style="border:none;" align="left" colspan="1" rowspan="1">36</td><td style="border:none;" align="left" colspan="1" rowspan="1">50</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.9</td><td style="border:none;" align="left" colspan="1" rowspan="1">110</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.3</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.6</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.2</td><td style="border:none;" align="left" colspan="1" rowspan="1">4.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ΣSMCs</td><td style="border:none;" align="left" colspan="1" rowspan="1">210</td><td style="border:none;" align="left" colspan="1" rowspan="1">410</td><td style="border:none;" align="left" colspan="1" rowspan="1">ND</td><td style="border:none;" align="left" colspan="1" rowspan="1">1200</td><td style="border:none;" align="left" colspan="1" rowspan="1">24,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">10,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">9500</td><td style="border:none;" align="left" colspan="1" rowspan="1">32,000</td><td style="border:none;" align="left" colspan="1" rowspan="1">5600</td><td style="border:none;" align="left" colspan="1" rowspan="1">4900</td><td style="border:none;" align="left" colspan="1" rowspan="1">250</td><td style="border:none;" align="left" colspan="1" rowspan="1">11,000</td></tr></tbody></table><table-wrap-foot><fn id="t2fn1"><label>a</label><p>ND: Not detected.</p></fn></table-wrap-foot></table-wrap><sec id="sec3.2.1" disp-level="3"><title>PCMs</title><p>PCMs were the most abundant SMCs with concentrations
+ranging from 9.5 to 32 μg/L in influents and 0.25–11
+μg/L in effluents (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S5</ext-link>). The
+PCMs represent about 99% of the ΣSMCs. Same as the air samples,
+HHCB and OTNE were the dominant compounds in influent and effluent
+samples, followed by AHTN and 1MAI. Smyth et al.<sup><xref rid="ref32" ref-type="bibr">32</xref></sup> observed that HHCB had the highest concentration followed
+by AHTN for the same WWTPs, but the study did not report on OTNE.
+The concentrations of HHCB and AHTN were higher than those measured
+in a WWTP in Peterborough, Canada,<sup><xref rid="ref42" ref-type="bibr">42</xref></sup> and
+other WWTPs in Ontario, Canada,<sup><xref rid="ref43" ref-type="bibr">43</xref></sup> respectively.
+Other studies have also reported high levels of HHCB and AHTN in influent
+and effluent in China.<sup><xref rid="ref44" ref-type="bibr">44</xref>,<xref rid="ref45" ref-type="bibr">45</xref></sup> A study showed that the PCM concentrations
+in WWTP vary largely among countries,<sup><xref rid="ref46" ref-type="bibr">46</xref></sup> which may be attributed to different consumption patterns of PCMs
+in personal care and household products worldwide.</p></sec><sec id="sec3.2.2" disp-level="3"><title>MCMs and NMs</title><p>Most MCMs, except for EtB, were below
+the detection limit in the influent and effluent of all WWTPs. The
+concentration of EtB ranged from 6.9 to 110 ng/L in influents and
+from 1.2 to 4.7 ng/L in effluents. As shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S6</ext-link>, the ΣNMs ranged from 2.1 to 50 ng/L in influents
+and from 0.50 to 22 ng/L in effluents. MK and MX have the highest
+concentrations among the NMs and have been frequently reported in
+previous studies. The concentrations of NMs varied over the two sampling
+periods (summer and winter, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S6</ext-link>).
+NMs showed a trend of decreasing concentration from winter to summer,
+except for CAS 2. Higher concentrations of SMCs in influent collected
+in the winter period were likely due to the washing of heavy-duty
+clothing, which needed more detergent in the winter. Volatilization
+can be a major mechanism for the greater loss of SMCs from WWTPs due
+to their higher vapor pressure at warmer temperatures.</p></sec><sec id="sec3.2.3" disp-level="3"><title>Loadings and Removal</title><p>The SMC concentrations in the
+influent were a function of the served population and the amount of
+SMC used. Thus, influent loadings were reflective of the populations
+served by each plant. The four plants varied widely in population
+served and flow rates (<xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref>). Influent loadings per capita were calculated using influent
+flow rates adjusted for residential inputs, measured influent concentrations,
+and the populations served by each WWTP. The influent loadings for
+ΣSMCs were 18, 5.9, 9.7, and 9.6 mg/day/capita for plants CAS
+1, CAS 2, lagoon, and OD, respectively. Plant lagoon, OD, and CAS
+1 were mainly influenced by residential sewage, while CAS 2 had high
+industrial influences with 40% industrial, commercial, and institutional
+inputs. High influent loading was observed for CAS 1, which received
+high proportions of residential wastewater.</p><p>SMC concentrations
+in the effluent were lower than those in the influent, suggesting
+that WWTPs were effective at removing SMCs from wastewater. To examine
+the removal of SMCs in the four WWTPs, we calculated the removal efficiencies
+of eight SMCs in both the particulate and dissolved phases. As summarized
+in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S7</ext-link>, the removal of individual
+SMC ranged from 30 to 99.9% (&gt;64% for CAS 1, &gt;30% for CAS 2,
+&gt;42%
+for oxidation ditch, and &gt;96% for lagoon). The limited removal
+of
+several SMCs could potentially be attributed to the fact that WWTPs
+are typically not designed for the removal of SMCs. The aerated lagoon
+had the longest hydraulic retention time (HRT, 3–6 months)
+and the highest removal efficiency. This observation implies that
+the lagoon system provides ample opportunity for sorption, photodegradation,
+and volatilization processes to occur, which is particularly relevant
+for PCMs and NMs. These classes of SMCs are generally characterized
+by lower biodegradability,<sup><xref rid="ref23" ref-type="bibr">23</xref></sup> which means
+that nonbiological removal mechanisms such as sorption to sludge and
+volatilization into the atmosphere play a significant role in reducing
+their concentrations in the wastewater. Volatile and semivolatile
+organic pollutants can be stripped from the wastewater during the
+aeration process, which also promotes the formation of aerosols. Both
+HRT and aeration seem to play some roles in achieving better removal
+of SMCs in the lagoon. The removal efficiencies of SMCs in the four
+WWTPs were similar to those reported in 2008 for the same plants.<sup><xref rid="ref32" ref-type="bibr">32</xref></sup> The removal of HHCB and AHTN in this study (63–89%)
+was similar to those values (72–99%)<sup><xref rid="ref47" ref-type="bibr">47</xref></sup> for WWTPs in the USA, but higher than those (38–55%)<sup><xref rid="ref42" ref-type="bibr">42</xref></sup> in Peterborough, Canada. Therefore, the discharge
+of SMCs into the aquatic environment must be quantified.</p></sec></sec><sec id="sec3.3" disp-level="2"><title>Multiyear Analyses of SMCs Reveal the Effectiveness of Emission
+Control</title><p>Because of the various bans and restrictions of NMs
+internationally due to their PBT properties,<sup><xref rid="ref16" ref-type="bibr">16</xref></sup> the production and use of PCMs and MCMs as substitutes could have
+increased. To evaluate the impact of regulations on the trends of
+SMCs, we first compared the SMC concentration from the on-site air
+collected in 2017 and those during 2013–14, which were analyzed
+using the same analytical methods.<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> As
+shown in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>,
+concentrations of regulated NMs, specifically MK, decreased from 2013
+to 14 to 2017, indicating the effectiveness of regulatory actions
+on NMs. However, a major increase in HHCB concentrations was observed
+from 2013 to 14 to 2017 in both the summer and winter seasons. As
+one of the most widely used musk compounds, HHCB was listed as a high-production
+volume chemical by the US EPA.<sup><xref rid="ref48" ref-type="bibr">48</xref></sup> High concentrations
+of HHCB and AHTN were also reported in air of a WWTP in Arizona, USA.<sup><xref rid="ref31" ref-type="bibr">31</xref></sup> Concentrations of several MCMs (MC-4 and EtB)
+were also increasing. MCMs are chemically similar to natural musks
+and are biodegradable,<sup><xref rid="ref22" ref-type="bibr">22</xref></sup> suggesting that
+they may have less potential for environmental impact than the PCMs
+and NMs. MCMs are becoming more and more available to the market because
+of the advances made in synthesis methods. With a decrease in the
+production cost of the MCMs coupled with their environmentally friendly
+properties, the use of MCMs may increase in the future.</p><fig id="fig2" position="float"><?disp-level 3?><label>Figure 2</label><caption><p>Comparisons
+of the SMC concentrations between two distinct sampling
+periods (2013–14<sup><xref rid="ref4" ref-type="bibr">4</xref></sup> and 2017) in on-site
+air. Comparisons were performed for (a) warm season and (b) cold season
+separately considering seasonal fluctuations in SMC concentrations.
+NS represents not significant; * represents difference being significant
+at the 0.05 level and ** represents difference being significant at
+the 0.01 level.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="es4c00840_0002.jpg"><?cloudpmc-path blobs/2bc6/10976898/800ccda42f42/es4c00840_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 2584?><?original-width 2400?><?scaled-height 840?><?scaled-width 780?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="es4c00840_0002.gif"><?cloudpmc-path blobs/2bc6/10976898/be5107ff8a06/es4c00840_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>For wastewater, a similar major reduction in the
+levels of NMs
+was observed (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S8</ext-link>). Levels of MK
+have dropped by a factor of 8 from 2003 to 04 to 2017, while levels
+of MX have dropped by a factor of 26 during the cold sampling period
+and 130 for samples collected during the warm period. This indicates
+that there have been declines in the use of NMs in Canada over recent
+years, likely due to restrictions in other jurisdictions and a general
+move by the industry away from these substances, as Canada does not
+have risk management measures in place for SMCs. Meanwhile, implementing
+upgrades to WWTPs can also prove to be efficacious in mitigating the
+discharge of these compounds into the environment. Similar to the
+air samples, the concentrations of HHCB in the influent of CAS 2 (13,000
+ng/L) in this study were slightly higher than those from 2003 to 04
+(11,000 ng/L), while the levels of other PCMs were lower in 2017 than
+that of 2003–04.<sup><xref rid="ref32" ref-type="bibr">32</xref></sup> This could be
+due to a notable escalation in the production of HHCB, with figures
+rising from approximately 1000–4000 metric tons over the span
+from 2011 to 2015.<sup><xref rid="ref4" ref-type="bibr">4</xref></sup></p></sec><sec id="sec3.4" disp-level="2"><title>Transport and Fate Modeling Revealed High Contributions of SMCs
+to the Atmospheric and Aquatic Environments</title><sec id="sec3.4.1" disp-level="3"><title>Mass Balance</title><p>Wastewater and air samples taken from
+site CAS 2 in the winter season were selected to demonstrate the mass
+balance of the model because it represents a broad spectrum of technologies
+utilized in modern WWTPs and the lack of summer wastewater data for
+some SMCs. HHCB was selected as an example for discussion here because
+HHCB was the most abundant compound in the water and air samples from
+WWTPs. Mass balance was achieved with the total mass input and output
+of 0.0030 ± 0.0011 mol/h for HHCB in air, which was much lower
+than that in the primary settling tank (0.17 ± 0.05 mol/h), aeration
+tank (2.8 ± 1.0 mol/h), and secondary settling tank (2.8 ±
+1.0 mol/h) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S9</ext-link>).</p></sec><sec id="sec3.4.2" disp-level="3"><title>Model Validation by Measurements</title><p>The best way to evaluate
+the performance of the model is to compare the modeling results with
+real measurements. For wastewater effluent, the predicted concentrations
+of SMCs were generally comparable with that of measured concentrations
+within 1 order of magnitude (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>), which was considered a good performance for a complex
+multimedia model.<sup><xref rid="ref49" ref-type="bibr">49</xref>,<xref rid="ref50" ref-type="bibr">50</xref></sup> The predicted effluent concentrations
+and measured values were significantly correlated with each other
+(<italic>r</italic> = 0.98, <italic>p</italic> &lt; 0.05) with a slope
+close to 1.02 and low intercept, implying a good fit between measured
+and estimated effluent concentrations of SMCs. For air, as shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S10</ext-link>, the predicted air concentrations
+of SMCs and the measurements were significantly correlated with each
+other (<italic>r</italic> = 0.95, <italic>p</italic> &lt; 0.05) with
+a slope close to 1.07 and low intercept, implying a good agreement
+between measured and estimated values. According to the prediction,
+the proportion of SMCs emitted into the air ranged from 0.16 to 13.5%,
+which could result in considerable amounts of SMCs being re-emitted
+into the air because of the high inputs from wastewater influent.
+A cautious interpretation of these findings is still needed as the
+correlation does not unequivocally validate the uncertainties of the
+estimates. Further optimization of the parameters of some SMCs may
+be necessary for future studies to better predict air and effluent
+concentrations.</p><fig id="fig3" position="float"><?disp-level 4?><label>Figure 3</label><caption><p>Comparison of measured and modeled effluent concentrations
+of SMCs.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="es4c00840_0003.jpg"><?cloudpmc-path blobs/2bc6/10976898/0efad2d2849e/es4c00840_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1889?><?original-width 2400?><?scaled-height 611?><?scaled-width 776?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="es4c00840_0003.gif"><?cloudpmc-path blobs/2bc6/10976898/ea6990054d34/es4c00840_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec3.4.3" disp-level="3"><title>Transport and Fate</title><p>Detailed fluxes of advection, sorption,
+volatilization, and transformation of HHCB were selected as examples
+to demonstrate the transportation of SMCs using PMB modeling (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). Input flux from
+influent was calculated at 0.17 ± 0.05 mol/h or 390 ± 110
+kg/year, while the output flux to effluent was 0.040 ± 0.015
+mol/h or 90 ± 34 kg/year, suggesting that most of the HHCB were
+removed during the wastewater treatment process. The majority of HHCB
+was removed primarily through adsorption onto solid particles during
+the wastewater treatment process. Consequently, this results in an
+increased percentage of HHCB in the liquid phase, rising from 7.7%
+in the influent to 33.2% in the effluent, despite the overall removal
+of HHCB with the solid phase. Output fluxes to air from the primary
+settling tank, aeration tank, and secondary settling tank were calculated
+to be 1.2 ± 0.54, 4.1 ± 1.7, and 1.4 ± 0.64 kg/year,
+respectively, indicating that output to the air was mostly from the
+aeration tank. A high percentage of HHCB up to 99.9% was estimated
+in the gas phase, which was consistent with the measurement, indicating
+a predominant presence of HHCB in this phase. As air is bubbled through
+the wastewater in the aeration tank, semivolatile compounds are stripped
+from the wastewater.<sup><xref rid="ref51" ref-type="bibr">51</xref></sup> Output fluxes to
+sludge from the primary settling tank (110 ± 39 kg/year) and
+secondary settling tank (170 ± 57 kg/year) account for the largest
+proportion of input flux from influent, suggesting that most HHCB
+was removed via sorption to the sludge.</p><fig id="fig4" position="float"><?disp-level 4?><label>Figure 4</label><caption><p>Detailed transport flux
+(g/year) for HHCB in CAS 2 in the winter
+season. The numbers in the brackets represent the compartments included
+in the fugacity model. Note that %G means % of HHCB present in the
+gas phase, and %L liquid phases represent the % of HHCB present in
+the liquid phase.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="es4c00840_0004.jpg"><?cloudpmc-path blobs/2bc6/10976898/607cf74d2274/es4c00840_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1355?><?original-width 2400?><?scaled-height 457?><?scaled-width 810?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="es4c00840_0004.gif"><?cloudpmc-path blobs/2bc6/10976898/0466a5451c70/es4c00840_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>As shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S11</ext-link>, the fate of
+SMCs indicates that the removal of SMCs from the wastewater was governed
+by the combined effects of sorption, volatilization, and transformation
+with some proportions of SMCs remaining in the final effluent. SMCs
+entering WWTPs were partially partitioned to solids, with an average
+percentage of 63 ± 25% for all SMCs, suggesting that the removal
+of the majority of SMCs from wastewater occurs mainly by partitioning
+into sludge. More than 50% of high log <italic>K</italic><sub>OW</sub> SMCs, such as MM, ATII, HHCB, and AHTN, were sorbed to sludge. The
+MCMs had the highest proportion of removal via transformation (11–26%
+for different MCMs), which is consistent with the nature of MCMs as
+they are biologically degradable with short half-lives.<sup><xref rid="ref52" ref-type="bibr">52</xref></sup> Percentage contributions of SMC volatilization
+to the air ranged from 0.16 to 13.5%, suggesting that a significant
+amount of SMCs re-enter the environment through volatilization. The
+compounds with approximately 40% of their mass remaining in the effluent
+were MA, MK, MX, DPMI, and MC-4, which appeared to be due to reduced
+sorption and volatilization. The removal process of SMCs from WWTPs
+has implications for the transfer of SMCs to agricultural fields upon
+application of treated biosolids for fertilization. Treated biosolids
+are applied to agricultural land to beneficially reuse nutrients and
+organic carbon; therefore, the levels of SMCs in the biosolids need
+to be investigated as high concentrations of SMCs in biosolids could
+be an environmental concern.</p><p>The PMB method was used to estimate
+the annual contribution of
+SMCs to the atmospheric and aquatic environments. As shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S12</ext-link>, OTNE was the largest contributor
+to air emissions from CAS, with a contribution of 27 ± 8.1 kg/year,
+followed by HHCB (6.8 ± 2.6 kg/year), AHTN (3.8 ± 1.3 kg/year),
+and 1MAI (2.6 ± 0.71 kg/year). The contribution of these compounds
+to the aquatic environment was even higher, with HHCB (90 ± 34
+kg/year), OTNE (130 ± 46 kg/year), 1MAI (17 ± 5.8 kg/year),
+and AHTN (3.3 ± 1.3 kg/year) being the dominant compounds. These
+amounts were significantly higher than those of parabens (0.07–7.3
+kg/year) released by one WWTP effluent in China,<sup><xref rid="ref44" ref-type="bibr">44</xref></sup> polybrominated diphenyl ethers (1.0 kg/year) in two WWTP
+total discharges in Korea,<sup><xref rid="ref53" ref-type="bibr">53</xref></sup> and polycyclic
+aromatic hydrocarbon from five WWTP effluents (10 ± 4.0 kg/year)
+from Japan.<sup><xref rid="ref54" ref-type="bibr">54</xref></sup> This suggests that the release
+of certain SMCs, such as HHCB, from the WWTP could lead to high atmospheric
+concentrations, which therefore increases the risk of high exposure
+through inhalation.</p></sec><sec id="sec3.4.4" disp-level="3"><title>Sensitive Parameters Affecting the Fate of SMCs</title><p>Sensitivity
+analysis is important because it helps to assess the robustness of
+a model’s results and predictions.<sup><xref rid="ref55" ref-type="bibr">55</xref></sup> The impact of changes to the values of key parameters on the overall
+results and predictions of SMC concentrations in the effluent and
+on-site air is shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">Figure S13</ext-link>. Taking
+HHCB for example, the results indicate that the HHCB concentration
+in the influent, <italic>K</italic><sub>OW</sub>, TSS, particle removal,
+HRT, and SRT were found to have greater impacts on the effluent HHCB
+concentration than other parameters. This is because the HHCB concentration
+in the influent controls the amount of HHCB entering the WWTP, while <italic>K</italic><sub>OW</sub>, TSS, HRT, SRT, and the particle removal
+control the partitioning of HHCB between the liquid and particle phases
+and their removal from the WWTP. The negative relationship between
+the concentration in the effluent and HRT/SRT indicates that longer
+retention times in wastewater treatment processes are generally associated
+with more effective removal of HHCB. This is because extended HRT
+and SRT provide a greater window for treatment processes to occur,
+which can lead to reduced concentrations of HHCB in both treated effluent
+and off-gassing into the air. For on-site air, there were additional
+important parameters that affect the modeled concentrations, such
+as ambient temperature, Henry’s Law constant, wind speed, and
+aeration rate, which control the volatilization, dispersion, and dilution
+of airborne HHCB. For MCMs, other parameters such as chemical half-lives
+could also have a strong influence on their levels because they have
+a higher potential for biodegradation. Off-site air concentrations
+of 16-H, MC-4, and EtB also showed a strong relationship with the
+modeled air concentrations. In conclusion, many parameters affect
+the transport and fate of SMCs in the WWTP and therefore impact the
+amount of SMCs re-entering the atmospheric and aquatic environment.
+Prioritizing data collection and improving the accuracy of these critical
+parameters is essential for achieving more accurate modeling results
+and therefore enhancing the reliability and usefulness of the models
+for assessing the environmental fate and effects of SMCs.</p></sec></sec></sec><sec id="sec4" disp-level="1"><title>Implications</title><p>This study provided the first investigations
+on the transport and
+fate of SMCs in WWTPs which were previously not well-documented in
+the literature. The assessment of WWTPs with varying treatment processes
+and operational parameters across different seasons revealed their
+effect on the efficacy of removing SMCs. High concentrations of SMCs
+were found in the influent and on-site air, suggesting that the WWTPs
+were significant emission pathways to the surrounding atmosphere.
+HHCB, AHTN, and OTNE were the most abundant SMCs found in both air
+and wastewater, suggesting their high usage volume, which eventually
+entered the WWTPs. Concentrations of SMCs in the air and wastewater
+were found to be significantly impacted by the ambient temperature,
+the treatment technology of the WWTP, and the population served, highlighting
+the direct influence of human activity on the release of SMCs into
+the environment. This reinforces the need for vigilant monitoring
+in areas with higher population densities. The study highlights the
+success of regulatory measures in reducing the concentrations of regulated
+NMs. However, the rise in PCMs such as HHCB suggests evolving usage
+patterns and production trends that warrant ongoing attention.</p><p>A fugacity-based model was established to estimate the contributions
+of SMCs from WWTPs to atmospheric and aquatic environments. The good
+agreement between measured and estimated concentrations and the sensitivity
+analyses on multiple parameters in our fugacity model revealed the
+robustness of the model’s results and predictions. Our findings
+indicate that WWTPs contribute to SMCs in the environment not only
+through the discharge of effluent and biosolids but also through direct
+atmospheric emissions from WWTPs. Modeled results show significant
+amounts of SMC sorption by sludge, which may result in exposure to
+terrestrial organisms when transferred to the soil from biosolids.
+Direct atmospheric emissions and discharge of effluents into the river
+system may also result in potential exposure to humans and wildlife.
+Concurrently, the extensive use of SMCs in personal care products
+results in direct human exposure to these compounds. Further studies
+should be carried out to gain a better understanding of the potential
+ecological risks and the fate of these compounds in the environment.</p></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>This project was funded by the Government of Canada’s
+Chemicals Management Plan. We thank Steven Teslic, Velda Wong, and
+Korey Broad for sample collections. This article is dedicated to the
+memory of our late colleague Dr. Mehran Alaee who has enlightened
+us on the environmental occurrence and behavior of many emerging chemicals
+of concern (CEC).<sup><xref rid="ref56" ref-type="bibr">56</xref>−<xref rid="ref58" ref-type="bibr">58</xref></sup> Leading a distinguished career in environmental mass
+spectrometry and chemistry, Dr. Alaee reported some of the first measurements
+of brominated flame retardants (FRs) polybrominated diphenyl ethers
+(PBDEs) in Arctic atmospheric and aquatic environments<sup><xref rid="ref59" ref-type="bibr">59</xref></sup> and he pioneered the determination of many novel
+replacement FRs for PBDEs when the latter was banned globally.<sup><xref rid="ref60" ref-type="bibr">60</xref>,<xref rid="ref61" ref-type="bibr">61</xref></sup> He led the way on the detection, occurrence, fate, and toxicity
+of cyclic volatile methyl siloxanes (cVMS),<sup><xref rid="ref62" ref-type="bibr">62</xref></sup> with valuable scientific information in support of cVMS risk assessment.
+With great interest in advancing scientific research for novel and
+legacy contaminants, Dr. Alaee served on scientific committees of
+many large-scale international conferences and workshops, including
+the Dioxin Symposia and BFR conferences, providing major international
+platforms for scientific discussions, exchanges, and collaborations.
+Dr. Alaee’s research addressed key challenges in the field
+of environmental contaminants and has lasting impacts in support of
+government policies and decision-making for chemical regulations.
+This current study on synthetic musk compounds, which are fragrant
+chemicals of emerging environmental concern due to their high usage
+volume, persistence, and toxicity, is one of the last projects that
+Dr. Alaee completed at Environment and Climate Change Canada before
+passing away on April 28, 2021. We would like to celebrate Dr. Alaee’s
+tremendous contribution to the field of environmental chemistry with
+this article.</p></sec><sec id="notes3" disp-level="1"><title>Supporting Information Available</title><p>The Supporting Information is
+available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/10.1021/acs.est.4c00840?goto=supporting-info" ext-link-type="uri">https://pubs.acs.org/doi/10.1021/acs.est.4c00840</ext-link>.</p><list list-type="simple" id="silist"><list-item><p>Methods and materials on chemicals, air sampling and
+analysis, wastewater sampling and analysis, WWTP information, QA/QC,
+and calculations of <italic>Z</italic> value, <italic>D</italic> value,
+and <italic>f</italic> value. Results on the comparison of the concentrations
+of different types of SMCs. Supporting tables on the performance of
+WWTPs, characteristics of WWTPs, quantifying and qualifying ions of
+SMCs, MRM transitions, concentrations of SMCs in air and WWTP, chemical
+properties of SMCs, calculated half-lives, and environmental properties.
+Supporting figures on the diagram of the fugacity model, SMC concentrations
+in the on-site and off-site air, comparisons of concentrations of
+HHCB and AHTN with other studies, concentrations of AHTN, HHCB, and
+OTNE in the air during warm and cold seasons, concentrations of PCMs,
+NMs and MCMs in WWTP, removal efficiencies of SMCs, comparisons of
+NM concentrations between 2003/2004 and 2017, mass balance of HHCB,
+correlations between measured and modeled air concentration, estimated
+proportions of different processes by the model, contributions of
+HHCB from WWTP and sensitivity analysis, and additional 16 references
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.est.4c00840/suppl_file/es4c00840_si_001.pdf" ext-link-type="uri">PDF</ext-link>)</p></list-item></list></sec><sec id="notes1" disp-level="1"><title>Author Contributions</title><p><sup>⊥</sup> W. L.
+and C. S. contributed equally to this paper.</p></sec><sec id="notes2" disp-level="1"><title>Author Contributions</title><p><sup>#</sup> Author
+Information note: Date of death was April 28, 2021.</p></sec><sec id="notes5" disp-level="1"><p>Open access funded
+by the Environment and Climate Change Canada Library.</p></sec><sec id="notes4" disp-level="1"><p>The authors
+declare no competing financial interest.</p></sec><sec id="sec23" disp-level="1"><title>Supplementary Material</title><supplementary-material id="sifile1" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="es4c00840_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 2bc6/10976898/4336d9521e04/es4c00840_si_001.pdf?><?cloudpmc-bucket app?><?size 1460786?><caption><p>es4c00840_si_001.pdf</p></caption></media></supplementary-material></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Reiner J. L.; Kannan K.
+A survey of polycyclic musks in selected household
+commodities from the United States. Chemosphere
+2006, 62 (6), 867–73. 10.1016/j.chemosphere.2005.10.006.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chemosphere.2005.10.006"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16309730"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chemosphere&amp;title=A survey of polycyclic musks in selected household commodities from the United States&amp;author=J. L. Reiner&amp;author=K. Kannan&amp;volume=62&amp;issue=6&amp;publication_year=2006&amp;pages=867-73&amp;pmid=16309730&amp;doi=10.1016/j.chemosphere.2005.10.006&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Roosens L.; Covaci A.; Neels H.
+Concentrations of synthetic musk
+compounds in personal care and sanitation products and human exposure
+profiles through dermal application. Chemosphere
+2007, 69 (10), 1540–1547. 10.1016/j.chemosphere.2007.05.072.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chemosphere.2007.05.072"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17631381"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chemosphere&amp;title=Concentrations of synthetic musk compounds in personal care and sanitation products and human exposure profiles through dermal application&amp;author=L. Roosens&amp;author=A. Covaci&amp;author=H. Neels&amp;volume=69&amp;issue=10&amp;publication_year=2007&amp;pages=1540-1547&amp;pmid=17631381&amp;doi=10.1016/j.chemosphere.2007.05.072&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Rimkus G. G.
+Polycyclic
+musk fragrances in the aquatic environment. Toxicol. Lett.
+1999, 111 (1–2), 37–56. 10.1016/S0378-4274(99)00191-5.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0378-4274(99)00191-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="10630702"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Toxicol. Lett.&amp;title=Polycyclic musk fragrances in the aquatic environment&amp;author=G. G. Rimkus&amp;volume=111&amp;issue=1–2&amp;publication_year=1999&amp;pages=37-56&amp;pmid=10630702&amp;doi=10.1016/S0378-4274(99)00191-5&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Wong F.; Robson M.; Melymuk L.; Shunthirasingham C.; Alexandrou N.; Shoeib M.; Luk E.; Helm P.; Diamond M. L.; Hung H.
+Urban sources of synthetic
+musk compounds
+to the environment. Environ. Sci. Process. Impacts
+2019, 21 (1), 74–88. 10.1039/C8EM00341F.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C8EM00341F"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30575830"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Process. Impacts&amp;title=Urban sources of synthetic musk compounds to the environment&amp;author=F. Wong&amp;author=M. Robson&amp;author=L. Melymuk&amp;author=C. Shunthirasingham&amp;author=N. Alexandrou&amp;volume=21&amp;issue=1&amp;publication_year=2019&amp;pages=74-88&amp;pmid=30575830&amp;doi=10.1039/C8EM00341F&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Sánchez-Piñero J.; Novo-Quiza N.; Moreda-Piñeiro J.; Turnes-Carou I.; Muniategui-Lorenzo S.; López-Mahía P.
+Multi-class organic
+pollutants in atmospheric particulate matter (PM2.5) from a Southwestern
+Europe industrial area: Levels, sources and human health risk. Environ. Res.
+2022, 214, 114195. 10.1016/j.envres.2022.114195.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.envres.2022.114195"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36030919"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Res.&amp;title=Multi-class organic pollutants in atmospheric particulate matter (PM2.5) from a Southwestern Europe industrial area: Levels, sources and human health risk&amp;author=J. Sánchez-Piñero&amp;author=N. Novo-Quiza&amp;author=J. Moreda-Piñeiro&amp;author=I. Turnes-Carou&amp;author=S. Muniategui-Lorenzo&amp;volume=214&amp;publication_year=2022&amp;pages=114195&amp;pmid=36030919&amp;doi=10.1016/j.envres.2022.114195&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">García-Pimentel M.; Campillo J. A.; Castaño-Ortiz J. M.; Llorca M.; León V. M.
+Occurrence and distribution of contaminants of legacy
+and emerging concern in surface waters of two Western Mediterranean
+coastal areas: Mar Menor Lagoon and Ebro Delta. Mar. Pollut. Bull.
+2023, 187, 114542. 10.1016/j.marpolbul.2022.114542.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.marpolbul.2022.114542"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="36669297"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Mar. Pollut. Bull.&amp;title=Occurrence and distribution of contaminants of legacy and emerging concern in surface waters of two Western Mediterranean coastal areas: Mar Menor Lagoon and Ebro Delta&amp;author=M. García-Pimentel&amp;author=J. A. Campillo&amp;author=J. M. Castaño-Ortiz&amp;author=M. Llorca&amp;author=V. M. León&amp;volume=187&amp;publication_year=2023&amp;pages=114542&amp;pmid=36669297&amp;doi=10.1016/j.marpolbul.2022.114542&amp;"/></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Sumner N. R.; Guitart C.; Fuentes G.; Readman J. W.
+Inputs and distributions
+of synthetic musk fragrances in an estuarine and coastal environment;
+a case study. Environ. Pollut.
+2010, 158 (1), 215–222. 10.1016/j.envpol.2009.07.018.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.envpol.2009.07.018"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19656600"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Pollut.&amp;title=Inputs and distributions of synthetic musk fragrances in an estuarine and coastal environment; a case study&amp;author=N. R. Sumner&amp;author=C. Guitart&amp;author=G. Fuentes&amp;author=J. W. Readman&amp;volume=158&amp;issue=1&amp;publication_year=2010&amp;pages=215-222&amp;pmid=19656600&amp;doi=10.1016/j.envpol.2009.07.018&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Che J. S.; Yu R. P.; Song Q. J.; Wang L. P.; Wu S. F.
+Determination
+of synthetic musks in the sediment of the Taihu lake by using accelerated
+solvent extraction (ASE) and GC/MS. Int. J.
+Environ. Anal. Chem.
+2011, 91 (4), 387–399. 10.1080/03067311003782633.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1080/03067311003782633"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Int. J. Environ. Anal. Chem.&amp;title=Determination of synthetic musks in the sediment of the Taihu lake by using accelerated solvent extraction (ASE) and GC/MS&amp;author=J. S. Che&amp;author=R. P. Yu&amp;author=Q. J. Song&amp;author=L. P. Wang&amp;author=S. F. Wu&amp;volume=91&amp;issue=4&amp;publication_year=2011&amp;pages=387-399&amp;doi=10.1080/03067311003782633&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Vallecillos L.; Borrull F.; Pocurull E.
+On-line coupling of
+solid-phase extraction
+to gas chromatography–mass spectrometry to determine musk fragrances
+in wastewater. J. Chromatogr.
+2014, 1364, 1–11. 10.1016/j.chroma.2014.08.018.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chroma.2014.08.018"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25240651"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Chromatogr.&amp;title=On-line coupling of solid-phase extraction to gas chromatography–mass spectrometry to determine musk fragrances in wastewater&amp;author=L. Vallecillos&amp;author=F. Borrull&amp;author=E. Pocurull&amp;volume=1364&amp;publication_year=2014&amp;pages=1-11&amp;pmid=25240651&amp;doi=10.1016/j.chroma.2014.08.018&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Košnář Z.; Mercl F.; Chane A. D.; Pierdonà L.; Míchal P.; Tlustoš P.
+Occurrence of synthetic polycyclic
+and nitro musk compounds in sewage sludge from municipal wastewater
+treatment plants. Sci. Total Environ.
+2021, 801, 149777. 10.1016/j.scitotenv.2021.149777.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.scitotenv.2021.149777"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34428658"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Total Environ.&amp;title=Occurrence of synthetic polycyclic and nitro musk compounds in sewage sludge from municipal wastewater treatment plants&amp;author=Z. Košnář&amp;author=F. Mercl&amp;author=A. D. Chane&amp;author=L. Pierdonà&amp;author=P. Míchal&amp;volume=801&amp;publication_year=2021&amp;pages=149777&amp;pmid=34428658&amp;doi=10.1016/j.scitotenv.2021.149777&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Nakata H.; Sasaki H.; Takemura A.; Yoshioka M.; Tanabe S.; Kannan K.
+Bioaccumulation, temporal
+trend, and geographical distribution
+of synthetic musks in the marine environment. Environ. Sci. Technol.
+2007, 41 (7), 2216–2222. 10.1021/es0623818.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/es0623818"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17438766"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=Bioaccumulation, temporal trend, and geographical distribution of synthetic musks in the marine environment&amp;author=H. Nakata&amp;author=H. Sasaki&amp;author=A. Takemura&amp;author=M. Yoshioka&amp;author=S. Tanabe&amp;volume=41&amp;issue=7&amp;publication_year=2007&amp;pages=2216-2222&amp;pmid=17438766&amp;doi=10.1021/es0623818&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Schiavone A.; Kannan K.; Horii Y.; Focardi S.; Corsolini S.
+Polybrominated
+diphenyl ethers, polychlorinated naphthalenes and polycyclic musks
+in human fat from Italy: comparison to polychlorinated biphenyls and
+organochlorine pesticides. Environ. Pollut.
+2010, 158 (2), 599–606. 10.1016/j.envpol.2009.08.011.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.envpol.2009.08.011"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19796858"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Pollut.&amp;title=Polybrominated diphenyl ethers, polychlorinated naphthalenes and polycyclic musks in human fat from Italy: comparison to polychlorinated biphenyls and organochlorine pesticides&amp;author=A. Schiavone&amp;author=K. Kannan&amp;author=Y. Horii&amp;author=S. Focardi&amp;author=S. Corsolini&amp;volume=158&amp;issue=2&amp;publication_year=2010&amp;pages=599-606&amp;pmid=19796858&amp;doi=10.1016/j.envpol.2009.08.011&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Sousa S.; Pestana D.; Faria G.; Vasconcelos F.; Delerue-Matos C.; Calhau C.; Domingues V. F.
+Method
+development for the determination of Synthetic Musks and Organophosphorus
+Pesticides in Human Adipose Tissue. J. Pharm.
+Biomed. Anal.
+2020, 191, 113598. 10.1016/j.jpba.2020.113598.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jpba.2020.113598"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32947168"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Pharm. Biomed. Anal.&amp;title=Method development for the determination of Synthetic Musks and Organophosphorus Pesticides in Human Adipose Tissue&amp;author=S. Sousa&amp;author=D. Pestana&amp;author=G. Faria&amp;author=F. Vasconcelos&amp;author=C. Delerue-Matos&amp;volume=191&amp;publication_year=2020&amp;pages=113598&amp;pmid=32947168&amp;doi=10.1016/j.jpba.2020.113598&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Peck A. M.; Hornbuckle K. C.
+Synthetic Musk Fragrances in Lake Michigan. Environ. Sci. Technol.
+2004, 38 (2), 367–372. 10.1021/es034769y.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/es034769y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="14750709"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=Synthetic Musk Fragrances in Lake Michigan&amp;author=A. M. Peck&amp;author=K. C. Hornbuckle&amp;volume=38&amp;issue=2&amp;publication_year=2004&amp;pages=367-372&amp;pmid=14750709&amp;doi=10.1021/es034769y&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Yamagishi T.; Miyazaki T.; Horii S.; Kaneko S.
+Identification of musk
+xylene and musk ketone in freshwater fish collected from the Tama
+River. Tokyo. Bull. Environ. Contam. Toxicol.
+1981, 26, 656–662. 10.1007/BF01622152.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/BF01622152"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="7260436"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Tokyo. Bull. Environ. Contam. Toxicol.&amp;title=Identification of musk xylene and musk ketone in freshwater fish collected from the Tama River&amp;author=T. Yamagishi&amp;author=T. Miyazaki&amp;author=S. Horii&amp;author=S. Kaneko&amp;volume=26&amp;publication_year=1981&amp;pages=656-662&amp;pmid=7260436&amp;doi=10.1007/BF01622152&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Taylor K. M.; Weisskopf M.; Shine J.
+Human exposure to nitro musks and
+the evaluation of their potential toxicity: An overview. Environ. Health: Global Access Sci. Source
+2014, 13 (1), 14. 10.1186/1476-069X-13-14.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1186/1476-069X-13-14"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4007519"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24618224"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Health: Global Access Sci. Source&amp;title=Human exposure to nitro musks and the evaluation of their potential toxicity: An overview&amp;author=K. M. Taylor&amp;author=M. Weisskopf&amp;author=J. Shine&amp;volume=13&amp;issue=1&amp;publication_year=2014&amp;pages=14&amp;pmid=24618224&amp;doi=10.1186/1476-069X-13-14&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Spencer P. S.; Bischoff-Fenton M. C.; Moreno O. M.; Opdyke D. L.; Ford R. A.
+Neurotoxic
+properties of musk ambrette. Toxicol. Appl.
+Pharmacol.
+1984, 75 (3), 571–575. 10.1016/0041-008X(84)90194-7.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0041-008X(84)90194-7"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="6474483"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Toxicol. Appl. Pharmacol.&amp;title=Neurotoxic properties of musk ambrette&amp;author=P. S. Spencer&amp;author=M. C. Bischoff-Fenton&amp;author=O. M. Moreno&amp;author=D. L. Opdyke&amp;author=R. A. Ford&amp;volume=75&amp;issue=3&amp;publication_year=1984&amp;pages=571-575&amp;pmid=6474483&amp;doi=10.1016/0041-008X(84)90194-7&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Eschke H.-D.; Traud J.; Dibowski H.-J.
+Untersuchungen zum
+Vorkommen polycyclischer
+Moschus-Duftstoffe in verschiedenen Umweltkompartimenten. Umweltwiss. Schadstoff.-Forsch.
+1994, 6 (4), 183. 10.1007/BF03166352.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/BF03166352"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Umweltwiss. Schadstoff.-Forsch.&amp;title=Untersuchungen zum Vorkommen polycyclischer Moschus-Duftstoffe in verschiedenen Umweltkompartimenten&amp;author=H.-D. Eschke&amp;author=J. Traud&amp;author=H.-J. Dibowski&amp;volume=6&amp;issue=4&amp;publication_year=1994&amp;pages=183&amp;doi=10.1007/BF03166352&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Matysiak J.; Gorzel M.; Skrzypek A.
+Synthetic musk odorants in cosmetic
+products. Arch. Physiother. Glob. Res.
+2021, 25 (1), 43–51. 10.15442/apgr.25.1.5.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.15442/apgr.25.1.5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Arch. Physiother. Glob. Res.&amp;title=Synthetic musk odorants in cosmetic products&amp;author=J. Matysiak&amp;author=M. Gorzel&amp;author=A. Skrzypek&amp;volume=25&amp;issue=1&amp;publication_year=2021&amp;pages=43-51&amp;doi=10.15442/apgr.25.1.5&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Parolini M.; Magni S.; Traversi I.; Villa S.; Finizio A.; Binelli A.
+Environmentally relevant
+concentrations of galaxolide
+(HHCB) and tonalide (AHTN) induced oxidative and genetic damage in
+Dreissena polymorpha. J. Hazard. Mater.
+2015, 285, 1–10. 10.1016/j.jhazmat.2014.11.037.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jhazmat.2014.11.037"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25462865"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Hazard. Mater.&amp;title=Environmentally relevant concentrations of galaxolide (HHCB) and tonalide (AHTN) induced oxidative and genetic damage in Dreissena polymorpha&amp;author=M. Parolini&amp;author=S. Magni&amp;author=I. Traversi&amp;author=S. Villa&amp;author=A. Finizio&amp;volume=285&amp;publication_year=2015&amp;pages=1-10&amp;pmid=25462865&amp;doi=10.1016/j.jhazmat.2014.11.037&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Schreurs R. H.; Legler J.; Artola-Garicano E.; Sinnige T. L.; Lanser P. H.; Seinen W.; Van der
+Burg B.
+In vitro and in vivo antiestrogenic
+effects of polycyclic musks in zebrafish. Environ.
+Sci. Technol.
+2004, 38 (4), 997–1002. 10.1021/es034648y.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/es034648y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="14998010"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=In vitro and in vivo antiestrogenic effects of polycyclic musks in zebrafish&amp;author=R. H. Schreurs&amp;author=J. Legler&amp;author=E. Artola-Garicano&amp;author=T. L. Sinnige&amp;author=P. H. Lanser&amp;volume=38&amp;issue=4&amp;publication_year=2004&amp;pages=997-1002&amp;pmid=14998010&amp;doi=10.1021/es034648y&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Bester K.
+Analysis of
+musk fragrances in environmental samples. J.
+Chromatogr.
+2009, 1216 (3), 470–480. 10.1016/j.chroma.2008.08.093.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chroma.2008.08.093"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="18786673"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Chromatogr.&amp;title=Analysis of musk fragrances in environmental samples&amp;author=K. Bester&amp;volume=1216&amp;issue=3&amp;publication_year=2009&amp;pages=470-480&amp;pmid=18786673&amp;doi=10.1016/j.chroma.2008.08.093&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Wang T.; Zou H.; Li D.; Gao J.; Bu Q.; Wang Z.
+Global distribution
+and ecological risk assessment of synthetic musks in the environment. Environ. Pollut.
+2023, 331, 121893. 10.1016/j.envpol.2023.121893.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.envpol.2023.121893"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37245793"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Pollut.&amp;title=Global distribution and ecological risk assessment of synthetic musks in the environment&amp;author=T. Wang&amp;author=H. Zou&amp;author=D. Li&amp;author=J. Gao&amp;author=Q. Bu&amp;volume=331&amp;publication_year=2023&amp;pages=121893&amp;pmid=37245793&amp;doi=10.1016/j.envpol.2023.121893&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Kallenborn R.; Gatermann R.; Planting S.; Rimkus G. G.; Lund M.; Schlabach M.; Burkow I. C.
+Gas chromatographic determination
+of synthetic musk compounds in Norwegian air samples. J. Chromatogr.
+1999, 846 (1–2), 295–306. 10.1016/S0021-9673(99)00259-9.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0021-9673(99)00259-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Chromatogr.&amp;title=Gas chromatographic determination of synthetic musk compounds in Norwegian air samples&amp;author=R. Kallenborn&amp;author=R. Gatermann&amp;author=S. Planting&amp;author=G. G. Rimkus&amp;author=M. Lund&amp;volume=846&amp;issue=1–2&amp;publication_year=1999&amp;pages=295-306&amp;doi=10.1016/S0021-9673(99)00259-9&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Xie Z.; Ebinghaus R.; Temme C.; Heemken O.; Ruck W.
+Air–
+sea exchange fluxes of synthetic polycyclic musks in the North Sea
+and the Arctic. Environ. Sci. Technol.
+2007, 41 (16), 5654–5659. 10.1021/es0704434.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/es0704434"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17874769"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=Air– sea exchange fluxes of synthetic polycyclic musks in the North Sea and the Arctic&amp;author=Z. Xie&amp;author=R. Ebinghaus&amp;author=C. Temme&amp;author=O. Heemken&amp;author=W. Ruck&amp;volume=41&amp;issue=16&amp;publication_year=2007&amp;pages=5654-5659&amp;pmid=17874769&amp;doi=10.1021/es0704434&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Villa S.; Vighi M.; Finizio A.
+Theoretical
+and experimental evidences
+of medium range atmospheric transport processes of polycyclic musk
+fragrances. Sci. Total Environ.
+2014, 481, 27–34. 10.1016/j.scitotenv.2014.02.017.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.scitotenv.2014.02.017"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24572929"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Total Environ.&amp;title=Theoretical and experimental evidences of medium range atmospheric transport processes of polycyclic musk fragrances&amp;author=S. Villa&amp;author=M. Vighi&amp;author=A. Finizio&amp;volume=481&amp;publication_year=2014&amp;pages=27-34&amp;pmid=24572929&amp;doi=10.1016/j.scitotenv.2014.02.017&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Ramírez N.; Marcé R. M.; Borrull F.
+Development of a thermal desorption-gas
+chromatography–mass spectrometry method for determining personal
+care products in air. J. Chromatogr.
+2010, 1217 (26), 4430–4438. 10.1016/j.chroma.2010.04.049.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chroma.2010.04.049"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20483421"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Chromatogr.&amp;title=Development of a thermal desorption-gas chromatography–mass spectrometry method for determining personal care products in air&amp;author=N. Ramírez&amp;author=R. M. Marcé&amp;author=F. Borrull&amp;volume=1217&amp;issue=26&amp;publication_year=2010&amp;pages=4430-4438&amp;pmid=20483421&amp;doi=10.1016/j.chroma.2010.04.049&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">Peck A. M.; Hornbuckle K. C.
+Synthetic musk fragrances in urban and rural air of
+Iowa and the Great Lakes. Atmos. Environ.
+2006, 40 (32), 6101–6111. 10.1016/j.atmosenv.2006.05.058.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.atmosenv.2006.05.058"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Atmos. Environ.&amp;title=Synthetic musk fragrances in urban and rural air of Iowa and the Great Lakes&amp;author=A. M. Peck&amp;author=K. C. Hornbuckle&amp;volume=40&amp;issue=32&amp;publication_year=2006&amp;pages=6101-6111&amp;doi=10.1016/j.atmosenv.2006.05.058&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">McDonough C. A.; Helm P. A.; Muir D.; Puggioni G.; Lohmann R.
+Polycyclic
+musks in the air and water of the lower Great Lakes: spatial distribution
+and volatilization from surface waters. Environ.
+Sci. Technol.
+2016, 50 (21), 11575–11583. 10.1021/acs.est.6b03657.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.est.6b03657"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27679873"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=Polycyclic musks in the air and water of the lower Great Lakes: spatial distribution and volatilization from surface waters&amp;author=C. A. McDonough&amp;author=P. A. Helm&amp;author=D. Muir&amp;author=G. Puggioni&amp;author=R. Lohmann&amp;volume=50&amp;issue=21&amp;publication_year=2016&amp;pages=11575-11583&amp;pmid=27679873&amp;doi=10.1021/acs.est.6b03657&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Smyth S. A.; Lishman L. A.; McBean E. A.; Kleywegt S.; Yang J. J.; Svoboda M. L.; Ormonde S.; Pileggi V.; Lee H. B.; Seto P.
+Polycyclic and nitro musks in Canadian municipal wastewater: occurrence
+and removal in wastewater treatment. Water Qual.
+Res. J. Can.
+2007, 42 (3), 138–152. 10.2166/wqrj.2007.018.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.2166/wqrj.2007.018"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Water Qual. Res. J. Can.&amp;title=Polycyclic and nitro musks in Canadian municipal wastewater: occurrence and removal in wastewater treatment&amp;author=S. A. Smyth&amp;author=L. A. Lishman&amp;author=E. A. McBean&amp;author=S. Kleywegt&amp;author=J. J. Yang&amp;volume=42&amp;issue=3&amp;publication_year=2007&amp;pages=138-152&amp;doi=10.2166/wqrj.2007.018&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Upadhyay N.; Sun Q.; Allen J. O.; Westerhoff P.; Herckes P.
+Synthetic musk emissions
+from wastewater aeration basins. Water Res.
+2011, 45 (3), 1071–1078. 10.1016/j.watres.2010.10.024.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.watres.2010.10.024"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="21122886"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Water Res.&amp;title=Synthetic musk emissions from wastewater aeration basins&amp;author=N. Upadhyay&amp;author=Q. Sun&amp;author=J. O. Allen&amp;author=P. Westerhoff&amp;author=P. Herckes&amp;volume=45&amp;issue=3&amp;publication_year=2011&amp;pages=1071-1078&amp;pmid=21122886&amp;doi=10.1016/j.watres.2010.10.024&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Smyth S. A.; Lishman L. A.; McBean E. A.; Kleywegt S.; Yang J. J.; Svoboda M. L.; Lee H. B.; Seto P.
+Seasonal occurrence
+and removal of polycyclic and nitro musks from wastewater treatment
+plants in Ontario. Canada. J. Environ. Eng.
+Sci.
+2008, 7 (4), 299–317. 10.1139/S08-002.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1139/S08-002"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Canada. J. Environ. Eng. Sci.&amp;title=Seasonal occurrence and removal of polycyclic and nitro musks from wastewater treatment plants in Ontario&amp;author=S. A. Smyth&amp;author=L. A. Lishman&amp;author=E. A. McBean&amp;author=S. Kleywegt&amp;author=J. J. Yang&amp;volume=7&amp;issue=4&amp;publication_year=2008&amp;pages=299-317&amp;doi=10.1139/S08-002&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Guerra P.; Teslic S.; Shah A.; Albert A.; Gewurtz S. B.; Smyth S. A.
+Occurrence and removal of triclosan in Canadian wastewater
+systems. Environ. Sci. Pollut. R.
+2019, 26 (31), 31873–31886. 10.1007/s11356-019-06338-w.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s11356-019-06338-w"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31489545"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Pollut. R.&amp;title=Occurrence and removal of triclosan in Canadian wastewater systems&amp;author=P. Guerra&amp;author=S. Teslic&amp;author=A. Shah&amp;author=A. Albert&amp;author=S. B. Gewurtz&amp;volume=26&amp;issue=31&amp;publication_year=2019&amp;pages=31873-31886&amp;pmid=31489545&amp;doi=10.1007/s11356-019-06338-w&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Lee H. B.; Peart T. E.; Sarafin K.
+Occurrence of polycyclic and nitro
+musk compounds in Canadian sludge and wastewater samples. Water Qual. Res. J. Can.
+2003, 38 (4), 683–702. 10.2166/wqrj.2003.043.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.2166/wqrj.2003.043"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Water Qual. Res. J. Can.&amp;title=Occurrence of polycyclic and nitro musk compounds in Canadian sludge and wastewater samples&amp;author=H. B. Lee&amp;author=T. E. Peart&amp;author=K. Sarafin&amp;volume=38&amp;issue=4&amp;publication_year=2003&amp;pages=683-702&amp;doi=10.2166/wqrj.2003.043&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Mackay D.; Arnot J. A.
+The application
+of fugacity and activity to simulating
+the environmental fate of organic contaminants.. J. Chem. Eng. Data
+2011, 56 (4), 1348–1355. 10.1021/je101158y.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/je101158y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Chem. Eng. Data&amp;title=The application of fugacity and activity to simulating the environmental fate of organic contaminants.&amp;author=D. Mackay&amp;author=J. A. Arnot&amp;volume=56&amp;issue=4&amp;publication_year=2011&amp;pages=1348-1355&amp;doi=10.1021/je101158y&amp;"/></mixed-citation></ref><ref id="ref36"><mixed-citation id="cit36"><named-content content-type="citation-string">Mackay D.Multimedia Environmental
+Models: The Fugacity Approach. CRC Press, 2001.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=Multimedia Environmental Models: The Fugacity Approach&amp;publication_year=2001&amp;"/></mixed-citation></ref><ref id="ref37"><mixed-citation id="cit37"><named-content content-type="citation-string">Li W. L.; McDaniel T. V.; de Solla S. R.; Bradley L.; Dove A.; McGoldrick D.; Helm P.; Hung H.
+Temporal trends of
+legacy and current-use halogenated flame retardants in Lake Ontario
+in relation to atmospheric loadings, sources, and environmental fate. Environ. Sci. Technol.
+2023, 57 (38), 14396–14406. 10.1021/acs.est.3c04876.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.est.3c04876"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC10537453"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="37695984"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=Temporal trends of legacy and current-use halogenated flame retardants in Lake Ontario in relation to atmospheric loadings, sources, and environmental fate&amp;author=W. L. Li&amp;author=T. V. McDaniel&amp;author=S. R. de Solla&amp;author=L. Bradley&amp;author=A. Dove&amp;volume=57&amp;issue=38&amp;publication_year=2023&amp;pages=14396-14406&amp;pmid=37695984&amp;doi=10.1021/acs.est.3c04876&amp;"/></mixed-citation></ref><ref id="ref38"><mixed-citation id="cit38"><named-content content-type="citation-string">Saini A.; Clarke J.; Harner T.
+Direct measurements
+of polyurethane
+foam (PUF) – air partitioning coefficients for chemicals of
+emerging concern capable of equilibrating in PUF disk samplers. Chemosphere
+2019, 234, 925–930. 10.1016/j.chemosphere.2019.06.134.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chemosphere.2019.06.134"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="31519101"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chemosphere&amp;title=Direct measurements of polyurethane foam (PUF) – air partitioning coefficients for chemicals of emerging concern capable of equilibrating in PUF disk samplers&amp;author=A. Saini&amp;author=J. Clarke&amp;author=T. Harner&amp;volume=234&amp;publication_year=2019&amp;pages=925-930&amp;pmid=31519101&amp;doi=10.1016/j.chemosphere.2019.06.134&amp;"/></mixed-citation></ref><ref id="ref39"><mixed-citation id="cit39"><named-content content-type="citation-string">Shoeib M.; Schuster J.; Rauert C.; Su K.; Smyth S. A.; Harner T.
+Emission of poly and perfluoroalkyl
+substances, UV-filters
+and siloxanes to air from wastewater treatment plants. Environ. Pollut.
+2016, 218, 595–604. 10.1016/j.envpol.2016.07.043.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.envpol.2016.07.043"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27476425"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Pollut.&amp;title=Emission of poly and perfluoroalkyl substances, UV-filters and siloxanes to air from wastewater treatment plants&amp;author=M. Shoeib&amp;author=J. Schuster&amp;author=C. Rauert&amp;author=K. Su&amp;author=S. A. Smyth&amp;volume=218&amp;publication_year=2016&amp;pages=595-604&amp;pmid=27476425&amp;doi=10.1016/j.envpol.2016.07.043&amp;"/></mixed-citation></ref><ref id="ref40"><mixed-citation id="cit40"><named-content content-type="citation-string">O’Brien J. W.; Thai P. K.; Eaglesham G.; Ort C.; Scheidegger A.; Carter S.; Lai F. Y.; Mueller J. F.
+A model
+to estimate
+the population contributing to the wastewater using samples collected
+on census day. Environ. Sci. Technol.
+2014, 48 (1), 517–525. 10.1021/es403251g.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/es403251g"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24283359"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=A model to estimate the population contributing to the wastewater using samples collected on census day&amp;author=J. W. O’Brien&amp;author=P. K. Thai&amp;author=G. Eaglesham&amp;author=C. Ort&amp;author=A. Scheidegger&amp;volume=48&amp;issue=1&amp;publication_year=2014&amp;pages=517-525&amp;pmid=24283359&amp;doi=10.1021/es403251g&amp;"/></mixed-citation></ref><ref id="ref41"><mixed-citation id="cit41"><named-content content-type="citation-string">Wang Q.; Hernández-Crespo C.; Santoni M.; Van Hulle S.; Rousseau D. P.
+Horizontal subsurface
+flow constructed wetlands as
+tertiary treatment: can they be an efficient barrier for microplastics
+pollution?. Sci. Total Environ.
+2020, 721, 137785. 10.1016/j.scitotenv.2020.137785.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.scitotenv.2020.137785"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32179353"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Total Environ.&amp;title=Horizontal subsurface flow constructed wetlands as tertiary treatment: can they be an efficient barrier for microplastics pollution?&amp;author=Q. Wang&amp;author=C. Hernández-Crespo&amp;author=M. Santoni&amp;author=S. Van Hulle&amp;author=D. P. Rousseau&amp;volume=721&amp;publication_year=2020&amp;pages=137785&amp;pmid=32179353&amp;doi=10.1016/j.scitotenv.2020.137785&amp;"/></mixed-citation></ref><ref id="ref42"><mixed-citation id="cit42"><named-content content-type="citation-string">Yang J. J.; Metcalfe C. D.
+Fate of synthetic
+musks in a domestic wastewater treatment
+plant and in an agricultural field amended with biosolids. Sci. Total Environ.
+2006, 363 (1–3), 149–165. 10.1016/j.scitotenv.2005.06.022.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.scitotenv.2005.06.022"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16081141"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Total Environ.&amp;title=Fate of synthetic musks in a domestic wastewater treatment plant and in an agricultural field amended with biosolids&amp;author=J. J. Yang&amp;author=C. D. Metcalfe&amp;volume=363&amp;issue=1–3&amp;publication_year=2006&amp;pages=149-165&amp;pmid=16081141&amp;doi=10.1016/j.scitotenv.2005.06.022&amp;"/></mixed-citation></ref><ref id="ref43"><mixed-citation id="cit43"><named-content content-type="citation-string">Lishman L.; Smyth S. A.; Sarafin K.; Kleywegt S.; Toito J.; Peart T.; Lee B.; Servos M.; Beland M.; Seto P.
+Occurrence and reductions
+of pharmaceuticals and personal care products
+and estrogens by municipal wastewater treatment plants in Ontario. Canada. Sci. Total Environ.
+2006, 367 (2–3), 544–558. 10.1016/j.scitotenv.2006.03.021.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.scitotenv.2006.03.021"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16697441"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Canada. Sci. Total Environ.&amp;title=Occurrence and reductions of pharmaceuticals and personal care products and estrogens by municipal wastewater treatment plants in Ontario&amp;author=L. Lishman&amp;author=S. A. Smyth&amp;author=K. Sarafin&amp;author=S. Kleywegt&amp;author=J. Toito&amp;volume=367&amp;issue=2–3&amp;publication_year=2006&amp;pages=544-558&amp;pmid=16697441&amp;doi=10.1016/j.scitotenv.2006.03.021&amp;"/></mixed-citation></ref><ref id="ref44"><mixed-citation id="cit44"><named-content content-type="citation-string">Li W. L.; Zhang Z. F.; Kilgallon J.; Sparham C.; Li Y. F.; Yuan Y. X.
+Fate of household
+and personal care chemicals in typical
+urban wastewater treatment plants indicate different seasonal patterns
+and removal mechanisms. Environ. Pollut.
+2022, 294, 118618. 10.1016/j.envpol.2021.118618.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.envpol.2021.118618"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="34863890"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Pollut.&amp;title=Fate of household and personal care chemicals in typical urban wastewater treatment plants indicate different seasonal patterns and removal mechanisms&amp;author=W. L. Li&amp;author=Z. F. Zhang&amp;author=J. Kilgallon&amp;author=C. Sparham&amp;author=Y. F. Li&amp;volume=294&amp;publication_year=2022&amp;pages=118618&amp;pmid=34863890&amp;doi=10.1016/j.envpol.2021.118618&amp;"/></mixed-citation></ref><ref id="ref45"><mixed-citation id="cit45"><named-content content-type="citation-string">Li W. L.; Zhang Z. F.; Ma W. L.; Liu L. Y.; Song W. W.; Li Y. F.
+An evaluation on
+the intra-day dynamics, seasonal variations and
+removal of selected pharmaceuticals and personal care products from
+urban wastewater treatment plants. Sci. Total
+Environ.
+2018, 640–641, 1139–1147. 10.1016/j.scitotenv.2018.05.362.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.scitotenv.2018.05.362"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30021279"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Total Environ.&amp;title=An evaluation on the intra-day dynamics, seasonal variations and removal of selected pharmaceuticals and personal care products from urban wastewater treatment plants&amp;author=W. L. Li&amp;author=Z. F. Zhang&amp;author=W. L. Ma&amp;author=L. Y. Liu&amp;author=W. W. Song&amp;volume=640–641&amp;publication_year=2018&amp;pages=1139-1147&amp;pmid=30021279&amp;doi=10.1016/j.scitotenv.2018.05.362&amp;"/></mixed-citation></ref><ref id="ref46"><mixed-citation id="cit46"><named-content content-type="citation-string">Homem V.; Silva J. A.; Ratola N.; Santos L.; Alves A.
+Long lasting
+perfume–A review of synthetic musks in WWTPs. J. Environ. Manage.
+2015, 149, 168–192. 10.1016/j.jenvman.2014.10.008.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jenvman.2014.10.008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25463582"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Environ. Manage.&amp;title=Long lasting perfume–A review of synthetic musks in WWTPs&amp;author=V. Homem&amp;author=J. A. Silva&amp;author=N. Ratola&amp;author=L. Santos&amp;author=A. Alves&amp;volume=149&amp;publication_year=2015&amp;pages=168-192&amp;pmid=25463582&amp;doi=10.1016/j.jenvman.2014.10.008&amp;"/></mixed-citation></ref><ref id="ref47"><mixed-citation id="cit47"><named-content content-type="citation-string">Horii Y.; Reiner J. L.; Loganathan B. G.; Kumar K. S.; Sajwan K.; Kannan K.
+Occurrence and fate
+of polycyclic musks in wastewater
+treatment plants in Kentucky and Georgia, USA. Chemosphere
+2007, 68 (11), 2011–2020. 10.1016/j.chemosphere.2007.04.054.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chemosphere.2007.04.054"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="17553543"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chemosphere&amp;title=Occurrence and fate of polycyclic musks in wastewater treatment plants in Kentucky and Georgia, USA&amp;author=Y. Horii&amp;author=J. L. Reiner&amp;author=B. G. Loganathan&amp;author=K. S. Kumar&amp;author=K. Sajwan&amp;volume=68&amp;issue=11&amp;publication_year=2007&amp;pages=2011-2020&amp;pmid=17553543&amp;doi=10.1016/j.chemosphere.2007.04.054&amp;"/></mixed-citation></ref><ref id="ref48"><mixed-citation id="cit48"><named-content content-type="citation-string">Villa S.; Assi L.; Ippolito A.; Bonfanti P.; Finizio A.
+First evidences
+of the occurrence of polycyclic synthetic musk fragrances in surface
+water systems in Italy: spatial and temporal trends in the Molgora
+River (Lombardia Region, Northern Italy). Sci.
+Total Environ.
+2012, 416, 137–141. 10.1016/j.scitotenv.2011.11.027.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.scitotenv.2011.11.027"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="22209400"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Sci. Total Environ.&amp;title=First evidences of the occurrence of polycyclic synthetic musk fragrances in surface water systems in Italy: spatial and temporal trends in the Molgora River (Lombardia Region, Northern Italy)&amp;author=S. Villa&amp;author=L. Assi&amp;author=A. Ippolito&amp;author=P. Bonfanti&amp;author=A. Finizio&amp;volume=416&amp;publication_year=2012&amp;pages=137-141&amp;pmid=22209400&amp;doi=10.1016/j.scitotenv.2011.11.027&amp;"/></mixed-citation></ref><ref id="ref49"><mixed-citation id="cit49"><named-content content-type="citation-string">Kong X.; Liu W.; He W.; Xu F.; Koelmans A. A.; Mooij W. M.
+Multimedia
+fate modeling of perfluorooctanoic acid (PFOA) and perfluorooctane
+sulphonate (PFOS) in the shallow lake Chaohu. China. Environ. Pollut.
+2018, 237, 339–347. 10.1016/j.envpol.2018.02.026.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.envpol.2018.02.026"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29501014"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=China. Environ. Pollut.&amp;title=Multimedia fate modeling of perfluorooctanoic acid (PFOA) and perfluorooctane sulphonate (PFOS) in the shallow lake Chaohu&amp;author=X. Kong&amp;author=W. Liu&amp;author=W. He&amp;author=F. Xu&amp;author=A. A. Koelmans&amp;volume=237&amp;publication_year=2018&amp;pages=339-347&amp;pmid=29501014&amp;doi=10.1016/j.envpol.2018.02.026&amp;"/></mixed-citation></ref><ref id="ref50"><mixed-citation id="cit50"><named-content content-type="citation-string">Cowan C. E.The Multi-media Fate
+Model: A Vital Tool for Predicting the Fate of Chemicals: Proceedings
+of a Workshop Organized by the Society of Environmental Toxicology
+and Chemistry (SETAC): Based on an International Task Force which
+Addressed the Application of Multi-media Fate Models to Regulatory
+Decision Making Held at Leuven, Belgium, April 14–16, 1994
+and Denver, Colorado, November 4–5, 1994. SETAC Press: 1995.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=The Multi-media Fate Model: A Vital Tool for Predicting the Fate of Chemicals: Proceedings of a Workshop Organized by the Society of Environmental Toxicology and Chemistry (SETAC): Based on an International Task Force which Addressed the Application of Multi-media Fate Models to Regulatory Decision Making Held at Leuven, Belgium, April 14–16, 1994 and Denver, Colorado, November 4–5, 1994&amp;publication_year=1995&amp;"/></mixed-citation></ref><ref id="ref51"><mixed-citation id="cit51"><named-content content-type="citation-string">Krasner S. W.; Westerhoff P.; Chen B.; Rittmann B. E.; Nam S.-N.; Amy G.
+Impact of wastewater treatment processes on organic carbon, organic
+nitrogen, and DBP precursors in effluent organic matter. Environ. Sci. Technol.
+2009, 43 (8), 2911–2918. 10.1021/es802443t.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/es802443t"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19475970"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=Impact of wastewater treatment processes on organic carbon, organic nitrogen, and DBP precursors in effluent organic matter&amp;author=S. W. Krasner&amp;author=P. Westerhoff&amp;author=B. Chen&amp;author=B. E. Rittmann&amp;author=S.-N. Nam&amp;volume=43&amp;issue=8&amp;publication_year=2009&amp;pages=2911-2918&amp;pmid=19475970&amp;doi=10.1021/es802443t&amp;"/></mixed-citation></ref><ref id="ref52"><mixed-citation id="cit52"><named-content content-type="citation-string">US
+EPA , Estimation Programs Interface
+Suite for Microsoft®
+Windows, v 4.11 or insert version used. United
+States Environmental Protection Agency: Washington, DC, USA, 2023.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=Estimation Programs Interface Suite for Microsoft® Windows, v 4.11 or insert version used&amp;publication_year=2023&amp;"/></mixed-citation></ref><ref id="ref53"><mixed-citation id="cit53"><named-content content-type="citation-string">Lee H. J.; Kim G. B.
+Removal rate and releases of polybrominated
+diphenyl
+ethers in two wastewater treatment plants. Korea.
+Ocean Sci. J.
+2017, 52, 193–205. 10.1007/s12601-017-0026-3.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1007/s12601-017-0026-3"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Korea. Ocean Sci. J.&amp;title=Removal rate and releases of polybrominated diphenyl ethers in two wastewater treatment plants&amp;author=H. J. Lee&amp;author=G. B. Kim&amp;volume=52&amp;publication_year=2017&amp;pages=193-205&amp;doi=10.1007/s12601-017-0026-3&amp;"/></mixed-citation></ref><ref id="ref54"><mixed-citation id="cit54"><named-content content-type="citation-string">Ozaki N.; Takamura Y.; Kojima K.; Kindaichi T.
+Loading and
+removal of PAHs in a wastewater treatment plant in a separated sewer
+system. Water Res.
+2015, 80, 337–45. 10.1016/j.watres.2015.05.002.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.watres.2015.05.002"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="26026633"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Water Res.&amp;title=Loading and removal of PAHs in a wastewater treatment plant in a separated sewer system&amp;author=N. Ozaki&amp;author=Y. Takamura&amp;author=K. Kojima&amp;author=T. Kindaichi&amp;volume=80&amp;publication_year=2015&amp;pages=337-45&amp;pmid=26026633&amp;doi=10.1016/j.watres.2015.05.002&amp;"/></mixed-citation></ref><ref id="ref55"><mixed-citation id="cit55"><named-content content-type="citation-string">Campolongo F.; Saltelli A.
+Sensitivity analysis
+of an environmental model: an
+application of different analysis methods. Reliab.
+Eng. Syst. Saf.
+1997, 57 (1), 49–69. 10.1016/S0951-8320(97)00021-5.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0951-8320(97)00021-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Reliab. Eng. Syst. Saf.&amp;title=Sensitivity analysis of an environmental model: an application of different analysis methods&amp;author=F. Campolongo&amp;author=A. Saltelli&amp;volume=57&amp;issue=1&amp;publication_year=1997&amp;pages=49-69&amp;doi=10.1016/S0951-8320(97)00021-5&amp;"/></mixed-citation></ref><ref id="ref56"><mixed-citation id="cit56"><named-content content-type="citation-string">Alaee M.; Arias P.; Sjodin A.; Bergman A.
+An overview
+of commercially
+used brominated flame retardants, their applications, their use patterns
+in different countries/regions and possible modes of release. Environ. Int.
+2003, 29 (6), 683–689. 10.1016/S0160-4120(03)00121-1.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0160-4120(03)00121-1"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="12850087"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Int.&amp;title=An overview of commercially used brominated flame retardants, their applications, their use patterns in different countries/regions and possible modes of release&amp;author=M. Alaee&amp;author=P. Arias&amp;author=A. Sjodin&amp;author=A. Bergman&amp;volume=29&amp;issue=6&amp;publication_year=2003&amp;pages=683-689&amp;pmid=12850087&amp;doi=10.1016/S0160-4120(03)00121-1&amp;"/></mixed-citation></ref><ref id="ref57"><mixed-citation id="cit57"><named-content content-type="citation-string">Wang D. G.; Norwood W.; Alaee M.; Byer J. D.; Brimble S.
+Review of
+recent advances in research on the toxicity, detection, occurrence
+and fate of cyclic volatile methyl siloxanes in the environment. Chemosphere
+2013, 93 (5), 711–25. 10.1016/j.chemosphere.2012.10.041.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chemosphere.2012.10.041"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23211328"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chemosphere&amp;title=Review of recent advances in research on the toxicity, detection, occurrence and fate of cyclic volatile methyl siloxanes in the environment&amp;author=D. G. Wang&amp;author=W. Norwood&amp;author=M. Alaee&amp;author=J. D. Byer&amp;author=S. Brimble&amp;volume=93&amp;issue=5&amp;publication_year=2013&amp;pages=711-25&amp;pmid=23211328&amp;doi=10.1016/j.chemosphere.2012.10.041&amp;"/></mixed-citation></ref><ref id="ref58"><mixed-citation id="cit58"><named-content content-type="citation-string">Houde M.; Czub G.; Small J. M.; Backus S.; Wang X.; Alaee M.; Muir D. C.
+Fractionation
+and bioaccumulation
+of perfluorooctane sulfonate (PFOS) isomers in a Lake Ontario food
+web. Environ. Sci. Technol.
+2008, 42 (24), 9397–403. 10.1021/es800906r.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/es800906r"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="19174922"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=Fractionation and bioaccumulation of perfluorooctane sulfonate (PFOS) isomers in a Lake Ontario food web&amp;author=M. Houde&amp;author=G. Czub&amp;author=J. M. Small&amp;author=S. Backus&amp;author=X. Wang&amp;volume=42&amp;issue=24&amp;publication_year=2008&amp;pages=9397-403&amp;pmid=19174922&amp;doi=10.1021/es800906r&amp;"/></mixed-citation></ref><ref id="ref59"><mixed-citation id="cit59"><named-content content-type="citation-string">de
+Wit C. A.; Alaee M.; Muir D. C. G.
+Levels and trends
+of brominated flame retardants in the Arctic. Chemosphere
+2006, 64 (2), 209–233. 10.1016/j.chemosphere.2005.12.029.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chemosphere.2005.12.029"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="16458344"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chemosphere&amp;title=Levels and trends of brominated flame retardants in the Arctic&amp;author=C. A. de Wit&amp;author=M. Alaee&amp;author=D. C. G. Muir&amp;volume=64&amp;issue=2&amp;publication_year=2006&amp;pages=209-233&amp;pmid=16458344&amp;doi=10.1016/j.chemosphere.2005.12.029&amp;"/></mixed-citation></ref><ref id="ref60"><mixed-citation id="cit60"><named-content content-type="citation-string">Tomy G. T.; Budakowski W.; Halldorson T.; Whittle D. M.; Keir M. J.; Marvin C.; Macinnis G.; Alaee M.
+Biomagnification of
+α- and γ-hexabromocyclododecane isomers in a Lake Ontario
+food web. Environ. Sci. Technol.
+2004, 38 (8), 2298–2303. 10.1021/es034968h.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/es034968h"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="15116833"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=Biomagnification of α- and γ-hexabromocyclododecane isomers in a Lake Ontario food web&amp;author=G. T. Tomy&amp;author=W. Budakowski&amp;author=T. Halldorson&amp;author=D. M. Whittle&amp;author=M. J. Keir&amp;volume=38&amp;issue=8&amp;publication_year=2004&amp;pages=2298-2303&amp;pmid=15116833&amp;doi=10.1021/es034968h&amp;"/></mixed-citation></ref><ref id="ref61"><mixed-citation id="cit61"><named-content content-type="citation-string">Wang D. G.; Yang M.; Qi H.; Sverko E.; Ma W. L.; Li Y. F.; Alaee M.; Reiner E. J.; Shen L.
+An Asia-specific
+source of dechlorane plus: concentration, isomer profiles, and other
+related compounds. Environ. Sci. Technol.
+2010, 44 (17), 6608–6613. 10.1021/es101224y.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/es101224y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="20681512"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Environ. Sci. Technol.&amp;title=An Asia-specific source of dechlorane plus: concentration, isomer profiles, and other related compounds&amp;author=D. G. Wang&amp;author=M. Yang&amp;author=H. Qi&amp;author=E. Sverko&amp;author=W. L. Ma&amp;volume=44&amp;issue=17&amp;publication_year=2010&amp;pages=6608-6613&amp;pmid=20681512&amp;doi=10.1021/es101224y&amp;"/></mixed-citation></ref><ref id="ref62"><mixed-citation id="cit62"><named-content content-type="citation-string">Alaee M.; Wang D. G.; Gouin T.
+Cyclic volatile
+methyl siloxanes
+in the environment. Chemosphere
+2013, 93 (5), 709–10. 10.1016/j.chemosphere.2012.10.040.
+</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.chemosphere.2012.10.040"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23177008"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chemosphere&amp;title=Cyclic volatile methyl siloxanes in the environment&amp;author=M. Alaee&amp;author=D. G. Wang&amp;author=T. Gouin&amp;volume=93&amp;issue=5&amp;publication_year=2013&amp;pages=709-10&amp;pmid=23177008&amp;doi=10.1016/j.chemosphere.2012.10.040&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="es4c00840_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 2bc6/10976898/4336d9521e04/es4c00840_si_001.pdf?><?cloudpmc-bucket app?><?size 1460786?><caption><p>es4c00840_si_001.pdf</p></caption></media></supplementary-material></sec></sec></body></article>

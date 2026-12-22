@@ -1,0 +1,15 @@
+{
+  "porous_matrix_eta": 0.3082,
+  "blotter_m_mono_scale": 0.2337,
+  "k_m_scale": 0.565,
+  "metrics": {
+    "baseline_log10_rmse": 1.0162,
+    "baseline_spearman_rho": 0.8505,
+    "baseline_limonene_t_oav_lt_1_hr": 0.139,
+    "oof_cv5_log10_rmse": 0.8113,
+    "oof_cv5_spearman_rho": 0.8475,
+    "final_log10_rmse": 0.7987,
+    "final_spearman_rho": 0.8425,
+    "final_limonene_t_oav_lt_1_hr": 1.616
+  }
+}

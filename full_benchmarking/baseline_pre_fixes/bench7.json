@@ -1,0 +1,1233 @@
+{
+  "suite": "Suite 7: Dynamic Environment Temperature Interpolation T(t)",
+  "version": "2.0",
+  "description": "Zero-cherry-picking benchmark suite testing all temperature modes (default, constant, 2-point ramp, multi-point keyframes, minute-based inputs, unsorted keyframes, step discontinuities) across 9 categories (35 curated cases + 2 paired path-dependence controls + 1 constant-temperature monotonicity sweep + 8 invalid input rejection cases).",
+  "cases": [
+    {
+      "id": "suite7_case_01",
+      "category": "warming_ramp",
+      "title": "Canonical 10m->2h Warming Ramp (30->40C, Chypre Blotter)",
+      "substrate": "blotter",
+      "convergence_probe": true,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.166667,
+        "t_end_hours": 2.0,
+        "temp_start_c": 30.0,
+        "temp_end_c": 40.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 50},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 35},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 15}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 30.0},
+        {"t_hours": 0.1667, "temp_c": 30.0},
+        {"t_hours": 1.0833, "temp_c": 35.0},
+        {"t_hours": 2.0, "temp_c": 40.0},
+        {"t_hours": 4.0, "temp_c": 40.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.0833, 2.0, 4.0],
+      "warming_depletion_check": {"t_hours": 2.0, "baseline_temp_c": 30.0},
+      "crossover_check": {
+        "phase_a": "Limonene",
+        "phase_b": "Linalool",
+        "grid_hours": [0.05, 0.1, 0.1667, 0.25, 0.35, 0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 3.0, 4.0]
+      },
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 2.0, "broad": ["Floral Heart Note", "Tonka / Coumarin Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_02",
+      "category": "warming_ramp",
+      "title": "Pure Base Thermal Re-Bloom (25->42C, Vanillin + Coumarin)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.166667,
+        "t_end_hours": 2.0,
+        "temp_start_c": 25.0,
+        "temp_end_c": 42.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 55},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 45}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 25.0},
+        {"t_hours": 0.1667, "temp_c": 25.0},
+        {"t_hours": 1.0833, "temp_c": 33.5},
+        {"t_hours": 2.0, "temp_c": 42.0},
+        {"t_hours": 6.0, "temp_c": 42.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.0833, 2.0, 6.0],
+      "warming_depletion_check": {"t_hours": 4.0, "baseline_temp_c": 25.0},
+      "flux_legs": [
+        {"t_a": 0.1667, "t_b": 2.0, "dir": "up", "target": "total", "expect_intensity_bloom": true}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Gourmand / Sweet Note", "Tonka / Coumarin Note"]},
+        {"t_hours": 2.0, "broad": ["Gourmand / Sweet Note", "Tonka / Coumarin Note", "Balsamic / Amber Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_03",
+      "category": "warming_ramp",
+      "title": "Exercise Skin Warm-Up with Baseline Before t_x (32->38C)",
+      "substrate": "skin",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.25,
+        "t_end_hours": 1.5,
+        "temp_start_c": 31.0,
+        "temp_end_c": 38.0,
+        "before_mode": "baseline"
+      },
+      "formula": [
+        {"name": "Hedione", "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC", "quantity_pct": 40},
+        {"name": "Iso E Super", "smiles": "CC1=CCCC(C1C(=O)C)(C)C", "quantity_pct": 40},
+        {"name": "Ambroxan", "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)C)C)C)C", "quantity_pct": 20}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 32.0},
+        {"t_hours": 0.15, "temp_c": 32.0},
+        {"t_hours": 0.25, "temp_c": 31.0},
+        {"t_hours": 0.875, "temp_c": 34.5},
+        {"t_hours": 1.5, "temp_c": 38.0},
+        {"t_hours": 4.0, "temp_c": 38.0}
+      ],
+      "sandwich_eval_hours": [0.5, 0.875, 1.5, 4.0],
+      "warming_depletion_check": {"t_hours": 4.0, "baseline_temp_c": 31.0},
+      "flux_legs": [
+        {"t_a": 0.5, "t_b": 1.5, "dir": "up", "target": "total"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Floral Heart Note", "Woody Base Note"]},
+        {"t_hours": 2.0, "broad": ["Floral Heart Note", "Woody Base Note", "Balsamic / Amber Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_04",
+      "category": "warming_ramp",
+      "title": "Cold Room to Hot Sun Wide Ramp (16->42C, Rose Spice Balsamic)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.5,
+        "t_end_hours": 3.0,
+        "temp_start_c": 16.0,
+        "temp_end_c": 42.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Phenethyl Alcohol", "smiles": "C1=CC=C(C=C1)CCO", "quantity_pct": 35},
+        {"name": "Eugenol", "smiles": "COC1=C(C=CC(=C1)CC=C)O", "quantity_pct": 35},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 30}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 16.0},
+        {"t_hours": 0.5, "temp_c": 16.0},
+        {"t_hours": 1.75, "temp_c": 29.0},
+        {"t_hours": 3.0, "temp_c": 42.0},
+        {"t_hours": 8.0, "temp_c": 42.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.75, 3.0, 8.0],
+      "warming_depletion_check": {"t_hours": 3.0, "baseline_temp_c": 16.0},
+      "flux_legs": [
+        {"t_a": 0.5, "t_b": 3.0, "dir": "up", "target": "Vanillin"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Rose / Rosy Note", "Floral Heart Note"]},
+        {"t_hours": 4.0, "broad": ["Spicy Warm Note", "Gourmand / Sweet Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_05",
+      "category": "warming_ramp",
+      "title": "Ethanol-Diluted Cologne Warming (5m->1h: 22->38C, Skin)",
+      "substrate": "skin",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_min": 5.0,
+        "t_end_hours": 1.0,
+        "temp_start_c": 22.0,
+        "temp_end_c": 38.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Ethanol", "smiles": "CCO", "quantity_pct": 70},
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 18},
+        {"name": "Citral", "smiles": "CC(=CCCC(=CC=O)C)C", "quantity_pct": 7},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 5}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 22.0},
+        {"t_hours": 0.0833, "temp_c": 22.0},
+        {"t_hours": 0.5417, "temp_c": 30.0},
+        {"t_hours": 1.0, "temp_c": 38.0},
+        {"t_hours": 3.0, "temp_c": 38.0}
+      ],
+      "sandwich_eval_hours": [0.25, 0.5417, 1.0, 3.0],
+      "warming_depletion_check": {"t_hours": 1.0, "baseline_temp_c": 22.0},
+      "expected_semantic_phases": [
+        {"t_hours": 0.1, "broad": ["Citrus Top Note"]},
+        {"t_hours": 1.0, "broad": ["Citrus Top Note", "Floral Heart Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_06",
+      "category": "warming_ramp",
+      "title": "Non-Porous Glass Rapid Ramp (10m->2h: 20->45C)",
+      "substrate": "glass",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.166667,
+        "t_end_hours": 2.0,
+        "temp_start_c": 20.0,
+        "temp_end_c": 45.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Benzyl Acetate", "smiles": "CC(=O)OCc1ccccc1", "quantity_pct": 50},
+        {"name": "Geraniol", "smiles": "CC(=CCCC(=CCO)C)C", "quantity_pct": 50}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 20.0},
+        {"t_hours": 0.1667, "temp_c": 20.0},
+        {"t_hours": 1.0833, "temp_c": 32.5},
+        {"t_hours": 2.0, "temp_c": 45.0},
+        {"t_hours": 4.0, "temp_c": 45.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.0833, 2.0, 4.0],
+      "warming_depletion_check": {"t_hours": 2.0, "baseline_temp_c": 20.0},
+      "crossover_check": {
+        "phase_a": "Benzyl Acetate",
+        "phase_b": "Geraniol",
+        "grid_hours": [0.05, 0.1667, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 3.0, 4.0]
+      },
+      "expected_semantic_phases": [
+        {"t_hours": 0.1, "broad": ["Floral Heart Note", "Fruity Fresh Note"]},
+        {"t_hours": 2.0, "broad": ["Rose / Rosy Note", "Floral Heart Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_07",
+      "category": "cooling_ramp",
+      "title": "Hot Outdoor to Cold AC Cooling (15m->2h: 40->18C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.25,
+        "t_end_hours": 2.0,
+        "temp_start_c": 40.0,
+        "temp_end_c": 18.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 45},
+        {"name": "Eucalyptol", "smiles": "CC1(C2CCC(O1)(CC2)C)C", "quantity_pct": 30},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 25}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 40.0},
+        {"t_hours": 0.25, "temp_c": 40.0},
+        {"t_hours": 1.125, "temp_c": 29.0},
+        {"t_hours": 2.0, "temp_c": 18.0},
+        {"t_hours": 6.0, "temp_c": 18.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.125, 2.0, 6.0],
+      "cooling_preservation_check": {"t_hours": 2.0, "baseline_temp_c": 40.0},
+      "flux_legs": [
+        {"t_a": 0.25, "t_b": 2.0, "dir": "down", "target": "total"}
+      ],
+      "crossover_check": {
+        "phase_a": "Eucalyptol",
+        "phase_b": "Linalool",
+        "grid_hours": [0.05, 0.1, 0.1667, 0.25, 0.35, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0, 6.0]
+      },
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note", "Green / Herbal Note"]},
+        {"t_hours": 2.0, "broad": ["Floral Heart Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_08",
+      "category": "cooling_ramp",
+      "title": "Evening Skin Cool-Down (30m->4h: 36->22C, Musk Vanilla)",
+      "substrate": "skin",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.5,
+        "t_end_hours": 4.0,
+        "temp_start_c": 36.0,
+        "temp_end_c": 22.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 25},
+        {"name": "Galaxolide", "smiles": "CC1COc2cc3c(cc21)C(C(C3(C)C)C)(C)C", "quantity_pct": 45},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 30}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 36.0},
+        {"t_hours": 0.5, "temp_c": 36.0},
+        {"t_hours": 2.25, "temp_c": 29.0},
+        {"t_hours": 4.0, "temp_c": 22.0},
+        {"t_hours": 8.0, "temp_c": 22.0}
+      ],
+      "sandwich_eval_hours": [1.0, 2.25, 4.0, 8.0],
+      "cooling_preservation_check": {"t_hours": 4.0, "baseline_temp_c": 36.0},
+      "flux_legs": [
+        {"t_a": 0.5, "t_b": 4.0, "dir": "down", "target": "total"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Floral Heart Note"]},
+        {"t_hours": 4.0, "broad": ["Musky / Animalic Note", "Gourmand / Sweet Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_09",
+      "category": "cooling_ramp",
+      "title": "High-Heat Flash to Deep Chill Steep Cooling (10m->1h: 45->12C)",
+      "substrate": "blotter",
+      "convergence_probe": true,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.166667,
+        "t_end_hours": 1.0,
+        "temp_start_c": 45.0,
+        "temp_end_c": 12.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Isoamyl Acetate", "smiles": "CC(=O)OCCC(C)C", "quantity_pct": 40},
+        {"name": "Maltol", "smiles": "Cc1occc(=O)c1O", "quantity_pct": 30},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 30}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 45.0},
+        {"t_hours": 0.1667, "temp_c": 45.0},
+        {"t_hours": 0.5833, "temp_c": 28.5},
+        {"t_hours": 1.0, "temp_c": 12.0},
+        {"t_hours": 4.0, "temp_c": 12.0}
+      ],
+      "sandwich_eval_hours": [0.25, 0.5833, 1.0, 4.0],
+      "cooling_preservation_check": {"t_hours": 2.0, "baseline_temp_c": 45.0},
+      "flux_legs": [
+        {"t_a": 0.1667, "t_b": 1.0, "dir": "down", "target": "total"}
+      ],
+      "crossover_check": {
+        "phase_a": "Isoamyl Acetate",
+        "phase_b": "Maltol",
+        "grid_hours": [0.02, 0.05, 0.1, 0.1667, 0.25, 0.35, 0.5, 0.75, 1.0, 1.5, 2.0, 4.0]
+      },
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Fruity Fresh Note"]},
+        {"t_hours": 2.0, "broad": ["Tonka / Coumarin Note", "Gourmand / Sweet Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_10",
+      "category": "cooling_ramp",
+      "title": "DPG Carrier Cooling Retention (0->3h: 35->15C, Geraniol + Citronellol)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.0,
+        "t_end_hours": 3.0,
+        "temp_start_c": 35.0,
+        "temp_end_c": 15.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Dipropylene Glycol", "smiles": "CC(O)COCC(C)O", "quantity_pct": 60},
+        {"name": "Geraniol", "smiles": "CC(=CCCC(=CCO)C)C", "quantity_pct": 25},
+        {"name": "Citronellol", "smiles": "CC(CCC=C(C)C)CCO", "quantity_pct": 15}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 35.0},
+        {"t_hours": 1.5, "temp_c": 25.0},
+        {"t_hours": 3.0, "temp_c": 15.0},
+        {"t_hours": 8.0, "temp_c": 15.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.5, 3.0, 8.0],
+      "cooling_preservation_check": {"t_hours": 3.0, "baseline_temp_c": 35.0},
+      "flux_legs": [
+        {"t_a": 0.25, "t_b": 3.0, "dir": "down", "target": "total"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Rose / Rosy Note", "Floral Heart Note"]},
+        {"t_hours": 3.0, "broad": ["Rose / Rosy Note", "Floral Heart Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_11",
+      "category": "multi_keyframe",
+      "title": "Diurnal Commute 5-Keyframe Cycle (Woody Chypre Skin)",
+      "substrate": "skin",
+      "convergence_probe": true,
+      "temp_profile": {
+        "mode": "keyframes",
+        "keyframes": [
+          {"t_hours": 0.0, "temp_c": 20.0},
+          {"t_hours": 1.0, "temp_c": 36.0},
+          {"t_hours": 4.0, "temp_c": 22.0},
+          {"t_hours": 8.0, "temp_c": 34.0},
+          {"t_hours": 12.0, "temp_c": 19.0}
+        ]
+      },
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 30},
+        {"name": "Patchoulol", "smiles": "CC1CCC2(C1C3C(CC2)(C(CC3)(C)C)O)C", "quantity_pct": 35},
+        {"name": "Iso E Super", "smiles": "CC1=CCCC(C1C(=O)C)(C)C", "quantity_pct": 35}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 20.0},
+        {"t_hours": 0.5, "temp_c": 28.0},
+        {"t_hours": 1.0, "temp_c": 36.0},
+        {"t_hours": 4.0, "temp_c": 22.0},
+        {"t_hours": 6.0, "temp_c": 28.0},
+        {"t_hours": 8.0, "temp_c": 34.0},
+        {"t_hours": 12.0, "temp_c": 19.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.0, 4.0, 8.0, 12.0],
+      "flux_legs": [
+        {"t_a": 4.0, "t_b": 8.0, "dir": "up", "target": "total"},
+        {"t_a": 8.0, "t_b": 12.0, "dir": "down", "target": "total"}
+      ],
+      "crossover_check": {
+        "phase_a": "Limonene",
+        "phase_b": "Iso E Super",
+        "grid_hours": [0.05, 0.1, 0.1667, 0.25, 0.35, 0.5, 0.75, 1.0, 1.5, 2.0, 4.0, 8.0, 12.0]
+      },
+      "expected_semantic_phases": [
+        {"t_hours": 0.1, "broad": ["Citrus Top Note"]},
+        {"t_hours": 8.0, "broad": ["Woody Base Note", "Earthy / Patchouli Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_12",
+      "category": "multi_keyframe",
+      "title": "Cold Storage -> Room -> Sun -> Night 4-Keyframe Trajectory",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "keyframes",
+        "keyframes": [
+          {"t_hours": 0.0, "temp_c": 10.0},
+          {"t_hours": 2.0, "temp_c": 25.0},
+          {"t_hours": 4.0, "temp_c": 42.0},
+          {"t_hours": 8.0, "temp_c": 16.0}
+        ]
+      },
+      "formula": [
+        {"name": "Eugenol", "smiles": "COC1=C(C=CC(=C1)CC=C)O", "quantity_pct": 40},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 35},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 25}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 10.0},
+        {"t_hours": 1.0, "temp_c": 17.5},
+        {"t_hours": 2.0, "temp_c": 25.0},
+        {"t_hours": 3.0, "temp_c": 33.5},
+        {"t_hours": 4.0, "temp_c": 42.0},
+        {"t_hours": 6.0, "temp_c": 29.0},
+        {"t_hours": 8.0, "temp_c": 16.0}
+      ],
+      "sandwich_eval_hours": [1.0, 2.0, 4.0, 8.0],
+      "flux_legs": [
+        {"t_a": 0.25, "t_b": 2.0, "dir": "up", "target": "total"},
+        {"t_a": 2.0, "t_b": 4.0, "dir": "up", "target": "total"},
+        {"t_a": 4.0, "t_b": 8.0, "dir": "down", "target": "total"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.5, "broad": ["Spicy Warm Note"]},
+        {"t_hours": 4.0, "broad": ["Spicy Warm Note", "Tonka / Coumarin Note", "Gourmand / Sweet Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_13",
+      "category": "multi_keyframe",
+      "title": "Double Heat-Pulse Re-Bloom (18->40->18->40->18C, Skin)",
+      "substrate": "skin",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "keyframes",
+        "keyframes": [
+          {"t_hours": 0.0, "temp_c": 18.0},
+          {"t_hours": 1.0, "temp_c": 40.0},
+          {"t_hours": 3.0, "temp_c": 18.0},
+          {"t_hours": 5.0, "temp_c": 40.0},
+          {"t_hours": 7.0, "temp_c": 18.0}
+        ]
+      },
+      "formula": [
+        {"name": "Ambroxan", "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)C)C)C)C", "quantity_pct": 40},
+        {"name": "Ethylene Brassylate", "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1", "quantity_pct": 35},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 25}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 18.0},
+        {"t_hours": 1.0, "temp_c": 40.0},
+        {"t_hours": 3.0, "temp_c": 18.0},
+        {"t_hours": 5.0, "temp_c": 40.0},
+        {"t_hours": 7.0, "temp_c": 18.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.0, 3.0, 5.0, 7.0],
+      "flux_legs": [
+        {"t_a": 0.1, "t_b": 1.0, "dir": "up", "target": "total", "expect_intensity_bloom": true},
+        {"t_a": 1.0, "t_b": 3.0, "dir": "down", "target": "total"},
+        {"t_a": 3.0, "t_b": 5.0, "dir": "up", "target": "total", "expect_intensity_bloom": true},
+        {"t_a": 5.0, "t_b": 7.0, "dir": "down", "target": "total"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 1.0, "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note", "Woody Base Note", "Musky / Animalic Note"]},
+        {"t_hours": 5.0, "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note", "Woody Base Note", "Musky / Animalic Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_14",
+      "category": "multi_keyframe",
+      "title": "Post-Spray Ethanol Evaporative Dip & Skin Re-Warming (32->25->32->35C)",
+      "substrate": "skin",
+      "convergence_probe": true,
+      "temp_profile": {
+        "mode": "keyframes",
+        "keyframes": [
+          {"t_hours": 0.0, "temp_c": 32.0},
+          {"t_hours": 0.05, "temp_c": 25.0},
+          {"t_hours": 0.25, "temp_c": 32.0},
+          {"t_hours": 2.0, "temp_c": 35.0}
+        ]
+      },
+      "formula": [
+        {"name": "Ethanol", "smiles": "CCO", "quantity_pct": 75},
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 10},
+        {"name": "Geraniol", "smiles": "CC(=CCCC(=CCO)C)C", "quantity_pct": 8},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 7}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 32.0},
+        {"t_hours": 0.05, "temp_c": 25.0},
+        {"t_hours": 0.15, "temp_c": 28.5},
+        {"t_hours": 0.25, "temp_c": 32.0},
+        {"t_hours": 2.0, "temp_c": 35.0}
+      ],
+      "sandwich_eval_hours": [0.05, 0.25, 1.0, 2.0],
+      "flux_legs": [
+        {"t_a": 0.05, "t_b": 0.25, "dir": "up", "target": "Coumarin"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 2.0, "broad": ["Rose / Rosy Note", "Floral Heart Note", "Tonka / Coumarin Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_15",
+      "category": "multi_keyframe",
+      "title": "Carboxylic Acid Dimer Thermal Swing (18->42->20C, Blotter)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "keyframes",
+        "keyframes": [
+          {"t_hours": 0.0, "temp_c": 18.0},
+          {"t_hours": 2.0, "temp_c": 42.0},
+          {"t_hours": 6.0, "temp_c": 20.0}
+        ]
+      },
+      "formula": [
+        {"name": "Isovaleric Acid", "smiles": "CC(C)CC(=O)O", "quantity_pct": 30},
+        {"name": "Guaiacol", "smiles": "COC1=CC=CC=C1O", "quantity_pct": 35},
+        {"name": "Alpha-Santalol", "smiles": "CC(=CCCC1(C)C2CC3C1(C3)CC2)CO", "quantity_pct": 35}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 18.0},
+        {"t_hours": 1.0, "temp_c": 30.0},
+        {"t_hours": 2.0, "temp_c": 42.0},
+        {"t_hours": 4.0, "temp_c": 31.0},
+        {"t_hours": 6.0, "temp_c": 20.0}
+      ],
+      "sandwich_eval_hours": [0.5, 2.0, 4.0, 6.0],
+      "flux_legs": [
+        {"t_a": 0.25, "t_b": 2.0, "dir": "up", "target": "Alpha-Santalol"},
+        {"t_a": 2.0, "t_b": 6.0, "dir": "down", "target": "total"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Musky / Animalic Note", "Leather / Smoky Note"]},
+        {"t_hours": 6.0, "broad": ["Woody Base Note", "Leather / Smoky Note", "Spicy Warm Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_16",
+      "category": "path_dependence",
+      "title": "Path-Dependence Pair 1A: Early-Heat (0->2h: 40->20C, Blotter)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.0,
+        "t_end_hours": 2.0,
+        "temp_start_c": 40.0,
+        "temp_end_c": 20.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 60},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 40}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 40.0},
+        {"t_hours": 1.0, "temp_c": 30.0},
+        {"t_hours": 2.0, "temp_c": 20.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.0, 2.0],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 2.0, "broad": ["Tonka / Coumarin Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_17",
+      "category": "path_dependence",
+      "title": "Path-Dependence Pair 1B: Late-Heat (0->2h: 20->40C, Blotter)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.0,
+        "t_end_hours": 2.0,
+        "temp_start_c": 20.0,
+        "temp_end_c": 40.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 60},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 40}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 20.0},
+        {"t_hours": 1.0, "temp_c": 30.0},
+        {"t_hours": 2.0, "temp_c": 40.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.0, 2.0],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 2.0, "broad": ["Tonka / Coumarin Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_18",
+      "category": "path_dependence",
+      "title": "Path-Dependence Pair 2A: Early-Heat (0->12h: 40->20C, Skin)",
+      "substrate": "skin",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.0,
+        "t_end_hours": 12.0,
+        "temp_start_c": 40.0,
+        "temp_end_c": 20.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 55},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 45}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 40.0},
+        {"t_hours": 6.0, "temp_c": 30.0},
+        {"t_hours": 12.0, "temp_c": 20.0}
+      ],
+      "sandwich_eval_hours": [3.0, 6.0, 12.0],
+      "expected_semantic_phases": [
+        {"t_hours": 0.1, "broad": ["Floral Heart Note"]},
+        {"t_hours": 12.0, "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_19",
+      "category": "path_dependence",
+      "title": "Path-Dependence Pair 2B: Late-Heat (0->12h: 20->40C, Skin)",
+      "substrate": "skin",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.0,
+        "t_end_hours": 12.0,
+        "temp_start_c": 20.0,
+        "temp_end_c": 40.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 55},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 45}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 20.0},
+        {"t_hours": 6.0, "temp_c": 30.0},
+        {"t_hours": 12.0, "temp_c": 40.0}
+      ],
+      "sandwich_eval_hours": [3.0, 6.0, 12.0],
+      "expected_semantic_phases": [
+        {"t_hours": 0.1, "broad": ["Floral Heart Note"]},
+        {"t_hours": 12.0, "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_20",
+      "category": "boundary_stress",
+      "title": "Delayed Baseline Step-to-Ramp (before_mode=baseline, 1h->3h: 35->45C)",
+      "substrate": "blotter",
+      "convergence_probe": true,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 1.0,
+        "t_end_hours": 3.0,
+        "temp_start_c": 35.0,
+        "temp_end_c": 45.0,
+        "before_mode": "baseline"
+      },
+      "formula": [
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 50},
+        {"name": "Eugenol", "smiles": "COC1=C(C=CC(=C1)CC=C)O", "quantity_pct": 50}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 25.0},
+        {"t_hours": 0.95, "temp_c": 25.0},
+        {"t_hours": 1.0, "temp_c": 35.0},
+        {"t_hours": 2.0, "temp_c": 40.0},
+        {"t_hours": 3.0, "temp_c": 45.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.05, 2.0, 3.0],
+      "flux_legs": [
+        {"t_a": 0.95, "t_b": 1.05, "dir": "up", "target": "total"}
+      ],
+      "crossover_check": {
+        "phase_a": "Linalool",
+        "phase_b": "Eugenol",
+        "grid_hours": [0.05, 0.25, 0.5, 0.95, 1.05, 1.25, 1.5, 2.0, 2.5, 3.0, 4.0]
+      },
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Floral Heart Note", "Spicy Warm Note"]},
+        {"t_hours": 3.0, "broad": ["Spicy Warm Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_21",
+      "category": "boundary_stress",
+      "title": "Windowed Heat Pulse & Drop-Back (before=baseline, after=baseline, 1->3h: 38->42C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 1.0,
+        "t_end_hours": 3.0,
+        "temp_start_c": 38.0,
+        "temp_end_c": 42.0,
+        "before_mode": "baseline",
+        "after_mode": "baseline"
+      },
+      "formula": [
+        {"name": "Geraniol", "smiles": "CC(=CCCC(=CCO)C)C", "quantity_pct": 50},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 50}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 25.0},
+        {"t_hours": 0.95, "temp_c": 25.0},
+        {"t_hours": 1.0, "temp_c": 38.0},
+        {"t_hours": 2.0, "temp_c": 40.0},
+        {"t_hours": 3.0, "temp_c": 25.0},
+        {"t_hours": 4.0, "temp_c": 25.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.5, 2.5, 4.0],
+      "flux_legs": [
+        {"t_a": 0.95, "t_b": 1.05, "dir": "up", "target": "total"},
+        {"t_a": 2.95, "t_b": 3.05, "dir": "down", "target": "total"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Rose / Rosy Note", "Floral Heart Note"]},
+        {"t_hours": 4.0, "broad": ["Tonka / Coumarin Note", "Rose / Rosy Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_22",
+      "category": "boundary_stress",
+      "title": "Extreme Cryo-to-Tropical Bounds (-5->65C over 4h, Glass)",
+      "substrate": "glass",
+      "convergence_probe": true,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.0,
+        "t_end_hours": 4.0,
+        "temp_start_c": -5.0,
+        "temp_end_c": 65.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Citral", "smiles": "CC(=CCCC(=CC=O)C)C", "quantity_pct": 40},
+        {"name": "Geraniol", "smiles": "CC(=CCCC(=CCO)C)C", "quantity_pct": 30},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 30}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": -5.0},
+        {"t_hours": 2.0, "temp_c": 30.0},
+        {"t_hours": 4.0, "temp_c": 65.0},
+        {"t_hours": 6.0, "temp_c": 65.0}
+      ],
+      "sandwich_eval_hours": [0.5, 2.0, 4.0, 6.0],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Citrus Top Note"]},
+        {"t_hours": 4.0, "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_23",
+      "category": "boundary_stress",
+      "title": "Zero-Duration Step Edge Case (t_start=t_end=1h, 25->40C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 1.0,
+        "t_end_hours": 1.0,
+        "temp_start_c": 25.0,
+        "temp_end_c": 40.0,
+        "before_mode": "baseline"
+      },
+      "formula": [
+        {"name": "Phenethyl Alcohol", "smiles": "C1=CC=C(C=C1)CCO", "quantity_pct": 50},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 50}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 25.0},
+        {"t_hours": 0.95, "temp_c": 25.0},
+        {"t_hours": 1.0, "temp_c": 40.0},
+        {"t_hours": 3.0, "temp_c": 40.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.05, 3.0],
+      "flux_legs": [
+        {"t_a": 0.95, "t_b": 1.05, "dir": "up", "target": "total"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Rose / Rosy Note", "Floral Heart Note"]},
+        {"t_hours": 3.0, "broad": ["Gourmand / Sweet Note", "Balsamic / Amber Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_24",
+      "category": "control",
+      "title": "Flat-Ramp Equivalence Control (10m->2h: 30->30C == scalar 30C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "is_flat_equivalence_control": true,
+      "equivalence_scalar_temp_c": 30.0,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.166667,
+        "t_end_hours": 2.0,
+        "temp_start_c": 30.0,
+        "temp_end_c": 30.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 50},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 35},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 15}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 30.0},
+        {"t_hours": 1.0, "temp_c": 30.0},
+        {"t_hours": 4.0, "temp_c": 30.0}
+      ],
+      "sandwich_eval_hours": [0.5, 2.0, 4.0],
+      "expected_semantic_phases": [
+        {"t_hours": 0.1, "broad": ["Citrus Top Note"]},
+        {"t_hours": 4.0, "broad": ["Tonka / Coumarin Note", "Floral Heart Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_25",
+      "category": "control",
+      "title": "Non-Odorant Aqueous Carrier Under Warming (Water + DPG, 20->45C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "is_non_odorant_control": true,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_hours": 0.166667,
+        "t_end_hours": 2.0,
+        "temp_start_c": 20.0,
+        "temp_end_c": 45.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Water", "smiles": "O", "quantity_pct": 80},
+        {"name": "Dipropylene Glycol", "smiles": "CC(O)COCC(C)O", "quantity_pct": 20}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 20.0},
+        {"t_hours": 1.0833, "temp_c": 32.5},
+        {"t_hours": 2.0, "temp_c": 45.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.0833, 2.0],
+      "warming_depletion_check": {"t_hours": 1.0, "baseline_temp_c": 20.0}
+    },
+    {
+      "id": "suite7_case_26",
+      "category": "default_temp",
+      "title": "Default Substrate Temp Mode: Blotter (25.0C baseline == mode=default)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "equivalence_scalar_temp_c": 25.0,
+      "temp_profile": {"mode": "default"},
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 45},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 35},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 20}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 25.0},
+        {"t_hours": 1.0, "temp_c": 25.0},
+        {"t_hours": 4.0, "temp_c": 25.0}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 4.0, "broad": ["Floral Heart Note", "Tonka / Coumarin Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_27",
+      "category": "default_temp",
+      "title": "Default Substrate Temp Mode: Skin (32.0C baseline == mode=default)",
+      "substrate": "skin",
+      "convergence_probe": false,
+      "equivalence_scalar_temp_c": 32.0,
+      "temp_profile": {"mode": "default"},
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 45},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 35},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 20}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 32.0},
+        {"t_hours": 1.0, "temp_c": 32.0},
+        {"t_hours": 4.0, "temp_c": 32.0}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 4.0, "broad": ["Floral Heart Note", "Tonka / Coumarin Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_28",
+      "category": "default_temp",
+      "title": "Default Substrate Temp Mode: Glass (25.0C baseline == mode=default)",
+      "substrate": "glass",
+      "convergence_probe": false,
+      "equivalence_scalar_temp_c": 25.0,
+      "temp_profile": {"mode": "default"},
+      "formula": [
+        {"name": "Benzyl Acetate", "smiles": "CC(=O)OCc1ccccc1", "quantity_pct": 50},
+        {"name": "Geraniol", "smiles": "CC(=CCCC(=CCO)C)C", "quantity_pct": 50}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 25.0},
+        {"t_hours": 1.0, "temp_c": 25.0},
+        {"t_hours": 4.0, "temp_c": 25.0}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.1, "broad": ["Floral Heart Note", "Fruity Fresh Note"]},
+        {"t_hours": 4.0, "broad": ["Rose / Rosy Note", "Floral Heart Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_29",
+      "category": "constant_temp",
+      "title": "Explicit Constant Mode: 15.0C Cool Blotter (== scalar 15C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "equivalence_scalar_temp_c": 15.0,
+      "temp_profile": {"mode": "constant", "temp_c": 15.0},
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 40},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 35},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 25}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 15.0},
+        {"t_hours": 2.0, "temp_c": 15.0},
+        {"t_hours": 4.0, "temp_c": 15.0}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 4.0, "broad": ["Floral Heart Note", "Gourmand / Sweet Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_30",
+      "category": "constant_temp",
+      "title": "Explicit Constant Mode: 25.0C Ambient Blotter (== scalar 25C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "equivalence_scalar_temp_c": 25.0,
+      "temp_profile": {"mode": "constant", "temp_c": 25.0},
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 40},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 35},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 25}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 25.0},
+        {"t_hours": 2.0, "temp_c": 25.0},
+        {"t_hours": 4.0, "temp_c": 25.0}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 4.0, "broad": ["Floral Heart Note", "Gourmand / Sweet Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_31",
+      "category": "constant_temp",
+      "title": "Explicit Constant Mode: 37.0C Warm Body-Temp Blotter (== scalar 37C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "equivalence_scalar_temp_c": 37.0,
+      "temp_profile": {"mode": "constant", "temp_c": 37.0},
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 40},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 35},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 25}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 37.0},
+        {"t_hours": 2.0, "temp_c": 37.0},
+        {"t_hours": 4.0, "temp_c": 37.0}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 4.0, "broad": ["Floral Heart Note", "Gourmand / Sweet Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_32",
+      "category": "constant_temp",
+      "title": "Explicit Constant Mode: 45.0C High-Heat Blotter (== scalar 45C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "equivalence_scalar_temp_c": 45.0,
+      "temp_profile": {"mode": "constant", "temp_c": 45.0},
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 40},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 35},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 25}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 45.0},
+        {"t_hours": 2.0, "temp_c": 45.0},
+        {"t_hours": 4.0, "temp_c": 45.0}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 4.0, "broad": ["Floral Heart Note", "Gourmand / Sweet Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_33",
+      "category": "interpolation_formats",
+      "title": "Minute-Based 2-Point Ramp Parity (t_start_min=10 -> t_end_min=120, 30->40C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "ramp",
+        "t_start_min": 10.0,
+        "t_end_min": 120.0,
+        "temp_start_c": 30.0,
+        "temp_end_c": 40.0,
+        "before_mode": "hold_start"
+      },
+      "parity_with_hours_ramp": {
+        "mode": "ramp",
+        "t_start_hours": 0.16666666666666666,
+        "t_end_hours": 2.0,
+        "temp_start_c": 30.0,
+        "temp_end_c": 40.0,
+        "before_mode": "hold_start"
+      },
+      "formula": [
+        {"name": "Limonene", "smiles": "CC1=CCC(CC1)C(=C)C", "quantity_pct": 50},
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 35},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 15}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 30.0},
+        {"t_hours": 0.1667, "temp_c": 30.0},
+        {"t_hours": 1.0833, "temp_c": 35.0},
+        {"t_hours": 2.0, "temp_c": 40.0},
+        {"t_hours": 4.0, "temp_c": 40.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.0833, 2.0, 4.0],
+      "expected_semantic_phases": [
+        {"t_hours": 0.05, "broad": ["Citrus Top Note"]},
+        {"t_hours": 2.0, "broad": ["Floral Heart Note", "Tonka / Coumarin Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_34",
+      "category": "interpolation_formats",
+      "title": "Unsorted Minute-Keyframes Auto-Sort & Linear Interpolation (0/180/60 min: 22->30->38C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "keyframes",
+        "keyframes": [
+          {"t_min": 0.0, "temp_c": 22.0},
+          {"t_min": 180.0, "temp_c": 38.0},
+          {"t_min": 60.0, "temp_c": 30.0}
+        ]
+      },
+      "formula": [
+        {"name": "Geraniol", "smiles": "CC(=CCCC(=CCO)C)C", "quantity_pct": 50},
+        {"name": "Vanillin", "smiles": "COC1=C(C=CC(=C1)C=O)O", "quantity_pct": 50}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 22.0},
+        {"t_hours": 0.5, "temp_c": 26.0},
+        {"t_hours": 1.0, "temp_c": 30.0},
+        {"t_hours": 2.0, "temp_c": 34.0},
+        {"t_hours": 3.0, "temp_c": 38.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.5, 3.0],
+      "flux_legs": [
+        {"t_a": 0.25, "t_b": 3.0, "dir": "up", "target": "Vanillin"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Rose / Rosy Note", "Floral Heart Note"]},
+        {"t_hours": 3.0, "broad": ["Rose / Rosy Note", "Gourmand / Sweet Note"]}
+      ]
+    },
+    {
+      "id": "suite7_case_35",
+      "category": "interpolation_formats",
+      "title": "Delayed-Start Keyframes with Inline Step Jump & Cooling (0.5h hold 20C, 1h jump 42C, 3h cool 26C)",
+      "substrate": "blotter",
+      "convergence_probe": false,
+      "temp_profile": {
+        "mode": "keyframes",
+        "keyframes": [
+          {"t_hours": 0.5, "temp_c": 20.0},
+          {"t_hours": 1.0, "temp_c": 20.0},
+          {"t_hours": 1.0, "temp_c": 42.0},
+          {"t_hours": 3.0, "temp_c": 26.0}
+        ]
+      },
+      "formula": [
+        {"name": "Linalool", "smiles": "CC(=CCCC(C)(C=C)O)C", "quantity_pct": 45},
+        {"name": "Coumarin", "smiles": "C1=CC=C2C(=C1)C=CC(=O)O2", "quantity_pct": 55}
+      ],
+      "expected_temp_checkpoints": [
+        {"t_hours": 0.0, "temp_c": 20.0},
+        {"t_hours": 0.25, "temp_c": 20.0},
+        {"t_hours": 0.95, "temp_c": 20.0},
+        {"t_hours": 1.0, "temp_c": 42.0},
+        {"t_hours": 2.0, "temp_c": 34.0},
+        {"t_hours": 3.0, "temp_c": 26.0}
+      ],
+      "sandwich_eval_hours": [0.5, 1.5, 3.0],
+      "flux_legs": [
+        {"t_a": 0.95, "t_b": 1.05, "dir": "up", "target": "total"},
+        {"t_a": 1.05, "t_b": 3.0, "dir": "down", "target": "total"}
+      ],
+      "expected_semantic_phases": [
+        {"t_hours": 0.25, "broad": ["Floral Heart Note"]},
+        {"t_hours": 3.0, "broad": ["Tonka / Coumarin Note", "Floral Heart Note"]}
+      ]
+    }
+  ],
+  "constant_temp_sweep_control": {
+    "title": "Explicit Constant Mode Monotonicity Sweep (15, 25, 37, 45C)",
+    "case_ids": ["suite7_case_29", "suite7_case_30", "suite7_case_31", "suite7_case_32"],
+    "mass_check_hours": 2.0,
+    "phase_a": "Limonene",
+    "phase_b": "Linalool",
+    "crossover_grid_hours": [0.05, 0.1, 0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0, 4.0]
+  },
+  "paired_path_dependence_controls": [
+    {
+      "pair_id": "pair_1_blotter",
+      "title": "Limonene + Coumarin on Blotter (0->2h mean T = 30.0C)",
+      "early_heat_case_id": "suite7_case_16",
+      "late_heat_case_id": "suite7_case_17",
+      "expected_mean_temp_c": 30.0,
+      "window_end_hours": 2.0,
+      "early_mass_check_hours": 0.5,
+      "volatile_component": "Limonene",
+      "late_flux_check_hours": 2.0,
+      "crossover_grid_hours": [0.02, 0.05, 0.1, 0.1667, 0.25, 0.35, 0.5, 0.75, 1.0, 1.25, 1.5, 2.0],
+      "phase_a": "Limonene",
+      "phase_b": "Coumarin"
+    },
+    {
+      "pair_id": "pair_2_skin",
+      "title": "Linalool + Vanillin on Skin (0->12h mean T = 30.0C)",
+      "early_heat_case_id": "suite7_case_18",
+      "late_heat_case_id": "suite7_case_19",
+      "expected_mean_temp_c": 30.0,
+      "window_end_hours": 12.0,
+      "early_mass_check_hours": 3.0,
+      "volatile_component": "Linalool",
+      "late_flux_check_hours": 12.0,
+      "crossover_grid_hours": [0.1, 0.5, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0],
+      "phase_a": "Linalool",
+      "phase_b": "Vanillin"
+    }
+  ],
+  "invalid_profile_rejection_cases": [
+    {
+      "id": "invalid_01_reversed_time",
+      "temp_profile": {"mode": "ramp", "t_start_hours": 3.0, "t_end_hours": 1.0, "temp_start_c": 30.0, "temp_end_c": 40.0}
+    },
+    {
+      "id": "invalid_02_negative_time",
+      "temp_profile": {"mode": "ramp", "t_start_hours": -0.5, "t_end_hours": 2.0, "temp_start_c": 30.0, "temp_end_c": 40.0}
+    },
+    {
+      "id": "invalid_03_above_max_temp",
+      "temp_profile": {"mode": "ramp", "t_start_hours": 0.0, "t_end_hours": 2.0, "temp_start_c": 30.0, "temp_end_c": 95.0}
+    },
+    {
+      "id": "invalid_04_below_min_temp",
+      "temp_profile": {"mode": "ramp", "t_start_hours": 0.0, "t_end_hours": 2.0, "temp_start_c": -15.0, "temp_end_c": 30.0}
+    },
+    {
+      "id": "invalid_05_empty_keyframes",
+      "temp_profile": {"mode": "keyframes", "keyframes": []}
+    },
+    {
+      "id": "invalid_06_bad_before_mode",
+      "temp_profile": {"mode": "ramp", "t_start_hours": 0.5, "t_end_hours": 2.0, "temp_start_c": 30.0, "temp_end_c": 40.0, "before_mode": "invalid_mode"}
+    },
+    {
+      "id": "invalid_07_constant_non_numeric",
+      "temp_profile": {"mode": "constant", "temp_c": "hot"}
+    },
+    {
+      "id": "invalid_08_keyframe_above_max",
+      "temp_profile": {"mode": "keyframes", "keyframes": [{"t_hours": 0.0, "temp_c": 25.0}, {"t_hours": 2.0, "temp_c": 120.0}]}
+    }
+  ]
+}

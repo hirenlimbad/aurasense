@@ -1,0 +1,254 @@
+{
+  "n_subjects_evaluated": 55,
+  "n_unique_molecules": 473,
+  "perfumer_17tag_fairness": {
+    "mean_coverage": 0.25072230745348006,
+    "std_coverage": 0.06822294682040368,
+    "min_coverage_worst_subject": 0.1295060080106809,
+    "p5_coverage": 0.1533444816053512,
+    "max_coverage": 0.46774193548387094,
+    "max_min_disparity_gap": 0.33823592747319003,
+    "pct_subjects_meeting_90_target": 0.0,
+    "mean_set_size": 1.6679170140791815,
+    "random_set_baseline": 0.18936926248738936,
+    "mean_excess_coverage": 0.06135304496609066
+  },
+  "dream_6tag_fairness": {
+    "mean_coverage": 0.48227262340217963,
+    "std_coverage": 0.06791368668974498,
+    "min_coverage_worst_subject": 0.3382352941176471,
+    "p5_coverage": 0.37193993506493506,
+    "max_coverage": 0.6451612903225806,
+    "max_min_disparity_gap": 0.30692599620493355,
+    "pct_subjects_meeting_90_target": 0.0,
+    "mean_set_size": 2.31601397687041,
+    "random_set_baseline": 0.3860023294784016,
+    "mean_excess_coverage": 0.09627029392377798
+  },
+  "personalized_conformal_molecule_split": {
+    "n_subjects": 55,
+    "mean_coverage": 0.9172926077921528,
+    "p5_coverage": 0.8452487135506004,
+    "min_coverage": 0.8225806451612904,
+    "mean_set_size_out_of_6": 5.329831045136532,
+    "mean_excess_coverage": 0.028987433602730813
+  },
+  "consensus_bias_check": {
+    "spearman_typicality_vs_perf_coverage": -0.10678210678210681,
+    "spearman_typicality_vs_dream_coverage": -0.11089466089466092
+  },
+  "specific_anosmia_leakage_free": {
+    "held_out_anosmic_trials": 131,
+    "shared_dream_fp": 114,
+    "shared_dream_fp_rate": 0.8702290076335878,
+    "shared_perfumer_fp": 128,
+    "shared_perfumer_fp_rate": 0.9770992366412213,
+    "cal_fitted_w_user_perfumer_fp": 128,
+    "cal_fitted_w_user_perfumer_fp_rate": 0.9770992366412213
+  },
+  "subgroups": {
+    "gender": [
+      {
+        "group": "F",
+        "n_subjects": 33,
+        "perf_mean_cov": 0.2497834693973196,
+        "perf_min_cov": 0.1295060080106809,
+        "perf_set_size": 1.6719547575104572,
+        "perf_excess": 0.056685685413621824
+      },
+      {
+        "group": "M",
+        "n_subjects": 22,
+        "perf_mean_cov": 0.25213056453772076,
+        "perf_min_cov": 0.13333333333333333,
+        "perf_set_size": 1.661860398932268,
+        "perf_excess": 0.06835408429479395
+      }
+    ],
+    "age_bucket": [
+      {
+        "group": "<=30",
+        "n_subjects": 24,
+        "perf_mean_cov": 0.25198584700583354,
+        "perf_min_cov": 0.1295060080106809,
+        "perf_set_size": 1.6702861846590331,
+        "perf_excess": 0.05871517564889182
+      },
+      {
+        "group": "31-45",
+        "n_subjects": 21,
+        "perf_mean_cov": 0.26576002095551815,
+        "perf_min_cov": 0.13333333333333333,
+        "perf_set_size": 1.6611654237358238,
+        "perf_excess": 0.0767948432592661
+      },
+      {
+        "group": ">45",
+        "n_subjects": 10,
+        "perf_mean_cov": 0.21611061417355165,
+        "perf_min_cov": 0.15217391304347827,
+        "perf_set_size": 1.676409344408589,
+        "perf_excess": 0.0352561549116995
+      }
+    ],
+    "race": [
+      {
+        "group": "Black",
+        "n_subjects": 25,
+        "perf_mean_cov": 0.234405252934251,
+        "perf_min_cov": 0.13333333333333333,
+        "perf_set_size": 1.6482981998331376,
+        "perf_excess": 0.054566182368973995
+      },
+      {
+        "group": "White",
+        "n_subjects": 17,
+        "perf_mean_cov": 0.2631653312114726,
+        "perf_min_cov": 0.1295060080106809,
+        "perf_set_size": 1.6997163800399904,
+        "perf_excess": 0.06040659464995901
+      },
+      {
+        "group": "unknown",
+        "n_subjects": 6,
+        "perf_mean_cov": 0.2439113776216599,
+        "perf_min_cov": 0.1743119266055046,
+        "perf_set_size": 1.657815760124329,
+        "perf_excess": 0.058648677233526424
+      },
+      {
+        "group": "Asian",
+        "n_subjects": 5,
+        "perf_mean_cov": 0.2729979915173732,
+        "perf_min_cov": 0.22181818181818183,
+        "perf_set_size": 1.6944092741924224,
+        "perf_excess": 0.0846460872553432
+      },
+      {
+        "group": "American Indian/Pacific Islander",
+        "n_subjects": 2,
+        "perf_mean_cov": 0.31366336633663366,
+        "perf_min_cov": 0.26732673267326734,
+        "perf_set_size": 1.606930693069307,
+        "perf_excess": 0.10411415259172976
+      }
+    ]
+  },
+  "worst_5_subjects_perfumer": [
+    {
+      "subject_id": 27,
+      "gender": "F",
+      "age_bucket": "<=30",
+      "race": "White",
+      "n_pos_eval": 1498,
+      "shared_coverage": 0.4499332443257677,
+      "mean_set_size": 2.262349799732977,
+      "rand_base_dream": 0.3770582999554962,
+      "excess_cov_dream": 0.07287494437027148,
+      "perf_coverage": 0.1295060080106809,
+      "perf_set_size": 1.5914552736982643,
+      "rand_base_perf": 0.14841749784025762,
+      "excess_cov_perf": -0.018911489829576716,
+      "typicality_rho": 0.3547279774828077,
+      "anosmia_n": 0,
+      "anosmia_shared_fp_dream": 0,
+      "anosmia_shared_fp_perf": 0,
+      "anosmia_wuser_fp_perf": 0,
+      "pers_coverage": 0.8648293963254593,
+      "pers_set_size": 5.181102362204724,
+      "pers_excess_cov": 0.001312335958005284
+    },
+    {
+      "subject_id": 6,
+      "gender": "M",
+      "age_bucket": "31-45",
+      "race": "Black",
+      "n_pos_eval": 225,
+      "shared_coverage": 0.5244444444444445,
+      "mean_set_size": 2.408888888888889,
+      "rand_base_dream": 0.40148148148148155,
+      "excess_cov_dream": 0.12296296296296294,
+      "perf_coverage": 0.13333333333333333,
+      "perf_set_size": 1.64,
+      "rand_base_perf": 0.13708496732026146,
+      "excess_cov_perf": -0.0037516339869281268,
+      "typicality_rho": 0.2292904447066846,
+      "anosmia_n": 13,
+      "anosmia_shared_fp_dream": 12,
+      "anosmia_shared_fp_perf": 12,
+      "anosmia_wuser_fp_perf": 12,
+      "pers_coverage": 0.8691588785046729,
+      "pers_set_size": 5.186915887850467,
+      "pers_excess_cov": 0.004672897196261738
+    },
+    {
+      "subject_id": 52,
+      "gender": "F",
+      "age_bucket": ">45",
+      "race": "Black",
+      "n_pos_eval": 46,
+      "shared_coverage": 0.43478260869565216,
+      "mean_set_size": 1.9130434782608696,
+      "rand_base_dream": 0.31884057971014496,
+      "excess_cov_dream": 0.1159420289855072,
+      "perf_coverage": 0.15217391304347827,
+      "perf_set_size": 1.4565217391304348,
+      "rand_base_perf": 0.14641943734015345,
+      "excess_cov_perf": 0.005754475703324824,
+      "typicality_rho": 0.13387597433505663,
+      "anosmia_n": 7,
+      "anosmia_shared_fp_dream": 5,
+      "anosmia_shared_fp_perf": 7,
+      "anosmia_wuser_fp_perf": 7,
+      "pers_coverage": 0.8260869565217391,
+      "pers_set_size": 5.391304347826087,
+      "pers_excess_cov": -0.07246376811594202
+    },
+    {
+      "subject_id": 18,
+      "gender": "M",
+      "age_bucket": ">45",
+      "race": "Black",
+      "n_pos_eval": 520,
+      "shared_coverage": 0.3942307692307692,
+      "mean_set_size": 2.1826923076923075,
+      "rand_base_dream": 0.3637820512820513,
+      "excess_cov_dream": 0.030448717948717896,
+      "perf_coverage": 0.15384615384615385,
+      "perf_set_size": 1.5923076923076922,
+      "rand_base_perf": 0.15817307692307694,
+      "excess_cov_perf": -0.004326923076923089,
+      "typicality_rho": 0.2966901446864574,
+      "anosmia_n": 2,
+      "anosmia_shared_fp_dream": 2,
+      "anosmia_shared_fp_perf": 2,
+      "anosmia_wuser_fp_perf": 2,
+      "pers_coverage": 0.8363636363636363,
+      "pers_set_size": 4.901818181818181,
+      "pers_excess_cov": 0.019393939393939408
+    },
+    {
+      "subject_id": 45,
+      "gender": "M",
+      "age_bucket": ">45",
+      "race": "White",
+      "n_pos_eval": 319,
+      "shared_coverage": 0.47335423197492166,
+      "mean_set_size": 2.282131661442006,
+      "rand_base_dream": 0.38035527690700105,
+      "excess_cov_dream": 0.09299895506792061,
+      "perf_coverage": 0.16300940438871472,
+      "perf_set_size": 1.677115987460815,
+      "rand_base_perf": 0.18384196938963676,
+      "excess_cov_perf": -0.020832565000922038,
+      "typicality_rho": 0.1890495691868021,
+      "anosmia_n": 1,
+      "anosmia_shared_fp_dream": 1,
+      "anosmia_shared_fp_perf": 1,
+      "anosmia_wuser_fp_perf": 1,
+      "pers_coverage": 0.8805031446540881,
+      "pers_set_size": 4.962264150943396,
+      "pers_excess_cov": 0.053459119496855445
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "timestamp": "2026-11-13 01:22:51",
+  "total_runtime_seconds": 212.23,
+  "benchmarks": {
+    "dream_keller_2016": {
+      "dataset": "DREAM_Keller_2016",
+      "num_molecules": 416,
+      "num_descriptors": 21,
+      "pleasantness_pearson_r": {
+        "morgan_rf": 0.5262,
+        "aurasense_64d": 0.4707,
+        "aurasense_105d_residual": 0.5151,
+        "delta_vs_rf": -0.0112
+      },
+      "salient_10_pearson_r": {
+        "morgan_rf": 0.1911,
+        "aurasense_64d": 0.1659,
+        "aurasense_105d_residual": 0.2061,
+        "delta_vs_rf": 0.0151
+      },
+      "mean_pearson_r": {
+        "morgan_rf": 0.1211,
+        "aurasense_64d": 0.0607,
+        "aurasense_105d_residual": 0.0943,
+        "delta_vs_rf": -0.0268
+      },
+      "mean_mae": {
+        "morgan_rf": 9.1,
+        "aurasense_64d": 9.02,
+        "aurasense_105d_residual": 8.98,
+        "delta_vs_rf": -0.12
+      },
+      "mean_auroc": {
+        "morgan_rf": 0.5716,
+        "aurasense_64d": 0.5453,
+        "aurasense_105d_residual": 0.5618,
+        "delta_vs_rf": -0.0098
+      },
+      "descriptor_breakdown": [
+        {
+          "descriptor": "EDIBLE",
+          "morgan_rf_pearson_r": 0.0304,
+          "aurasense_64d_pearson_r": 0.1003,
+          "aurasense_105d_pearson_r": 0.1078,
+          "morgan_rf_mae": 9.71,
+          "aurasense_64d_mae": 9.45,
+          "aurasense_105d_mae": 9.4,
+          "morgan_rf_auroc": 0.5858,
+          "aurasense_64d_auroc": 0.5659,
+          "aurasense_105d_auroc": 0.5733
+        },
+        {
+          "descriptor": "BAKERY",
+          "morgan_rf_pearson_r": -0.0005,
+          "aurasense_64d_pearson_r": -0.0898,
+          "aurasense_105d_pearson_r": -0.0817,
+          "morgan_rf_mae": 12.04,
+          "aurasense_64d_mae": 11.87,
+          "aurasense_105d_mae": 11.87,
+          "morgan_rf_auroc": 0.5245,
+          "aurasense_64d_auroc": 0.4514,
+          "aurasense_105d_auroc": 0.4748
+        },
+        {
+          "descriptor": "SWEET",
+          "morgan_rf_pearson_r": 0.3219,
+          "aurasense_64d_pearson_r": 0.2437,
+          "aurasense_105d_pearson_r": 0.2915,
+          "morgan_rf_mae": 6.91,
+          "aurasense_64d_mae": 7.09,
+          "aurasense_105d_mae": 6.97,
+          "morgan_rf_auroc": 0.6921,
+          "aurasense_64d_auroc": 0.6474,
+          "aurasense_105d_auroc": 0.6549
+        },
+        {
+          "descriptor": "FRUIT",
+          "morgan_rf_pearson_r": 0.2601,
+          "aurasense_64d_pearson_r": 0.266,
+          "aurasense_105d_pearson_r": 0.2945,
+          "morgan_rf_mae": 10.95,
+          "aurasense_64d_mae": 10.95,
+          "aurasense_105d_mae": 10.78,
+          "morgan_rf_auroc": 0.6313,
+          "aurasense_64d_auroc": 0.6439,
+          "aurasense_105d_auroc": 0.6557
+        },
+        {
+          "descriptor": "FISH",
+          "morgan_rf_pearson_r": 0.0552,
+          "aurasense_64d_pearson_r": 0.0436,
+          "aurasense_105d_pearson_r": 0.0581,
+          "morgan_rf_mae": 11.66,
+          "aurasense_64d_mae": 11.61,
+          "aurasense_105d_mae": 11.62,
+          "morgan_rf_auroc": 0.5189,
+          "aurasense_64d_auroc": 0.5487,
+          "aurasense_105d_auroc": 0.5226
+        },
+        {
+          "descriptor": "GARLIC",
+          "morgan_rf_pearson_r": 0.1154,
+          "aurasense_64d_pearson_r": 0.1115,
+          "aurasense_105d_pearson_r": 0.0276,
+          "morgan_rf_mae": 12.84,
+          "aurasense_64d_mae": 12.84,
+          "aurasense_105d_mae": 12.94,
+          "morgan_rf_auroc": 0.609,
+          "aurasense_64d_auroc": 0.5652,
+          "aurasense_105d_auroc": 0.5455
+        },
+        {
+          "descriptor": "SPICES",
+          "morgan_rf_pearson_r": 0.2235,
+          "aurasense_64d_pearson_r": 0.0237,
+          "aurasense_105d_pearson_r": 0.1368,
+          "morgan_rf_mae": 7.13,
+          "aurasense_64d_mae": 7.33,
+          "aurasense_105d_mae": 7.23,
+          "morgan_rf_auroc": 0.6175,
+          "aurasense_64d_auroc": 0.5385,
+          "aurasense_105d_auroc": 0.5926
+        },
+        {
+          "descriptor": "COLD",
+          "morgan_rf_pearson_r": 0.0573,
+          "aurasense_64d_pearson_r": -0.0142,
+          "aurasense_105d_pearson_r": 0.0434,
+          "morgan_rf_mae": 9.03,
+          "aurasense_64d_mae": 8.9,
+          "aurasense_105d_mae": 8.88,
+          "morgan_rf_auroc": 0.5389,
+          "aurasense_64d_auroc": 0.4851,
+          "aurasense_105d_auroc": 0.52
+        },
+        {
+          "descriptor": "SOUR",
+          "morgan_rf_pearson_r": 0.0793,
+          "aurasense_64d_pearson_r": -0.0423,
+          "aurasense_105d_pearson_r": -0.0089,
+          "morgan_rf_mae": 6.83,
+          "aurasense_64d_mae": 6.68,
+          "aurasense_105d_mae": 6.65,
+          "morgan_rf_auroc": 0.5073,
+          "aurasense_64d_auroc": 0.5142,
+          "aurasense_105d_auroc": 0.5291
+        },
+        {
+          "descriptor": "BURNT",
+          "morgan_rf_pearson_r": 0.098,
+          "aurasense_64d_pearson_r": -0.0351,
+          "aurasense_105d_pearson_r": 0.0418,
+          "morgan_rf_mae": 7.66,
+          "aurasense_64d_mae": 7.6,
+          "aurasense_105d_mae": 7.61,
+          "morgan_rf_auroc": 0.5881,
+          "aurasense_64d_auroc": 0.4952,
+          "aurasense_105d_auroc": 0.5458
+        },
+        {
+          "descriptor": "ACID",
+          "morgan_rf_pearson_r": -0.0142,
+          "aurasense_64d_pearson_r": -0.0414,
+          "aurasense_105d_pearson_r": -0.0002,
+          "morgan_rf_mae": 7.8,
+          "aurasense_64d_mae": 7.49,
+          "aurasense_105d_mae": 7.46,
+          "morgan_rf_auroc": 0.4728,
+          "aurasense_64d_auroc": 0.4817,
+          "aurasense_105d_auroc": 0.4965
+        },
+        {
+          "descriptor": "WARM",
+          "morgan_rf_pearson_r": 0.1399,
+          "aurasense_64d_pearson_r": -0.1332,
+          "aurasense_105d_pearson_r": -0.0981,
+          "morgan_rf_mae": 7.12,
+          "aurasense_64d_mae": 7.15,
+          "aurasense_105d_mae": 7.14,
+          "morgan_rf_auroc": 0.6067,
+          "aurasense_64d_auroc": 0.4711,
+          "aurasense_105d_auroc": 0.5039
+        },
+        {
+          "descriptor": "MUSKY",
+          "morgan_rf_pearson_r": 0.2265,
+          "aurasense_64d_pearson_r": 0.1595,
+          "aurasense_105d_pearson_r": 0.1692,
+          "morgan_rf_mae": 7.37,
+          "aurasense_64d_mae": 7.35,
+          "aurasense_105d_mae": 7.34,
+          "morgan_rf_auroc": 0.6056,
+          "aurasense_64d_auroc": 0.5753,
+          "aurasense_105d_auroc": 0.5859
+        },
+        {
+          "descriptor": "SWEATY",
+          "morgan_rf_pearson_r": 0.1518,
+          "aurasense_64d_pearson_r": 0.1874,
+          "aurasense_105d_pearson_r": 0.1906,
+          "morgan_rf_mae": 9.14,
+          "aurasense_64d_mae": 8.93,
+          "aurasense_105d_mae": 8.93,
+          "morgan_rf_auroc": 0.5708,
+          "aurasense_64d_auroc": 0.6322,
+          "aurasense_105d_auroc": 0.6274
+        },
+        {
+          "descriptor": "AMMONIA/URINOUS",
+          "morgan_rf_pearson_r": 0.0635,
+          "aurasense_64d_pearson_r": -0.0678,
+          "aurasense_105d_pearson_r": 0.023,
+          "morgan_rf_mae": 9.9,
+          "aurasense_64d_mae": 9.67,
+          "aurasense_105d_mae": 9.53,
+          "morgan_rf_auroc": 0.5111,
+          "aurasense_64d_auroc": 0.4522,
+          "aurasense_105d_auroc": 0.5141
+        },
+        {
+          "descriptor": "DECAYED",
+          "morgan_rf_pearson_r": -0.028,
+          "aurasense_64d_pearson_r": 0.0391,
+          "aurasense_105d_pearson_r": 0.0054,
+          "morgan_rf_mae": 9.48,
+          "aurasense_64d_mae": 9.2,
+          "aurasense_105d_mae": 9.25,
+          "morgan_rf_auroc": 0.4476,
+          "aurasense_64d_auroc": 0.5221,
+          "aurasense_105d_auroc": 0.5001
+        },
+        {
+          "descriptor": "WOOD",
+          "morgan_rf_pearson_r": 0.0797,
+          "aurasense_64d_pearson_r": 0.0572,
+          "aurasense_105d_pearson_r": 0.1071,
+          "morgan_rf_mae": 9.42,
+          "aurasense_64d_mae": 9.26,
+          "aurasense_105d_mae": 9.19,
+          "morgan_rf_auroc": 0.5495,
+          "aurasense_64d_auroc": 0.5218,
+          "aurasense_105d_auroc": 0.5295
+        },
+        {
+          "descriptor": "GRASS",
+          "morgan_rf_pearson_r": 0.0121,
+          "aurasense_64d_pearson_r": -0.0556,
+          "aurasense_105d_pearson_r": -0.0294,
+          "morgan_rf_mae": 10.45,
+          "aurasense_64d_mae": 10.37,
+          "aurasense_105d_mae": 10.44,
+          "morgan_rf_auroc": 0.5543,
+          "aurasense_64d_auroc": 0.4785,
+          "aurasense_105d_auroc": 0.4965
+        },
+        {
+          "descriptor": "FLOWER",
+          "morgan_rf_pearson_r": 0.1103,
+          "aurasense_64d_pearson_r": -0.0562,
+          "aurasense_105d_pearson_r": -0.004,
+          "morgan_rf_mae": 10.16,
+          "aurasense_64d_mae": 10.09,
+          "aurasense_105d_mae": 10.1,
+          "morgan_rf_auroc": 0.5362,
+          "aurasense_64d_auroc": 0.5136,
+          "aurasense_105d_auroc": 0.5161
+        },
+        {
+          "descriptor": "CHEMICAL",
+          "morgan_rf_pearson_r": 0.0352,
+          "aurasense_64d_pearson_r": 0.1073,
+          "aurasense_105d_pearson_r": 0.1908,
+          "morgan_rf_mae": 6.54,
+          "aurasense_64d_mae": 6.31,
+          "aurasense_105d_mae": 6.23,
+          "morgan_rf_auroc": 0.5481,
+          "aurasense_64d_auroc": 0.5759,
+          "aurasense_105d_auroc": 0.6062
+        },
+        {
+          "descriptor": "HOW PLEASANT IS THE SMELL?",
+          "morgan_rf_pearson_r": 0.5262,
+          "aurasense_64d_pearson_r": 0.4707,
+          "aurasense_105d_pearson_r": 0.5151,
+          "morgan_rf_mae": 8.97,
+          "aurasense_64d_mae": 9.3,
+          "aurasense_105d_mae": 9.1,
+          "morgan_rf_auroc": 0.7868,
+          "aurasense_64d_auroc": 0.771,
+          "aurasense_105d_auroc": 0.8067
+        }
+      ]
+    },
+    "goodscents_leffingwell": {
+      "dataset": "GoodScents_Leffingwell",
+      "num_molecules": 599,
+      "num_descriptors": 74,
+      "macro_auroc": {
+        "morgan_rf": 0.7974,
+        "aurasense_64d": 0.7695,
+        "aurasense_105d_residual": 0.8251,
+        "delta_vs_rf": 0.0277
+      },
+      "micro_auroc": {
+        "morgan_rf": 0.8733,
+        "aurasense_64d": 0.8592,
+        "aurasense_105d_residual": 0.894,
+        "delta_vs_rf": 0.0206
+      }
+    },
+    "snitz_2013_mixtures": {
+      "dataset": "Snitz_2013_Mixtures",
+      "num_pairs": 360,
+      "pearson_r": {
+        "aurasense": 0.6754,
+        "morgan_cosine": 0.5626,
+        "morgan_tanimoto": 0.6677,
+        "delta_vs_cosine": 0.1128,
+        "p_value_aurasense": 2.768973184030986e-49
+      },
+      "spearman_rho": {
+        "aurasense": 0.5903,
+        "morgan_cosine": 0.5488,
+        "morgan_tanimoto": 0.5614,
+        "delta_vs_cosine": 0.0416,
+        "p_value_aurasense": 3.47725551478787e-35
+      }
+    },
+    "ravia_2020_metamers": {
+      "dataset": "Ravia_2020_Metamers",
+      "num_pairs": 195,
+      "num_disjoint_metamer_pairs": 79,
+      "pearson_r": {
+        "aurasense": 0.3697,
+        "morgan_cosine": 0.5559,
+        "delta": -0.1863,
+        "p_value_aurasense": 1.0435267188594964e-07
+      },
+      "spearman_rho": {
+        "aurasense": 0.2628,
+        "morgan_cosine": 0.4553,
+        "delta": -0.1925,
+        "p_value_aurasense": 0.00020574617414397258
+      },
+      "disjoint_chemistry": {
+        "num_disjoint_pairs": 79,
+        "human_similarity_mean": 0.3819,
+        "aurasense_predicted_sim": 0.6811,
+        "morgan_cosine_sim": 0.6201,
+        "chemical_jaccard_overlap": 0.0,
+        "mae_vs_human": {
+          "chemical_jaccard_blind": 0.3819,
+          "morgan_cosine": 0.251,
+          "aurasense": 0.3045,
+          "delta_vs_morgan": 0.0535
+        },
+        "pearson_r_restricted_range": {
+          "aurasense": -0.1036,
+          "morgan_cosine": 0.0915
+        }
+      }
+    }
+  }
+}

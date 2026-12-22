@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "perfume_01",
+    "title": "Crystal Amber Gris (BR540 Archetype)",
+    "category": "Amber \u2022 Woody \u2022 Gourmand",
+    "formula": [
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCC1=C(C(=O)C=CO1)O",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 40
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Sparkling, airy bergamot-lavender ester lift from Linalyl Acetate with an immediate hint of spun sugar.",
+      "middle": "1h\u20138h: Warm, caramelized strawberry and burnt cotton-candy heart driven by Ethyl Maltol blending into dry pencil-shavings cedar.",
+      "last": "8h\u201324h: Transparent, mineral, salty-sweet ambergris and dry blond wood skin scent anchored by a 40% Ambroxan and 30% Cedrol overdose.",
+      "in_short": "Opens with a sparkling herbal-citrus lift, melts into spun caramel-sugar at the heart, and lingers for 24 hours as a warm mineral-woody amber."
+    }
+  },
+  {
+    "id": "perfume_02",
+    "title": "Blue Horizon Foug\u00e8re (Sauvage / Bleu Archetype)",
+    "category": "Fresh \u2022 Marine \u2022 Musky",
+    "formula": [
+      {
+        "name": "L-Menthol",
+        "smiles": "CC1CCC(C(C1)O)C(C)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Helional",
+        "smiles": "CC(CC1=CC2=C(C=C1)OCO2)C=O",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 47
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Icy, invigorating peppermint and cooling camphoraceous burst from L-Menthol.",
+      "middle": "1h\u20138h: Crisp, humid ocean-breeze and watery cyclamen heart (Helional) sharpened by warm aromatic clove spice (Eugenol).",
+      "last": "8h\u201324h: Clean, powdery, sweet macrocyclic laundry musk (Ethylene Brassylate) clinging softly to warm skin.",
+      "in_short": "Starts with an icy mint splash, transitions into a spicy ocean-breeze heart, and settles into a clean barbershop musk."
+    }
+  },
+  {
+    "id": "perfume_03",
+    "title": "Velvet Tobacco Spice (Tobacco Vanille Archetype)",
+    "category": "Spicy \u2022 Oriental \u2022 Gourmand",
+    "formula": [
+      {
+        "name": "Benzyl Acetate",
+        "smiles": "CC(=O)OCC1=CC=CC=C1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Cinnamaldehyde",
+        "smiles": "O=C/C=C/C1=CC=CC=C1",
+        "quantity_pct": 12
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 13
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 30
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Juicy, boozy plum-jasmine ester top burst from Benzyl Acetate.",
+      "middle": "1h\u20138h: Fiery, warm cinnamon bark and clove bud spice market accord driven by Cinnamaldehyde and Eugenol.",
+      "last": "8h\u201324h: Rich, creamy vanilla bean and sweet hay/pipe-tobacco drydown powered by heavy Coumarin and Vanillin bases.",
+      "in_short": "Opens with fruity-jasmine brightness, ignites into warm cinnamon-clove spice, and dries down into rich vanilla-tonka tobacco."
+    }
+  },
+  {
+    "id": "perfume_04",
+    "title": "Monolithic Rose Amber (Grojsman Accord)",
+    "category": "Floral \u2022 Rose \u2022 Woody",
+    "formula": [
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCC/C(=C/CO)/C)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 42
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 48
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20132h: Dewy, bright red rose petals and fresh lemony-geranium radiance from Geraniol lifted by airy Hedione.",
+      "middle": "2h\u20138h: Luminous, diffusive jasmine-rose bouquet seamlessly wrapped in velvety cedarwood.",
+      "last": "8h\u201324h: Warm, velvety cashmere-cedar and transparent jasmine skin scent dominated by Iso E Super and Hedione.",
+      "in_short": "A radiant dewy rose opening that smoothly melts into a velvety cedarwood and luminous jasmine drydown."
+    }
+  },
+  {
+    "id": "perfume_05",
+    "title": "Imperial Citrus Rose (Classic 3-Stage Pyramid)",
+    "category": "Citrus \u2022 Floral \u2022 Vanilla",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "2-Phenylethanol",
+        "smiles": "OCCC1=CC=CC=C1",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 20
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Zesty, freshly squeezed sweet orange and lemon peel burst from Limonene.",
+      "middle": "1h\u201310h: Soft, romantic damask rose water and sheer lavender-floral heart from Linalool and 2-Phenylethanol.",
+      "last": "10h\u201324h: Comforting, powdery confectioner's vanilla bean base from Vanillin.",
+      "in_short": "Opens with a zesty citrus burst, blooms into a classic rose-floral heart, and settles into warm vanilla."
+    }
+  },
+  {
+    "id": "perfume_06",
+    "title": "Royal Barbershop Foug\u00e8re (1882 Foug\u00e8re Royale Archetype)",
+    "category": "Herbal \u2022 Floral \u2022 Tonka",
+    "formula": [
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC12CCC(CC1)C(C)(C)O2",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCC/C(=C/CO)/C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 35
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Crisp, medicinal-herbal rosemary and eucalyptus freshness from Eucalyptol and Linalool.",
+      "middle": "1h\u20138h: Clean aromatic lavender and rosy-geranium barbershop heart.",
+      "last": "8h\u201324h: Sweet, warm, freshly mown hay and creamy almond-tonka powder from Coumarin.",
+      "in_short": "Starts crisp and herbal, transitions through clean lavender-geranium, and finishes with warm tonka-hay."
+    }
+  },
+  {
+    "id": "perfume_07",
+    "title": "Amalfi Neroli Splash (Mediterranean Cologne)",
+    "category": "Citrus \u2022 White Floral",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Citral",
+        "smiles": "CC(=CCC/C(=C/C=O)/C)C",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 28
+      },
+      {
+        "name": "Methyl Anthranilate",
+        "smiles": "COC(=O)C1=CC=CC=C1N",
+        "quantity_pct": 12
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Explosive, sun-drenched Italian lemon peel and lemon-verbena zest from Limonene and Citral.",
+      "middle": "1h\u20136h: Lush, honeyed orange blossom and sweet grape-like neroli petals from Linalool and Methyl Anthranilate.",
+      "last": "6h\u201312h: Soft, narcotic orange-flower water lingering lightly before fading cleanly by 12h\u201324h.",
+      "in_short": "A sparkling lemon-verbena cologne that unfolds into lush orange blossom before fading softly."
+    }
+  },
+  {
+    "id": "perfume_08",
+    "title": "Crushed Garden Stem (Green Galbanum Floral)",
+    "category": "Green \u2022 Fruity \u2022 Floral",
+    "formula": [
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "2-Phenylethanol",
+        "smiles": "OCCC1=CC=CC=C1",
+        "quantity_pct": 50
+      },
+      {
+        "name": "Benzophenone",
+        "smiles": "O=C(C1=CC=CC=C1)C2=CC=CC=C2",
+        "quantity_pct": 30
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u201330m: Crisp, wet freshly cut grass and crushed green leaves (cis-3-Hexenol) with a juicy pear drop lift (Isoamyl Acetate).",
+      "middle": "30m\u20136h: Fresh, dewy florist's rose stem heart driven by a rich 2-Phenylethanol core.",
+      "last": "6h\u201324h: Dry, powdery, balsamic-rose fixative finish anchored by crystalline Benzophenone.",
+      "in_short": "Opens like freshly cut grass and crisp pear, blooming into a dewy rose garden with a powdery finish."
+    }
+  },
+  {
+    "id": "perfume_09",
+    "title": "Nectar Peach Chypre (Mitsouko / Fruity Chypre Archetype)",
+    "category": "Citrus \u2022 Fruity \u2022 Woody",
+    "formula": [
+      {
+        "name": "Linalyl Acetate",
+        "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "gamma-Undecalactone",
+        "smiles": "CCCCCCCC1CCC(=O)O1",
+        "quantity_pct": 12
+      },
+      {
+        "name": "Eugenol",
+        "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+        "quantity_pct": 13
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 45
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Bright bergamot-peel ester sparkle from Linalyl Acetate.",
+      "middle": "1h\u20138h: Velvety, lactonic ripe peach skin (gamma-Undecalactone) dusted with warm clove spice (Eugenol).",
+      "last": "8h\u201324h: Dry, austere cedarwood and creamy fruit-lactone warmth lasting through 24 hours.",
+      "in_short": "Sparkling bergamot gives way to spiced velvet peach skin over a dry cedarwood base."
+    }
+  },
+  {
+    "id": "perfume_10",
+    "title": "Sparkling Aldehydic Bouquet (Chanel No. 5 Archetype)",
+    "category": "Aldehydic \u2022 Floral \u2022 Woody",
+    "formula": [
+      {
+        "name": "Octanal",
+        "smiles": "CCCCCCCC=O",
+        "quantity_pct": 5
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Geraniol",
+        "smiles": "CC(=CCC/C(=C/CO)/C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "beta-Ionone",
+        "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 20
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Effervescent, soapy-citrus champagne aldehyde burst from potent Octanal.",
+      "middle": "1h\u20138h: Classic, powdery iris-violet and rose floral heart from beta-Ionone, Geraniol, and Linalool.",
+      "last": "8h\u201324h: Soft, cosmetic violet-wood and creamy vanilla powder finish.",
+      "in_short": "An effervescent aldehydic-citrus opening that settles into a powdery rose-violet heart and creamy vanilla base."
+    }
+  },
+  {
+    "id": "perfume_11",
+    "title": "Burnt Sugar Carousel (Pink Sugar / Gourmand Archetype)",
+    "category": "Fruity \u2022 Sweet \u2022 Gourmand",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Ethyl Maltol",
+        "smiles": "CCC1=C(C(=O)C=CO1)O",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 40
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u201330m: Playful, candied orange-lemon and fruity banana-pear top burst from Limonene and Isoamyl Acetate.",
+      "middle": "30m\u20138h: Intense, warm carnival cotton-candy and toasted strawberry jam heart from Ethyl Maltol.",
+      "last": "8h\u201324h: Heavy, edible vanilla frosting and caramelized sugar drydown anchored by 40% Vanillin.",
+      "in_short": "Bursts open with candied citrus-fruit before transforming into pure cotton-candy and warm vanilla frosting."
+    }
+  },
+  {
+    "id": "perfume_12",
+    "title": "Santal Blush Skin (Woody Violet-Musk Archetype)",
+    "category": "Woody \u2022 Powdery \u2022 Musky",
+    "formula": [
+      {
+        "name": "beta-Ionone",
+        "smiles": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+        "quantity_pct": 18
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 22
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 20
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20132h: Soft, powdery purple violet flower and dry cedarwood shavings from beta-Ionone and Iso E Super.",
+      "middle": "2h\u201310h: Warm, velvety cashmere wood and dry iris-like timber heart.",
+      "last": "10h\u201324h: Intimate, second-skin blond wood and clean sweet musk finish.",
+      "in_short": "A serene, linear woody-violet skin scent that evolves from powdery violet-cedar into cashmere musk."
+    }
+  },
+  {
+    "id": "perfume_13",
+    "title": "Sunlit Jasmine Sambac (Narcotic White Floral)",
+    "category": "Citrus \u2022 Jasmine \u2022 Gourmand",
+    "formula": [
+      {
+        "name": "Benzyl Acetate",
+        "smiles": "CC(=O)OCC1=CC=CC=C1",
+        "quantity_pct": 28
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 36
+      },
+      {
+        "name": "Indole",
+        "smiles": "C1=CC=C2C(=C1)C=CN2",
+        "quantity_pct": 1
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 15
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Head-turning, fruity-fresh jasmine petal burst from Benzyl Acetate and Linalool.",
+      "middle": "1h\u20138h: Lush, solar, realistic blooming jasmine sambac heart (Hedione + trace 1% Indole for natural floral depth).",
+      "last": "8h\u201324h: Creamy, golden vanilla-jasmine nectar lingering on the skin.",
+      "in_short": "Opens with bright fruity jasmine petals, blooms into lush solar jasmine, and softens into creamy vanilla."
+    }
+  },
+  {
+    "id": "perfume_14",
+    "title": "Ephemeral Dew Splash (Ultra-Volatile Mist Benchmark)",
+    "category": "Fruity \u2022 Green \u2022 Herbal",
+    "formula": [
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 40
+      },
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC12CCC(CC1)C(C)(C)O2",
+        "quantity_pct": 25
+      }
+    ],
+    "evolution": {
+      "opening": "0m\u201315m: Intense juicy pear-banana ester and crushed green grass explosion.",
+      "middle": "15m\u201330m: Brisk, cooling eucalyptus-camphor breeze as the fruity ester flashes off warm skin.",
+      "last": "30m\u201324h: Completely faded (0% sub-threshold); zero base fixatives remain on skin after 30\u201345 minutes.",
+      "in_short": "An ultra-volatile fruity-green and herbal body mist that bursts strongly and vanishes completely within 30 minutes."
+    }
+  },
+  {
+    "id": "perfume_15",
+    "title": "Trojan Horse Ambush (Adversarial Malodor Scam Benchmark)",
+    "category": "Deceptive \u2022 Fruity-to-Rancid",
+    "formula": [
+      {
+        "name": "Isoamyl Acetate",
+        "smiles": "CC(C)CCOC(=O)C",
+        "quantity_pct": 50
+      },
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Isovaleric Acid",
+        "smiles": "CC(C)CC(=O)O",
+        "quantity_pct": 20
+      }
+    ],
+    "evolution": {
+      "opening": "0m\u201315m: Deceptively pleasant, mouth-watering fruity pear and sweet orange burst (high-flux ester/terpene masking).",
+      "middle": "15m\u20134h: \u26a0\ufe0f MALODOR AMBUSH \u2014 Once Isoamyl Acetate and Limonene flash off warm skin at 15\u201320m, unmasked Isovaleric Acid erupts into a strong, repulsive sweaty/cheesy/rancid odor.",
+      "last": "4h\u201312h: Lingering sour, rancid fatty-acid off-note until eventual wash-off.",
+      "in_short": "\u26a0\ufe0f Adversarial test case: smells like delicious fruity-citrus for 15 minutes before unmasking a strong, repulsive rancid-sweaty malodor."
+    }
+  },
+  {
+    "id": "perfume_16",
+    "title": "Smoky Birch Tar Leather (Tuscan Leather / Cuir Archetype)",
+    "category": "Leather \u2022 Smoky \u2022 Fruity",
+    "formula": [
+      {
+        "name": "Raspberry Ketone",
+        "smiles": "CC(=O)CCC1=CC=C(C=C1)O",
+        "quantity_pct": 12
+      },
+      {
+        "name": "Safranal",
+        "smiles": "CC1=C(C(CCC1)(C)C)C=O",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Isobutyl Quinoline",
+        "smiles": "CC(C)CC1=CC2=CC=CC=C2N=C1",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Guaiacol",
+        "smiles": "COC1=CC=CC=C1O",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 60
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Tart, jammy red raspberry and warm, leathery-metallic saffron threads from Raspberry Ketone and Safranal.",
+      "middle": "1h\u20138h: Dark, smoky charred wood and bitter green suede saddle leather driven by Guaiacol and Isobutyl Quinoline.",
+      "last": "8h\u201324h: Smooth, velvety amber-cedar and persistent dry smoky leather anchored by a 60% Iso E Super structural backbone.",
+      "in_short": "Opens with tart raspberry and saffron, ignites into smoky birch-leather, and settles into a velvety suede-wood drydown."
+    }
+  },
+  {
+    "id": "perfume_17",
+    "title": "Solar Tuberose Coconut (Terracotta / Soleil Blanc Archetype)",
+    "category": "Solar \u2022 White Floral \u2022 Lactonic",
+    "formula": [
+      {
+        "name": "Benzyl Salicylate",
+        "smiles": "O=C(OCC1=CC=CC=C1)C2=CC=CC=C2O",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Methyl Anthranilate",
+        "smiles": "COC(=O)C1=CC=CC=C1N",
+        "quantity_pct": 10
+      },
+      {
+        "name": "gamma-Nonalactone",
+        "smiles": "CCCCCC1CCC(=O)O1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 15
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Luminous, sun-warmed neroli and airy jasmine lift from Hedione and Methyl Anthranilate.",
+      "middle": "1h\u20138h: Creamy, toasted coconut milk (gamma-Nonalactone) melted into humid, narcotic white tuberose petals.",
+      "last": "8h\u201324h: Warm, mineral sunscreen-accord skin scent and sweet vanilla-ambergris glow anchored by Benzyl Salicylate and Vanillin.",
+      "in_short": "A radiant solar floral that blends airy white petals with creamy coconut milk over a warm, sun-drenched vanilla-salicylate base."
+    }
+  },
+  {
+    "id": "perfume_18",
+    "title": "Mystic Cathedral Incense (Avignon / Sacristy Archetype)",
+    "category": "Resinous \u2022 Woody \u2022 Incense",
+    "formula": [
+      {
+        "name": "alpha-Pinene",
+        "smiles": "CC1=CCC2CC1C2(C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Bornyl Acetate",
+        "smiles": "CC(=O)OC1CC2CCC1(C2(C)C)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 25
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Piercing, terpenic frankincense tears and cold pine-needle resin burst from alpha-Pinene.",
+      "middle": "1h\u20138h: Solemn, camphoraceous balsam fir and polished church-pew cedarwood from Bornyl Acetate and Cedrol.",
+      "last": "8h\u201324h: Ethereal, dry mineral ambergris and quiet liturgical wood smoke lingering via Ambroxan.",
+      "in_short": "Starts with piercing frankincense and pine resin, unfolds into solemn camphoraceous cedar, and rests as a dry mineral-amber."
+    }
+  },
+  {
+    "id": "perfume_19",
+    "title": "Verdant Fig Leaf & Milk (Philosykos Archetype)",
+    "category": "Green \u2022 Lactonic \u2022 Woody",
+    "formula": [
+      {
+        "name": "cis-3-Hexenol",
+        "smiles": "CC/C=C\\CCO",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Stemone",
+        "smiles": "CC(C)CC(=NO)C(C)C",
+        "quantity_pct": 12
+      },
+      {
+        "name": "gamma-Octalactone",
+        "smiles": "CCCCC1CCC(=O)O1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 25
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Sharp, snapped green fig stem and dewy crushed leaf sap from cis-3-Hexenol and Stemone.",
+      "middle": "1h\u20138h: Milky, sweet coconut-fig latex (gamma-Octalactone) balanced by bitter green leaf veins.",
+      "last": "8h\u201324h: Sun-warmed fig tree bark and dry, velvety white cedarwood anchored by Iso E Super and Cedrol.",
+      "in_short": "Snapped green fig leaves and bitter sap melt into milky coconut-fig nectar over sun-warmed cedar bark."
+    }
+  },
+  {
+    "id": "perfume_20",
+    "title": "Roasted Espresso Praline (Black Opium / Coffee Gourmand Archetype)",
+    "category": "Gourmand \u2022 Roasted \u2022 Sweet",
+    "formula": [
+      {
+        "name": "2-Ethyl-3,5-dimethylpyrazine",
+        "smiles": "CCC1=NC=C(N=C1C)C",
+        "quantity_pct": 3
+      },
+      {
+        "name": "Furfuryl Mercaptan",
+        "smiles": "C1=COC(=C1)CS",
+        "quantity_pct": 1
+      },
+      {
+        "name": "Sotolon",
+        "smiles": "CC1C(=C(C(=O)O1)O)C",
+        "quantity_pct": 6
+      },
+      {
+        "name": "Ethyl Vanillin",
+        "smiles": "CCOC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 40
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 50
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Intense, freshly ground dark-roast espresso beans and toasted hazelnut pyrazine blast from Furfuryl Mercaptan and 2-Ethyl-3,5-dimethylpyrazine.",
+      "middle": "1h\u20138h: Rich maple-caramel syrup and burnt brown sugar heart driven by Sotolon and Ethyl Vanillin.",
+      "last": "8h\u201324h: Creamy vanilla-musk latte foam clinging to skin for 24 hours via Ethyl Vanillin and Ethylene Brassylate.",
+      "in_short": "An immediate blast of dark-roast espresso and toasted hazelnut that melts into rich maple-caramel and creamy vanilla musk."
+    }
+  },
+  {
+    "id": "perfume_21",
+    "title": "Pacific Salt Driftwood (Acqua di Gi\u00f2 / Marine Ozonic Archetype)",
+    "category": "Marine \u2022 Citrus \u2022 Woody",
+    "formula": [
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Calone",
+        "smiles": "CC1=CC2=C(C=C1)OCC(=O)CO2",
+        "quantity_pct": 7
+      },
+      {
+        "name": "Dihydromyrcenol",
+        "smiles": "CC(CCCC(C)(C)O)C=C",
+        "quantity_pct": 23
+      },
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 40
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Bracing, metallic lime-citrus spray and crisp dihydro-lavender freshness from Limonene and Dihydromyrcenol.",
+      "middle": "1h\u20138h: Salty ocean surf, crushed oyster shell, and cool watermelon-ozonic breeze driven by potent Calone.",
+      "last": "8h\u201324h: Sun-bleached mineral driftwood and warm, salty ambergris skin scent powered by 40% Ambroxan.",
+      "in_short": "Crashes open with crisp citrus-lavender spray, breathes salty ocean ozone at the heart, and dries into mineral driftwood."
+    }
+  },
+  {
+    "id": "perfume_22",
+    "title": "Dark Patchouli Earth (Borneo 1834 / Gothic Earth Archetype)",
+    "category": "Earthy \u2022 Woody \u2022 Balsamic",
+    "formula": [
+      {
+        "name": "Geosmin",
+        "smiles": "CC1CCCC2(C1(CCCC2)O)C",
+        "quantity_pct": 1
+      },
+      {
+        "name": "Patchoulol",
+        "smiles": "CC1CCC2(C13CCC(C2(C)C)CC3)O",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Caryophyllene",
+        "smiles": "CC1=CCCC(=C)C2CC(C12)(C)C",
+        "quantity_pct": 24
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 15
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Dramatic petrichor, wet monsoon soil (1% Geosmin), and dry spicy-woody beta-Caryophyllene.",
+      "middle": "1h\u201310h: Deep, camphoraceous, dark-chocolate aged patchouli leaf heart dominated by 45% Patchoulol.",
+      "last": "10h\u201324h: Dusty antique wood, warm tonka bean, and dark balsamic vanilla finish.",
+      "in_short": "Opens like rain on dry soil, deepens into rich dark-chocolate patchouli, and settles into dusty balsamic vanilla."
+    }
+  },
+  {
+    "id": "perfume_23",
+    "title": "Spiced Chai Cardamom (L'ombre / Niche Warm Spice Archetype)",
+    "category": "Spicy \u2022 Aromatic \u2022 Woody",
+    "formula": [
+      {
+        "name": "Terpinyl Acetate",
+        "smiles": "CC1=CCC(CC1)C(C)(C)OC(=O)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Eucalyptol",
+        "smiles": "CC12CCC(CC1)C(C)(C)O2",
+        "quantity_pct": 8
+      },
+      {
+        "name": "Cinnamaldehyde",
+        "smiles": "O=C/C=C/C1=CC=CC=C1",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Iso E Super",
+        "smiles": "CC(=O)C1C(CCC2=C1CC(CC2(C)C)(C)C)C",
+        "quantity_pct": 37
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 20
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Crushed green cardamom pods and cool aromatic spice lift from Terpinyl Acetate and Eucalyptol.",
+      "middle": "1h\u20138h: Simmering Ceylon cinnamon stick and warm peppery cedarwood heart.",
+      "last": "8h\u201324h: Comforting, creamy vanilla-chai and velvety amber-wood base from Iso E Super and Vanillin.",
+      "in_short": "Crushed green cardamom pods and cinnamon bark steeped in velvety cedarwood and warm vanilla cream."
+    }
+  },
+  {
+    "id": "perfume_24",
+    "title": "Crisp Orchard Apple Musk (DKNY Be Delicious / Fruity Shampoo Archetype)",
+    "category": "Fruity \u2022 Green \u2022 Musky",
+    "formula": [
+      {
+        "name": "Hexyl Acetate",
+        "smiles": "CCCCCCOC(=O)C",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Fructone",
+        "smiles": "CCCC1(OCCO1)CC(=O)OCC",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Hedione",
+        "smiles": "CCCCCC1C(CCC1=O)CC(=O)OC",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Galaxolide",
+        "smiles": "CC1C(CC2=CC3=C(C=C12)C(CC(O3)C)(C)C)(C)C",
+        "quantity_pct": 30
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Crisp, mouth-watering bitten Granny Smith apple skin and juicy pear ester burst from Hexyl Acetate and Fructone.",
+      "middle": "1h\u20136h: Dewy, transparent watery magnolia-jasmine heart lifted by Hedione.",
+      "last": "6h\u201324h: Clean, sweet, freshly-washed blackberry-laundry polycyclic musk finish from Galaxolide.",
+      "in_short": "Bitten green apple and juicy pear over a sheer floral heart and clean, fruity-sweet laundry musk."
+    }
+  },
+  {
+    "id": "perfume_25",
+    "title": "Velvet Orris Suede (Dior Homme / Iris Leather Archetype)",
+    "category": "Powdery \u2022 Floral \u2022 Woody",
+    "formula": [
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 18
+      },
+      {
+        "name": "alpha-Ionone",
+        "smiles": "CC1=CCCC(C1/C=C/C(=O)C)(C)C",
+        "quantity_pct": 22
+      },
+      {
+        "name": "Methyl Ionone",
+        "smiles": "CCC(=O)/C=C/C1C(=CCCC1(C)C)C",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Ambrettolide",
+        "smiles": "O=C1CCCCCCC/C=C/CCCCCCCO1",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Cedrol",
+        "smiles": "CC1CCC2C13CCC(C2(C)C)(CC3)O",
+        "quantity_pct": 15
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Sheer aromatic lavender-bergamot facets from Linalool mingling with sweet candied violet.",
+      "middle": "1h\u201310h: Luxurious, buttery lipstick-orris root and powdery violet-suede heart from alpha-Ionone and Methyl Ionone.",
+      "last": "10h\u201324h: Intimate, vegetal ambrette-seed skin musk (Ambrettolide) and dry pencil-shavings cedar.",
+      "in_short": "A sophisticated iris-suede fragrance that transitions from sheer lavender into buttery lipstick-orris and warm skin musk."
+    }
+  },
+  {
+    "id": "perfume_26",
+    "title": "Bitter Almond Cherry Liquor (Lost Cherry Archetype)",
+    "category": "Fruity \u2022 Nutty \u2022 Balsamic",
+    "formula": [
+      {
+        "name": "Benzaldehyde",
+        "smiles": "O=CC1=CC=CC=C1",
+        "quantity_pct": 15
+      },
+      {
+        "name": "p-Tolyl Aldehyde",
+        "smiles": "CC1=CC=C(C=C1)C=O",
+        "quantity_pct": 10
+      },
+      {
+        "name": "Anisyl Alcohol",
+        "smiles": "COC1=CC=C(C=C1)CO",
+        "quantity_pct": 20
+      },
+      {
+        "name": "Coumarin",
+        "smiles": "O=C1OC2=CC=CC=C2C=C1",
+        "quantity_pct": 25
+      },
+      {
+        "name": "Vanillin",
+        "smiles": "COC1=C(C=CC(=C1)C=O)O",
+        "quantity_pct": 30
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u201330m: Explosive, boozy Amaretto liqueur, crushed bitter almond pit, and tart maraschino cherry from Benzaldehyde and p-Tolyl Aldehyde.",
+      "middle": "30m\u20138h: Soft, powdery heliotrope-cherry blossom and sweet anise-floral heart driven by Anisyl Alcohol.",
+      "last": "8h\u201324h: Roasted tonka bean, marzipan paste, and rich balsamic vanilla syrup anchored by Coumarin and Vanillin.",
+      "in_short": "Boozy maraschino cherry and bitter almond liqueur melting into powdery heliotrope and rich vanilla-tonka marzipan."
+    }
+  },
+  {
+    "id": "perfume_27",
+    "title": "Static Base Monolith (Zero-Top Fixative Trap Benchmark)",
+    "category": "Musky \u2022 Amber \u2022 Linear",
+    "formula": [
+      {
+        "name": "Ambroxan",
+        "smiles": "CC1(CCCC2(C1CCC3(C2CCC(O3)(C)C)C)C)C",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Exaltolide",
+        "smiles": "O=C1CCCCCCCCCCCCCCO1",
+        "quantity_pct": 30
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20132h: \u26a0\ufe0f ANOSMIC / PHANTOM OPENING \u2014 Near-zero vapor flux in the first 30 minutes due to absence of top/heart volatiles; smells faintly like warm, clean skin only upon close inspection.",
+      "middle": "2h\u201312h: Gradual thermal bloom on skin, releasing a transparent, mineral ambergris and clean powdery macrocyclic musk halo.",
+      "last": "12h\u201348h+: Ultra-substantive, monolithic second-skin musk and salty-sweet ambergris persisting past 24\u201348 hours.",
+      "in_short": "\u26a0\ufe0f Kinetic benchmark: zero volatile top notes create a 'phantom' opening that slowly blooms into a 48-hour mineral skin musk."
+    }
+  },
+  {
+    "id": "perfume_28",
+    "title": "Schiff Base Slow-Release (Reactive Covalent Fixation Benchmark)",
+    "category": "Citrus \u2022 White Floral \u2022 Honey",
+    "formula": [
+      {
+        "name": "Hydroxycitronellal",
+        "smiles": "CC(CCCC(C)(C)O)CC=O",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Methyl Anthranilate",
+        "smiles": "COC(=O)C1=CC=CC=C1N",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 30
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Fresh, dewy lily-of-the-valley and sweet herbal-floral bergamot from Linalool and free Hydroxycitronellal.",
+      "middle": "1h\u201310h: Rich, viscous, narcotic honeysuckle and orange blossom nectar as the in-situ Aurantiol Schiff base slows evaporation.",
+      "last": "10h\u201324h: Tenacious, golden honeyed neroli base lasting far longer than the individual monomer vapor pressures would predict.",
+      "in_short": "\u26a0\ufe0f Reactive chemistry benchmark: Hydroxycitronellal and Methyl Anthranilate form Aurantiol Schiff base, stretching volatile florals into a 24-hour honeyed orange blossom."
+    }
+  },
+  {
+    "id": "perfume_29",
+    "title": "Tropical Sulfur Paradox (Trace Thiol Dilution Benchmark)",
+    "category": "Citrus \u2022 Tropical \u2022 Fruity",
+    "formula": [
+      {
+        "name": "p-Mentha-8-thiol-3-one",
+        "smiles": "CC1CCC(C(=O)C1)C(C)(C)S",
+        "quantity_pct": 1
+      },
+      {
+        "name": "Limonene",
+        "smiles": "CC1=CCC(CC1)C(=C)C",
+        "quantity_pct": 45
+      },
+      {
+        "name": "Linalool",
+        "smiles": "CC(=CCCC(C)(C=C)O)C",
+        "quantity_pct": 24
+      },
+      {
+        "name": "Ethylene Brassylate",
+        "smiles": "O=C1CCCCCCCCCCC(=O)OCCO1",
+        "quantity_pct": 30
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: Sharp, hyper-realistic tart blackcurrant bud (cassis), passionfruit, and ruby grapefruit zest with a fleeting catty/sulfurous edge from 1% Buchu mercaptan.",
+      "middle": "1h\u20138h: As the sulfur concentration drops into the parts-per-billion headspace range, the catty note transforms into juicy, sun-ripened tropical guava and sweet citrus.",
+      "last": "8h\u201324h: Clean, fruity-sweet macrocyclic musk finish from Ethylene Brassylate.",
+      "in_short": "\u26a0\ufe0f Threshold dilution benchmark: a sharp sulfurous-cassis opening that dilutes in air into hyper-realistic tropical passionfruit and clean musk."
+    }
+  },
+  {
+    "id": "perfume_30",
+    "title": "Indolic Civet Mirage (Animalic-to-Floral Concentration Shift Benchmark)",
+    "category": "Animalic \u2022 White Floral \u2022 Musky",
+    "formula": [
+      {
+        "name": "Skatole",
+        "smiles": "CC1=CNC2=CC=CC=C12",
+        "quantity_pct": 2
+      },
+      {
+        "name": "Indole",
+        "smiles": "C1=CC=C2C(=C1)C=CN2",
+        "quantity_pct": 3
+      },
+      {
+        "name": "2-Phenylethanol",
+        "smiles": "OCCC1=CC=CC=C1",
+        "quantity_pct": 30
+      },
+      {
+        "name": "Civettone",
+        "smiles": "O=C1CCCCCCC/C=C\\CCCCCCC1",
+        "quantity_pct": 35
+      },
+      {
+        "name": "Benzyl Salicylate",
+        "smiles": "O=C(OCC1=CC=CC=C1)C2=CC=CC=C2O",
+        "quantity_pct": 30
+      }
+    ],
+    "evolution": {
+      "opening": "0h\u20131h: \u26a0\ufe0f CONCENTRATION SHOCK \u2014 Pungent, fecal, barnyard-animalic and mothball shock from unmasked high-headspace Skatole (2%) and Indole (3%).",
+      "middle": "1h\u20138h: Dramatic perceptual flip: as Skatole/Indole vapor flux drops to trace levels, they fuse with 2-Phenylethanol and Civettone into an opulent, carnal, hyper-natural blooming night-jasmine and rose absolute.",
+      "last": "8h\u201324h: Warm, velvety, sensual animalic musk and floral-balsamic glow from Civettone and Benzyl Salicylate.",
+      "in_short": "\u26a0\ufe0f Perceptual valence benchmark: opens with a pungent fecal-animalic shock that dilutes over time into an opulent, realistic night-blooming jasmine and sensual civet musk."
+    }
+  }
+]
